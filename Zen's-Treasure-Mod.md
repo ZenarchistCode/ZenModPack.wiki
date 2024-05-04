@@ -65,6 +65,8 @@ Here's an example:
 
 `descriptionShort = "If you're reading this, then I'm dead. I buried some TREASURETYPE supplies under a pile of tires near the power plant east of Karlin. There's an old caravan right next to the pile of tires. Take care survivor. I hope you have better luck than I did.";`
 
+In that example, the keyword `TREASURETYPE` would be replaced with `valuable` (aka generic), `hunting`, `basebuilding`, `military` etc depending on which stash 'type' was chosen.
+
 These entries MUST be placed inside `ZenTreasure.pbo's config.cpp` file in order to be handled appropriately by the scripting side of this mod, so some knowledge and experience of how to repack mods will be required to add new photos. If you're not experienced, find someone to help you in the [DayZ Modder's discord](https://discord.com/invite/NEX27Gx).
 
 # ZenTreasureConfig.json
