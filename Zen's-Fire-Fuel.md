@@ -1,3 +1,5 @@
+![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/89593369-b019-4c26-bdcc-3178c0780e9c)
+
 # What Is This?
 
 This mod allows players to use gasoline as kindling on fireplaces to start fires.
