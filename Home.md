@@ -1,3 +1,5 @@
+![zenarchist](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/8fd7024a-c2eb-4ef4-8996-17f1a0e9c3f1)
+
 # ZenModPack - What is this?
 
 This is a mod pack containing all of Zenarchist's stable and up-to-date mods.
