@@ -59,6 +59,12 @@ That means you can define new photos very quickly - here are some config example
 
 Just make sure your photo number is unique and the mod will take care of the rest.
 
+You can use the keyword `TREASURETYPE` to specify what type of stash it is, based on the `ZenTreasureConfig.json`'s `Description` for the `TreasureTypes`.
+
+Here's an example:
+
+`descriptionShort = "If you're reading this, then I'm dead. I buried some TREASURETYPE supplies under a pile of tires near the power plant east of Karlin. There's an old caravan right next to the pile of tires. Take care survivor. I hope you have better luck than I did.";`
+
 These entries MUST be placed inside `ZenTreasure.pbo's config.cpp` file in order to be handled appropriately by the scripting side of this mod, so some knowledge and experience of how to repack mods will be required to add new photos. If you're not experienced, find someone to help you in the [DayZ Modder's discord](https://discord.com/invite/NEX27Gx).
 
 # ZenTreasureConfig.json
