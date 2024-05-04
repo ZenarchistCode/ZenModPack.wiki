@@ -18,9 +18,8 @@ Then create this folder structure: `%server_folder/mpmissions/map_name/db/Custom
 
 And either paste in the XML files included inside the mod folder, or create these two text files and add the types in separately for each mod you plan to use:
 
-`
-%server_folder/mpmissions/map_name/db/CustomTypes/Zenarchist/types.xml
-%server_folder/mpmissions/map_name/db/CustomTypes/Zenarchist/cfgspawnabletypes.xml
-`
+`%server_folder/mpmissions/map_name/db/CustomTypes/Zenarchist/types.xml`
+
+`%server_folder/mpmissions/map_name/db/CustomTypes/Zenarchist/cfgspawnabletypes.xml`
 
 This will keep all my mod's types entries separate from other mods + the vanilla XMLs.
