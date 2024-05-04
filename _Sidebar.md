@@ -6,6 +6,7 @@
 * [Anti-Combat Log](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Anti%E2%80%90Combat-Logout)
 * [Car Workbench](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Car-Workbench)
 * [Catch Rain Mod](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Catch-Rain)
+* [Ear Plugs Mod](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Ear-Plugs)
 * [Firewood Piles](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Firewood-Piles)
 * [Immersive Login](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Immersive-Login)
 * [Leftover Junk](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Leftovers-Junk)
