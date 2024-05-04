@@ -4,6 +4,7 @@
 * [Master Mod Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config)
 ***
 * [Anti-Combat Log](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Anti%E2%80%90Combat-Logout)
+* [Broken Glasses](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Broken-Glasses)
 * [Car Workbench](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Car-Workbench)
 * [Catch Rain](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Catch-Rain)
 * [Ear Plugs](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Ear-Plugs)
