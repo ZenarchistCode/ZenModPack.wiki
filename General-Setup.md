@@ -24,4 +24,4 @@ And either paste in the XML files included inside the mod folder, or create thes
 
 This will keep all my mod's types entries separate from other mods + the vanilla XMLs.
 
-For those new to server admin, you can do this for any mod's types.xml and you can even split up the vanilla types.xml to separate food/ammo/weapons etc to keep things better organized.
+For those new to server admin, you can do this for any mod's `types.xml` and you can even split up the vanilla types.xml to separate food/ammo/weapons etc to keep things better organized.
