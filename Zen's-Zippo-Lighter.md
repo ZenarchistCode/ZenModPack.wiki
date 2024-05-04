@@ -18,7 +18,7 @@ This mod comes with some custom item types, make sure to merge the `types.xml` e
 
 # Master Config
 
-To disable this mod set `"ZenZippo": 0` in `%server_profile/Zenarchist/ZenModPack.json`
+To disable this mod set `"ZenZippo": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
 
 If enabled, then all vanilla petrol lighters `PetrolLighter` will automatically be converted into my custom version of the vanilla lighter `ZenPetrolLighter`. This version acts like the zippo and must be 'turned on' before it can be used.
 
