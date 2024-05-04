@@ -10,4 +10,6 @@ These improvements may or may not be applied to the standalone versions of my mo
 
 This is another reason why I made this modpack - to keep all my mods organized and in one place.
 
+This modpack includes a `#define ZENMODPACK` so you can use `#ifdef ZENMODPACK` to detect/override things if required, or you can just modify the source code and repack the mod.
+
 # This wiki and project is a work-in-progress.
