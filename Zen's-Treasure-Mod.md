@@ -32,7 +32,7 @@ This means that if you don't use the "#ifdef WINTER" on your own server and you 
 
 Basically, when I swap between summer and winter, all photo textures will swap to the corresponding season without needing to spawn new photo items in or have a winter version of each item - but most of you won't need to worry about that unless you want to mimic my server's seasonal style.
 
-That means you can define new photos very quickly - here are some config examples:
+That means you can define new photos very quickly - here are some config examples (make sure to read the next section to learn how to set up loot config):
 
 <pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">    <span style="color:#9999a9; ">//! LIVONIA PHOTO CONFIG:</span></span>
 <span class="line_wrapper">    <span style="color:#e66170; font-weight:bold; ">class</span> ZenTreasure_Photo01 <span style="color:#b060b0; ">:</span> ZenTreasure_PhotoBase</span>
@@ -60,6 +60,41 @@ That means you can define new photos very quickly - here are some config example
 Just make sure your photo number is unique and the mod will take care of the rest.
 
 These entries MUST be placed inside `ZenTreasure.pbo's config.cpp` file in order to be handled appropriately by the scripting side of this mod, so some knowledge and experience of how to repack mods will be required to add new photos. If you're not experienced, find someone to help you in the [DayZ Modder's discord](https://discord.com/invite/NEX27Gx).
+
+# ZenTreasureConfig.json
+
+Inside your `%server_profile/Zenarchist` folder will be a config file called `ZenTreasure.json`. This is where you set up your loot config.
+
+Here's a description of each setting:
+
+`DebugTeleportToPhoto`: If enabled, when you read a photo it will automatically teleport you to the stash location (used for setting up new photos - don't leave this enabled on your live server!!)
+
+`DebugAlwaysSpawnStashID`: Again for debug/making new stashes. This will force the stash type to be the specified index from `TreasureTypes` array list further down the file. For example, setting it to zero will force any photo you read to spawn the first loot config type in the list, 1 will be the second config, and so on.
+
+`TreasurePersistenceSecs`: This sets how long the buried stash lasts once spawned. Remember, stashes are only spawned when a player enters the trigger near the spawn location. So by default this is set to 3600 secs (1 hour) - if the player leaves and doesn't dig up the stash then it will be cleaned up by the loot economy within an hour.
+
+`IsWinterMap`: This is an alternative to my `#ifdef WINTER` system. If you don't want to use that system, but you want to swap between summer/winter, just remember to set this to `1` to force the mod to load the `photo##_winter.paa` version of your treasure photos.
+
+`PredefinedTypes`: This is a list of predefined loot types - for example, gun configs that include attachments etc. The `ConfigName` is what you put into your loot config to include this predefined loot type. Here's a detailed explanation:
+
+<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">PredefinedTypes</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#d2cd86; ">[</span></span>
+<span class="line_wrapper">        <span style="color:#ffffff; background:#dd0000; ">{</span></span>
+<span class="line_wrapper">            <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ConfigName</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Predef_SVD</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Config name for placing this into loot types later</span></span>
+<span class="line_wrapper">            <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Item</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#ffffff; background:#dd0000; ">{</span></span>
+<span class="line_wrapper">                <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ClassName</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">SVD</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Item classname</span></span>
+<span class="line_wrapper">                <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">MinQuantity</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Minimum quantity</span></span>
+<span class="line_wrapper">                <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">MaxQuantity</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Max quantity</span></span>
+<span class="line_wrapper">                <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">MinHealth</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">10</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Minimum health (max hp is 100%)</span></span>
+<span class="line_wrapper">                <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">SpawnChance</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#009f00; ">1.0</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Chance to spawn if this is selected</span></span>
+<span class="line_wrapper">                <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Attachments</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#d2cd86; ">[</span></span>
+<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Mag_SVD_10Rnd</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Magazine attachment</span></span>
+<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">PSO11Optic|h=0.01|c=0.5</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Optic attachment, h=0.01 is minimum health, c=0.5 is chance 50%</span></span>
+<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Battery9V</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span></span>
+<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">AmmoBox_762x54Tracer_20Rnd|c=0.9</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// c=0.9 = 90% chance to spawn this attachment</span></span>
+<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">AmmoBox_762x54Tracer_20Rnd|c=0.9</span><span style="color:#02d045; ">"</span></span>
+<span class="line_wrapper">                <span style="color:#d2cd86; ">]</span></span>
+<span class="line_wrapper">            <span style="color:#ffffff; background:#dd0000; ">}</span></span>
+<span class="line_wrapper">        <span style="color:#ffffff; background:#dd0000; ">}</span><span style="color:#d2cd86; ">,</span></span></pre>
 
 # Master Config
 
