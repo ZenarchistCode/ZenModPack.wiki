@@ -16,4 +16,4 @@ If you create a file called `disablespawnfire.txt` in the directory `%server_roo
 
 # Master Config
 
-To disable this mod set `"ZenImmersiveLogin": 0` in `%server_profile/Zenarchist/ZenModPack.json`
+To disable this mod set `"ZenImmersiveLogin": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
