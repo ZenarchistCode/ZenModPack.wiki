@@ -1,6 +1,6 @@
 # ZenModPack - What is this?
 
-This is a mod pack containing all of my stable mods.
+This is a mod pack containing all Zenarchist's stable and up-to-date mods.
 
 These mods either don't affect game mechanics in a major way (eg. ZenSleep & ZenVirus is not included), or if they mods do affect game mechanics, they come with a server-side config to turn them on or off as desired.
 
