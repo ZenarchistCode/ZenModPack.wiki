@@ -4,6 +4,7 @@
 * [Master Mod Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config)
 ***
 * [Anti-Combat Log](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Anti%E2%80%90Combat-Logout)
+* [Auto-Run](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-AutoRun)
 * [Broken Glasses](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Broken-Glasses)
 * [Camo Net Ghillie](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camo-Net-Ghillie)
 * [Camo Net Shelter](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camo-Net-Shelter)
