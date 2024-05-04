@@ -1,3 +1,5 @@
+![broken_glass](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/007f7ccd-2ac9-4552-b917-2be730ba93b0)
+
 # What Is This?
 
 This mod adds a 'broken glass' visual effect when wearing damaged glasses or looking through damaged scopes.
