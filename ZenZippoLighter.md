@@ -12,13 +12,17 @@ It also converts the vanilla petrol lighter into essentially a non-refillable Zi
 
 A petrol lighter lasts for about 15 minutes of continuous use, while a Zippo lasts half an hour (when full).
 
+# Instructions
+
+This mod comes with some custom item types, make sure to merge the `types.xml` entries listed below.
+
 # Master Config
 
-This mod has a ServerSideModEnabled master config in ZenModPack.json.
+This mod has a `ServerSideModEnabled` master config in `%server_profile/ZenModPack.json` called `ZenZippo`.
 
-If enabled, then all vanilla petrol lighters (PetrolLighter) will automatically be converted into my custom version of the vanilla lighter (ZenPetrolLighter). This version acts like the zippo and must be 'turned on' before it can be used.
+If enabled, then all vanilla petrol lighters `PetrolLighter` will automatically be converted into my custom version of the vanilla lighter `ZenPetrolLighter`. This version acts like the zippo and must be 'turned on' before it can be used.
 
-If disabled, then all my ZenPetrolLighter items will automatically be converted back into the vanilla PetrolLighter.
+If disabled, then all my `ZenPetrolLighter` items will automatically be converted back into the vanilla `PetrolLighter`.
 
 # Types.xml
 
