@@ -1,4 +1,4 @@
-![earplugs](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/819a9ec6-7ad7-4818-8116-bf04ba1d0f9f)
+![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/653281ba-a02d-45f9-8be7-0a282b0d7f72)
 
 # What Is This?
 
