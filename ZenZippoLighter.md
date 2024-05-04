@@ -8,6 +8,14 @@ It also converts the vanilla petrol lighter into essentially a non-refillable Zi
 
 A petrol lighter lasts for about 15 minutes of continuous use, while a Zippo lasts half an hour (when full).
 
+# Master Config
+
+This mod has a ServerSideModEnabled master config in ZenModPack.json.
+
+If enabled, then all vanilla petrol lighters (PetrolLighter) will automatically be converted into my custom version of the vanilla lighter (ZenPetrolLighter). This version acts like the zippo and must be 'turned on' before it can be used.
+
+If disabled, then all my ZenPetrolLighter items will automatically be converted back into the vanilla PetrolLighter.
+
 # Types.xml
 
 <pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper"><span style="color:#008073; ">&lt;?</span><span style="color:#e66170; font-weight:bold; ">xml</span><span style="color:#008073; "> </span><span style="color:#008073; ">version</span><span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#007d45; ">1.0</span><span style="color:#02d045; ">"</span><span style="color:#008073; "> </span><span style="color:#008073; ">encoding</span><span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">UTF-8</span><span style="color:#02d045; ">"</span><span style="color:#008073; "> </span><span style="color:#008073; ">standalone</span><span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#0f4d75; ">yes</span><span style="color:#02d045; ">"</span><span style="color:#008073; ">?&gt;</span></span>
@@ -88,11 +96,3 @@ A petrol lighter lasts for about 15 minutes of continuous use, while a Zippo las
 <span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">usage</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Village</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
 <span class="line_wrapper">    <span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">type</span><span style="color:#fb8400; ">&gt;</span></span>
 <span class="line_wrapper"><span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">types</span><span style="color:#fb8400; ">&gt;</span></span></pre>
-
-# Master Config
-
-This mod has a ServerSideModEnabled master config in ZenModPack.json.
-
-If enabled, then all vanilla petrol lighters (PetrolLighter) will automatically be converted into my custom version of the vanilla lighter (ZenPetrolLighter). This version acts like the zippo and must be 'turned on' before it can be used.
-
-If disabled, then all my ZenPetrolLighter items will automatically be converted back into the vanilla PetrolLighter.
