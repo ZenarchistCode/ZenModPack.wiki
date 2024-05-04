@@ -37,7 +37,7 @@ The 3D models were free on Sketchfab under the CC Attribution license.
 
 # Master Config
 
-To disable the ability to craft this item, set `ZenCarWorkench` to 0 in the master ZenModPack.json config `%server_profile/Zenarchist/ZenModPack.json`
+To disable this mod set `"ZenCarWorkbench": 0` in `%server_profile/Zenarchist/ZenModPack.json`
 
 # Types.xml
 
