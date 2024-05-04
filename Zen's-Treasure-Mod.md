@@ -28,9 +28,11 @@ If you only use one season, then you can just set the `photo##.paa` texture up a
 
 My server uses a custom `#ifdef WINTER` to tell if it's winter or summer so that I can just add/remove the winter define PBO whenever I swap between snow and 'vanilla'/summer, and this define triggers winter-specific code to be enabled/disabled based on the season.
 
-This means that if you don't have the "#ifdef WINTER" and aren't fussed about swapping seasons then the mod will always use the default `photo01.paa`, `photo02.paa` etc texture for each photo.
+This means that if you don't use the "#ifdef WINTER" on your own server and you aren't fussed about swapping seasons or having the photo change between a winter and summer version, then the mod will always use the default `photo01.paa`, `photo02.paa` etc texture for each photo.
 
-So if you're not swapping between seasons that means you can define new photos very quickly - here are some config examples:
+Basically, when I swap between summer and winter, all photo textures will swap to the corresponding season without needing to spawn new photo items in or have a winter version of each item - but most of you won't need to worry about that unless you want to mimic my server's seasonal style.
+
+That means you can define new photos very quickly - here are some config examples:
 
 <pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">    <span style="color:#9999a9; ">//! LIVONIA PHOTO CONFIG:</span></span>
 <span class="line_wrapper">    <span style="color:#e66170; font-weight:bold; ">class</span> ZenTreasure_Photo01 <span style="color:#b060b0; ">:</span> ZenTreasure_PhotoBase</span>
