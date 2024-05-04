@@ -12,4 +12,4 @@ As with all my mods, this mod is open-source and repacking is allowed - do what 
 
 # Master Config
 
-To disable this mod set `"ZenOpenCansRock": 0` in `%server_profile/Zenarchist/ZenModPack.json`
+To disable this mod set `"ZenOpenCansRock": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
