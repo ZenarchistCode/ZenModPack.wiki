@@ -7,6 +7,7 @@
 * [Broken Glasses](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Broken-Glasses)
 * [Car Workbench](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Car-Workbench)
 * [Catch Rain](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Catch-Rain)
+* [Cause of Death](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Cause-of-Death)
 * [Ear Plugs](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Ear-Plugs)
 * [Firewood Piles](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Firewood-Piles)
 * [Immersive Login](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Immersive-Login)
