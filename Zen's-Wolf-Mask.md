@@ -1,3 +1,5 @@
+![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/e5fb59ad-13f3-42e0-b03e-b9436acc25e8)
+
 # What Is This?
 
 This mod adds a craftable and wearable wolf head-dress.
