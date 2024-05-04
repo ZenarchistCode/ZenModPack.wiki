@@ -16,7 +16,9 @@ In other words: only people who have found and read the photo's treasure message
 
 All photos MUST be contained within `ZenTreasure.pbo`
 
-You will need to modify my ZenTreasure.pbo file and re-pack it to add new photos. This is because the TreasurePhoto item uses a script to set its textures automatically based on the photo number.
+You will need to modify my ZenTreasure.pbo file and re-pack it to add new photos. This is because the TreasurePhoto item uses a script to set its textures automatically based on the photo number. The file path looks like this: `SetObjectTexture(0, "ZenTreasure/data/photos/photo" + photoNumber + ".paa");`
+
+So for example, the photo texture for `ZenTreasure_Photo01` would be placed in `ZenTreasure/data/photos/photo01.paa` and the mod will automatically assign that texture to the photo item without needing to mess with hidden selection textures etc anywhere else, it's all automatic.
 
 I designed this mod so that it would be super, super fast to add new photos - just set a stash position, write a short text description, set a preset loot config type, and take a screenshot in-game and convert the image to `photo##.paa` or `photo##_winter.paa` for the actual photo texture. It only takes a couple minutes to add a new treasure photo.
 
