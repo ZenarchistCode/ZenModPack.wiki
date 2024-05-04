@@ -34,4 +34,4 @@ So check out the source code if you're wanting to add dynamic interactions to ot
 
 # Master Config
 
-To disable this mod set `"ZenFireWood": 0` in `%server_profile/Zenarchist/ZenModPack.json`
+To disable this mod set `"ZenFireWood": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
