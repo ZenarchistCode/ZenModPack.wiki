@@ -28,7 +28,7 @@ You can kill a player for exiting the game before their logout timer finishes (d
 
 I've designed the mod to limit its impact on server performance, there shouldn't be any issues with the default config even on high pop servers.
 
-If you turn the 'TriggerOnBulletImpactRadius' setting on, there may be a hit to performance on servers with lots of gunfire as every time a bullet impacts a surface the server will scan for nearby players to flag as being in combat. This feature is experimental and it's disabled by default. It shouldn't really be needed, the default method for detecting gunshots at players should suffice in 99% of circumstances.
+If you turn the `TriggerOnBulletImpactRadius` setting on, there may be a hit to performance on servers with lots of gunfire as every time a bullet impacts a surface the server will scan for nearby players to flag as being in combat. This feature is experimental and it's disabled by default. It shouldn't really be needed, the default method for detecting gunshots at players should suffice in 99% of circumstances.
 
 The mod may potentially be less accurate at detecting gunshots fired at players more than 1km away especially if the player raises their rifle to compensate for bullet drop, but in my testing it seems to work most of the time at long distances and I had no issues detecting close-quarters gunfights.
 
