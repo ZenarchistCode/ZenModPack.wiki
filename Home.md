@@ -2,7 +2,7 @@
 
 This is a mod pack containing all of my stable mods.
 
-These mods either don't affect game mechanics in a major way (eg. ZenSleep is not included), or if they mods do affect game mechanics, they come with a server-side config to turn them on or off as desired.
+These mods either don't affect game mechanics in a major way (eg. ZenSleep & ZenVirus is not included), or if they mods do affect game mechanics, they come with a server-side config to turn them on or off as desired.
 
 This pack will contain the latest versions of each mod, with all bugfixes/improvements applied. These improvements may not be applied to the standalone versions of my mods due to lack of time to maintain everything - this is another reason why I made this modpack, to keep all my mods in one place.
 
