@@ -1,3 +1,7 @@
+![zippo](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/edf70583-2075-4ad1-8d8f-890a89ab5472)
+
+# ZenZippo
+
 This mod adds a refillable Zippo lighter to the game, complete with a flame and light source.
 
 The Zippo can be refilled using gasoline from bottles and jerry cans.
