@@ -12,4 +12,5 @@
 * [Firewood Piles](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Firewood-Piles)
 * [Immersive Login](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Immersive-Login)
 * [Leftover Junk](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Leftovers-Junk)
+* [Repairable Pumps](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Pumps)
 * [Zippo Lighter](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zippo-Lighter)
