@@ -10,83 +10,84 @@ A petrol lighter lasts for about 15 minutes of continuous use, while a Zippo las
 
 # Types.xml
 
-`
-	<!-- ZenZippo -->
-    <type name="ZenPetrolLighter">
-        <nominal>9</nominal>
-        <lifetime>14400</lifetime>
-        <restock>3600</restock>
-        <min>6</min>
-        <quantmin>20</quantmin>
-        <quantmax>100</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
-        <category name="tools"/>
-        <tag name="shelves"/>
-        <usage name="Village"/>
-    </type>
-	<type name="ZenZippoLighter">
-        <nominal>2</nominal>
-        <lifetime>14400</lifetime>
-        <restock>1800</restock>
-        <min>1</min>
-        <quantmin>20</quantmin>
-        <quantmax>100</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
-        <category name="tools"/>
-        <tag name="shelves"/>
-        <usage name="Village"/>
-		<usage name="Hunting"/>
-		<usage name="Military"/>
-    </type>
-	<type name="ZenZippoLighter_Peace">
-        <nominal>2</nominal>
-        <lifetime>14400</lifetime>
-        <restock>1800</restock>
-        <min>1</min>
-        <quantmin>20</quantmin>
-        <quantmax>100</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
-        <category name="tools"/>
-        <tag name="shelves"/>
-        <usage name="Village"/>
-		<usage name="Hunting"/>
-		<usage name="Military"/>
-    </type>
-	<type name="ZenZippoLighter_Anarchy">
-        <nominal>2</nominal>
-        <lifetime>14400</lifetime>
-        <restock>1800</restock>
-        <min>1</min>
-        <quantmin>20</quantmin>
-        <quantmax>100</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
-        <category name="tools"/>
-        <tag name="shelves"/>
-        <usage name="Village"/>
-		<usage name="Hunting"/>
-		<usage name="Military"/>
-    </type>
-	<type name="ZenZippoLighter_Zenarchist">
-        <nominal>1</nominal>
-        <lifetime>14400</lifetime>
-        <restock>1800</restock>
-        <min>1</min>
-        <quantmin>20</quantmin>
-        <quantmax>100</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
-        <category name="tools"/>
-        <tag name="shelves"/>
-        <usage name="Village"/>
-		<usage name="Hunting"/>
-		<usage name="Military"/>
-		<value name="Tier3"/>
-    </type>
-`
+<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper"><span style="color:#008073; ">&lt;?</span><span style="color:#e66170; font-weight:bold; ">xml</span><span style="color:#008073; "> </span><span style="color:#008073; ">version</span><span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#007d45; ">1.0</span><span style="color:#02d045; ">"</span><span style="color:#008073; "> </span><span style="color:#008073; ">encoding</span><span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">UTF-8</span><span style="color:#02d045; ">"</span><span style="color:#008073; "> </span><span style="color:#008073; ">standalone</span><span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#0f4d75; ">yes</span><span style="color:#02d045; ">"</span><span style="color:#008073; ">?&gt;</span></span>
+<span class="line_wrapper"><span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">types</span><span style="color:#ff8906; ">&gt;</span></span>
+<span class="line_wrapper">    <span style="color:#9999a9; ">&lt;!--</span><span style="color:#9999a9; "> Zippo </span><span style="color:#9999a9; ">--&gt;</span></span>
+<span class="line_wrapper">    <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">type</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenZippoLighter</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">nominal</span><span style="color:#ff8906; ">&gt;</span>2<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">nominal</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">lifetime</span><span style="color:#ff8906; ">&gt;</span>14400<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">lifetime</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">restock</span><span style="color:#ff8906; ">&gt;</span>1800<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">restock</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">min</span><span style="color:#ff8906; ">&gt;</span>1<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">min</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">quantmin</span><span style="color:#ff8906; ">&gt;</span>20<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">quantmin</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">quantmax</span><span style="color:#ff8906; ">&gt;</span>100<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">quantmax</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">cost</span><span style="color:#ff8906; ">&gt;</span>100<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">cost</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">flags</span> count_in_cargo<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> count_in_hoarder<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> count_in_map<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">1</span><span style="color:#02d045; ">"</span> count_in_player<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> crafted<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> deloot<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">category</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">tools</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">tag</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">shelves</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">usage</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Village</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">usage</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Hunting</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">usage</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Military</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">    <span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">type</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">    <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">type</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenZippoLighter_Peace</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">nominal</span><span style="color:#ff8906; ">&gt;</span>2<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">nominal</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">lifetime</span><span style="color:#ff8906; ">&gt;</span>14400<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">lifetime</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">restock</span><span style="color:#ff8906; ">&gt;</span>1800<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">restock</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">min</span><span style="color:#ff8906; ">&gt;</span>1<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">min</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">quantmin</span><span style="color:#ff8906; ">&gt;</span>20<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">quantmin</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">quantmax</span><span style="color:#ff8906; ">&gt;</span>100<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">quantmax</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">cost</span><span style="color:#ff8906; ">&gt;</span>100<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">cost</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">flags</span> count_in_cargo<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> count_in_hoarder<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> count_in_map<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">1</span><span style="color:#02d045; ">"</span> count_in_player<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> crafted<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> deloot<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">category</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">tools</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">tag</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">shelves</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">usage</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Village</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">usage</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Hunting</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">usage</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Military</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">    <span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">type</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">    <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">type</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenZippoLighter_Anarchy</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">nominal</span><span style="color:#ff8906; ">&gt;</span>2<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">nominal</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">lifetime</span><span style="color:#ff8906; ">&gt;</span>14400<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">lifetime</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">restock</span><span style="color:#ff8906; ">&gt;</span>1800<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">restock</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">min</span><span style="color:#ff8906; ">&gt;</span>1<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">min</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">quantmin</span><span style="color:#ff8906; ">&gt;</span>20<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">quantmin</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">quantmax</span><span style="color:#ff8906; ">&gt;</span>100<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">quantmax</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">cost</span><span style="color:#ff8906; ">&gt;</span>100<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">cost</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">flags</span> count_in_cargo<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> count_in_hoarder<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> count_in_map<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">1</span><span style="color:#02d045; ">"</span> count_in_player<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> crafted<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> deloot<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">category</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">tools</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">tag</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">shelves</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">usage</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Village</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">usage</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Hunting</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">usage</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Military</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">    <span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">type</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">    <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">type</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenZippoLighter_Zenarchist</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">nominal</span><span style="color:#ff8906; ">&gt;</span>1<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">nominal</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">lifetime</span><span style="color:#ff8906; ">&gt;</span>14400<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">lifetime</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">restock</span><span style="color:#ff8906; ">&gt;</span>1800<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">restock</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">min</span><span style="color:#ff8906; ">&gt;</span>1<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">min</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">quantmin</span><span style="color:#ff8906; ">&gt;</span>20<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">quantmin</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">quantmax</span><span style="color:#ff8906; ">&gt;</span>100<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">quantmax</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">cost</span><span style="color:#ff8906; ">&gt;</span>100<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">cost</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">flags</span> count_in_cargo<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> count_in_hoarder<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> count_in_map<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">1</span><span style="color:#02d045; ">"</span> count_in_player<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> crafted<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> deloot<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">category</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">tools</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">tag</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">shelves</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">usage</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Village</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">usage</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Hunting</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">usage</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Military</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">value</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Tier3</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">    <span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">type</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">    <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">type</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenPetrolLighter</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">nominal</span><span style="color:#ff8906; ">&gt;</span>9<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">nominal</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">lifetime</span><span style="color:#ff8906; ">&gt;</span>14400<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">lifetime</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">restock</span><span style="color:#ff8906; ">&gt;</span>3600<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">restock</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">min</span><span style="color:#ff8906; ">&gt;</span>6<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">min</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">quantmin</span><span style="color:#ff8906; ">&gt;</span>20<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">quantmin</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">quantmax</span><span style="color:#ff8906; ">&gt;</span>100<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">quantmax</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">cost</span><span style="color:#ff8906; ">&gt;</span>100<span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">cost</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">flags</span> count_in_cargo<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> count_in_hoarder<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> count_in_map<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">1</span><span style="color:#02d045; ">"</span> count_in_player<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> crafted<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span> deloot<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">0</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">category</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">tools</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">tag</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">shelves</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">        <span style="color:#ff8906; ">&lt;</span><span style="color:#f6c1d0; ">usage</span> name<span style="color:#d2cd86; ">=</span><span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Village</span><span style="color:#02d045; ">"</span><span style="color:#ff8906; ">/&gt;</span></span>
+<span class="line_wrapper">    <span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">type</span><span style="color:#fb8400; ">&gt;</span></span>
+<span class="line_wrapper"><span style="color:#fb8400; ">&lt;/</span><span style="color:#f6c1d0; ">types</span><span style="color:#fb8400; ">&gt;</span></span></pre>
 
 # Master Config
 
