@@ -4,6 +4,8 @@
 
 This mod adds ear plugs to reduce volume in-game.
 
+It's based on code written originally by [DaemonForge](https://github.com/DaemonForge/DayZ-EarPlugs).
+
 Press `N` by default to put the ear plugs in, and press `+` and `-` to increase/decrease the sound.
 
 # Master Config
