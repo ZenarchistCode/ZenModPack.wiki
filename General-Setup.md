@@ -25,3 +25,9 @@ And either paste in the XML files included inside the mod folder, or create thes
 This will keep all my mod's types entries separate from other mods + the vanilla XMLs.
 
 For those new to server admin, you can do this for any mod's `types.xml` and you can even split up the vanilla types.xml to separate food/ammo/weapons etc to keep things better organized.
+
+# Templates & Examples
+
+Inside the mod folder from the Steam Workshop of this packed mod, you will find a bunch of example templates & config copied directly from my server at HardcoreDayZ.com
+
+This is probably the best resource for learning how everything works particularly with my `types.xml` config and the more complex mods with JSON config, like my Treasure mod in particular which has a bunch of loot categories and pre-defined loot config etc.
