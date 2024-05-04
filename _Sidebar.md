@@ -13,4 +13,5 @@
 * [Immersive Login](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Immersive-Login)
 * [Leftover Junk](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Leftovers-Junk)
 * [Repair Pumps](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Pumps)
+* [Repair Wells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Wells)
 * [Zippo Lighter](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zippo-Lighter)
