@@ -14,7 +14,7 @@ In other words: only people who have found and read the photo's treasure message
 
 # How To Add New Photos
 
-All photos MUST be contained within ZenTreasure.pbo
+All photos MUST be contained within `ZenTreasure.pbo`
 
 You will need to modify my ZenTreasure.pbo file and re-pack it to add new photos. This is because the TreasurePhoto item uses a script to set its textures automatically based on the photo number.
 
