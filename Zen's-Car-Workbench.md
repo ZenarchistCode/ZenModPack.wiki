@@ -6,7 +6,9 @@ This mod adds a craftable vehicle toolbench storage item to the game.
 
 # Recipe:
 
-Use 60 Nails on 5 Sheet Metal to craft the kit. Use a screwdriver to de-craft the workbench back into a kit.
+Use 60 Nails on 5 Sheet Metal to craft the kit. 
+
+Use a screwdriver to de-craft the workbench back into a kit.
 
 # Storage:
 
