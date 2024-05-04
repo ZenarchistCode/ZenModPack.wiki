@@ -4,4 +4,4 @@
 ***
 * [Car Workbench](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Car-Workbench)
 * [Firewood Piles](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Firewood-Piles)
-* [Zippo](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenZippoLighter)
+* [Zippo Lighter](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenZippoLighter)
