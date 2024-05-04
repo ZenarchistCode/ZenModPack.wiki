@@ -10,4 +10,4 @@ The causes are configurable in the server-side json file (for changing the text/
 
 # Master Config
 
-To disable this mod set `"ZenCauseOfDeath": 0` in `%server_profile/Zenarchist/ZenModPack.json`
+To disable this mod set `"ZenCauseOfDeath": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
