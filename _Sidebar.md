@@ -23,7 +23,7 @@ Mods which directly affect game mechanics:
 * [Time Bomb](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Time-Bomb)
 
 # Loot / Objects
-Mods which simply add loot the game through types.xml:
+Mods which add loot the game via types.xml:
 * [Artillery Strikes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Artillery-Strikes)
 * [Camo Net Ghillie](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camo-Net-Ghillie)
 * [Camo Net Shelter](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camo-Net-Shelter)
