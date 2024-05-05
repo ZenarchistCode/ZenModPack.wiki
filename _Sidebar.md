@@ -44,6 +44,7 @@ Mods which purely run server-side:
 * [Leftover Junk](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Leftovers-Junk)
 * [Persistent Trees](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Persistent-Trees)
 * [Player Graves](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Player-Graves)
+* [Static Barbed Wire](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Static-Barbed-Wire)
 * [Treasure](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treasure-Mod)
 * [Treesplosions](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treesplosions)
 * [Weather Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Weather-Config)
