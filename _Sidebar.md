@@ -21,6 +21,7 @@
 * [Firewood Piles](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Firewood-Piles)
 * [Fire Fuel](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Fire-Fuel)
 * [Immersive Login](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Immersive-Login)
+* [Inventory Animation](https://github.com/ZenarchistCode/ZenModPack/wiki/Inventory-Animation)
 * [Leftover Junk](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Leftovers-Junk)
 * [Notes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Notes)
 * [Persistent Trees](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Persistent-Trees)
