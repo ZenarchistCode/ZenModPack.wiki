@@ -10,7 +10,9 @@ My version of this mod has only one major difference: the weather config in the 
 
 This means you can have thunderstorms/blizzards/etc weather events be more rare than regular rain/snow/clear weather etc.
 
-There is more info on how the mod works inside the actual source code for those who know how to read it, but for most server owners all you really need to know is how to configure the weather config which I'll explain below.
+There is more info on how the mod works in the form of comments inside the actual source code for those who know how to read it - check out `ZenModPack/scripts/4_world/Plugins/PluginBase/PluginZenWeatherConfig.c`
+
+But for most server owners all you really need to know is how to configure the weather config which I'll explain below.
 
 # ZenWeather.json Config
 
