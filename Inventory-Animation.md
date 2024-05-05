@@ -4,7 +4,7 @@
 
 My modpack includes the great mod created by affenb3rt called [ViewInventoryAnimation](https://steamcommunity.com/sharedfiles/filedetails/?id=2833363308).
 
-It adds an animation to make it obvious when another player is looking inside their inventory, making the player character model 'search' their clothing.
+It adds an animation to make it obvious when another player is looking inside their inventory, making the player character 'search' their clothing.
 
 I've stripped out most of the config, when you open your inventory your character preview screen is not animated - only other players can see the animation.
 
