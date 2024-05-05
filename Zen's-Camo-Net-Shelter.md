@@ -11,3 +11,18 @@ The shelter only has 40 storage slots but also has a bag slot and a weapon slot 
 # Master Config
 
 To disable this mod set `"ZenCamoCamp": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+
+# Types.xml
+
+<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">&lt;?xml version="1.0" encoding="UTF-8" standalone="yes"?&gt;</span>
+<span class="line_wrapper">&lt;types&gt;</span>
+<span class="line_wrapper">    &lt;!-- Camo net shelter --&gt;</span>
+<span class="line_wrapper">    &lt;type name="Zen_ImprovisedShelter"&gt;</span>
+<span class="line_wrapper">        &lt;lifetime&gt;1209600&lt;/lifetime&gt;</span>
+<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/&gt;</span>
+<span class="line_wrapper">    &lt;/type&gt;</span>
+<span class="line_wrapper">    &lt;type name="Zen_CamoShelterKit"&gt;</span>
+<span class="line_wrapper">        &lt;lifetime&gt;14400&lt;/lifetime&gt;</span>
+<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/&gt;</span>
+<span class="line_wrapper">    &lt;/type&gt;</span>
+<span class="line_wrapper">&lt;/types&gt;</span></pre>
