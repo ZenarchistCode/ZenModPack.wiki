@@ -1,5 +1,3 @@
 # Repacking / Source Code
 
-All of my mods are open-source. You can repack them if you like, but keep in mind any future updates will not be automatically applied so make sure to check back from time to time for bugfixes and improvements.
-
-My mods are published under the license CC0 "[No Rights Reserved](https://creativecommons.org/public-domain/cc0/)", which means you can do whatever you like with the code and no credit is necessary. Enjoy!
+All of my mods are open-source. You can repack them if you like, but keep in mind any future updates will not be automatically applied so make sure to check back from time to time for bugfixes and improvements. My mods are published under the license CC0 "[No Rights Reserved](https://creativecommons.org/public-domain/cc0/)", which means you can do whatever you like with the code and no credit is necessary. Enjoy!
