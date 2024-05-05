@@ -42,7 +42,9 @@ Basically it's an invisible static boombox works like a visible one but it's inv
 
 # Adding New Music
 
-Adding new music/audio cassettes is fairly easy, you just need to export the audio file you want to play as a `.ogg` file (I use the free program [Audacity](https://www.audacityteam.org/)) and pack it into the `ZenMusic.pbo` file or any other cassette music file. Here is an example config of how to do this:
+Adding new music/audio cassettes is fairly easy, you just need to export the audio file you want to play as a `.ogg` file (I use the free program [Audacity](https://www.audacityteam.org/)) and pack it into the `ZenMusic.pbo` mod file then add it to your server modpack. 
+
+Here is an example config of how to do this in raw `*.cpp` code, but check the ZenMusic.pbo file in my official Steam workshop modpack for a more detailed example:
 
 <pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">class CfgPatches</span>
 <span class="line_wrapper">{</span>
