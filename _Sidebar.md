@@ -27,6 +27,7 @@
 * [Time Bomb](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Time-Bomb)
 * [Tire Rack](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Tire-Rack)
 * [Treasure](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treasure-Mod)
+* [Treesplosions](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treesplosions)
 * [Weather Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Weather-Config)
 * [Wolf Mask](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Wolf-Mask)
 * [Zippo Lighter](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zippo-Lighter)
