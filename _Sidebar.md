@@ -17,6 +17,7 @@ Mods which directly affect game mechanics:
 * [Fire Fuel](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Fire-Fuel)
 * [Immersive Login](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Immersive-Login)
 * [Inventory Animation](https://github.com/ZenarchistCode/ZenModPack/wiki/Inventory-Animation)
+* [Music](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Music-Mod)
 * [Notes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Notes)
 * [Repair Pumps](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Pumps)
 * [Repair Wells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Wells)
