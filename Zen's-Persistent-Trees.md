@@ -27,3 +27,20 @@ When the server starts up it checks the timer for each saved tree, and if the ti
 This mod is intended for hardcore servers, it makes basebuilding and survival a little more challenging and interesting by not being able to farm all the trees around your base after each restart making logs, planks and firewood a more valuable resources in some circumstances. And just makes the world feel more "lived in" across server restarts.
 
 Only catch is you can no longer use cut-down trees or bushes to track players, but if a player leaves sticks/logs/firewood behind then you know it was cut down recently as these do not spawn when my mod cuts down the trees.
+
+# ZenTreesConfig.json Config
+
+You can modify the config for this mod in `%server_profile/Zenarchist/ZenTreesConfig.json`
+
+<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">{</span>
+<span class="line_wrapper">    "ConfigVersion": "2", // Don't touch</span>
+<span class="line_wrapper">    "TimeToRespawn": 259200, // Time in seconds until a tree respawns</span>
+<span class="line_wrapper">    "TreeHard": 1, // 0/1 turns off/on large trees</span>
+<span class="line_wrapper">    "TreeSoft": 1, // 0/1 turns off/on small trees</span>
+<span class="line_wrapper">    "BushHard": 1, // 0/1 turns off/on heavy bushes</span>
+<span class="line_wrapper">    "BushSoft": 1  // 0/1 turns off/on light bushes</span>
+<span class="line_wrapper">}</span></pre>
+
+# Master Config
+
+To disable this mod set `"ZenPersistentTrees": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
