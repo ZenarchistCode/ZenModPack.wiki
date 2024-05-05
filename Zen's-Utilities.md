@@ -1,10 +1,12 @@
 # What Is This?
 
-This is not really a mod, just a handful of quality-of-life functions and features to assist in my own mod functionality.
+This is not really a gameplay mod, just a handful of quality-of-life functions and features to assist in my own mod functionality.
 
-For example there is some advanced logging features that allows me to log text with timestamps to various files in folders organized by date based on their gameplay category.
+For example there are some advanced logging features that allows me to log text with timestamps to various files in folders organized by date based on their gameplay category, and some custom functions to assist with various things like moving inventories between objects etc.
 
-It does come with some config however, so this wiki will explain what the various config does.
+It's mainly for mod developers who want to build on my mod base/modpack code - to see the utility functions check `ZenModPack/scripts/4_world/classes/ZenMods/ZenFunctions/ZenFunctions.c`
+
+It does come with some basic config however, so this wiki will explain what the various config does.
 
 # ZenUtilities.json
 
