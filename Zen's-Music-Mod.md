@@ -67,11 +67,26 @@ Adding new music/audio cassettes is fairly easy, you just need to export the aud
 <span class="line_wrapper">        scope = 2;</span>
 <span class="line_wrapper">        displayName = "Un Dia En Granada - Vendla";</span>
 <span class="line_wrapper">        descriptionShort = "Un Dia En Granada - Vendla";</span>
-<span class="line_wrapper">        playSeconds = 192;</span>
+<span class="line_wrapper">        playSeconds = 192; // Set this to how many seconds the track plays (required for syncing playback to all clients)</span>
 <span class="line_wrapper">        //isMusic = 0;</span>
 <span class="line_wrapper">        //copyrighted = 1;</span>
 <span class="line_wrapper">    }</span>
 <span class="line_wrapper">}</span>
+<span class="line_wrapper"></span>
+<span class="line_wrapper">class CfgSoundShaders</span>
+<span class="line_wrapper">{</span>
+<span class="line_wrapper">    class Zen_Cassette_SoundShader_Base;</span>
+<span class="line_wrapper"></span>
+<span class="line_wrapper">    // Trader music - NOTE: SoundShader classname must match CfgVehicles classname (Zen_Cassette_Trader1 etc)</span>
+<span class="line_wrapper">    class Zen_Cassette_Trader1_SoundShader : Zen_Cassette_SoundShader_Base { samples[] = { { "ZenMusic\data\sounds\trader1", 1 } }; };</span>
+<span class="line_wrapper">}</span>
+<span class="line_wrapper"></span>
+<span class="line_wrapper">class CfgSoundSets</span>
+<span class="line_wrapper">{</span>
+<span class="line_wrapper">    // Trader songs - NOTE: Make sure soundShader[] matches the cfg from above for each tape ^</span>
+<span class="line_wrapper">    class Zen_Cassette_Trader1_SoundSet { soundShaders[] = { "Zen_Cassette_Trader1_SoundShader" }; };</span>
+<span class="line_wrapper">}</span>
+<span class="line_wrapper"></span></pre>
 <span class="line_wrapper"></span>
 <span class="line_wrapper">class CfgSoundShaders</span>
 <span class="line_wrapper">{</span>
