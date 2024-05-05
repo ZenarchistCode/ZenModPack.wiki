@@ -19,6 +19,7 @@ Mods which directly affect game mechanics:
 * [Inventory Animation](https://github.com/ZenarchistCode/ZenModPack/wiki/Inventory-Animation)
 * [Music](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Music-Mod)
 * [Notes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Notes)
+* [Pimp My Ride](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Pimp-My-Ride)
 * [Repair Pumps](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Pumps)
 * [Repair Wells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Wells)
 * [Time Bomb](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Time-Bomb)
