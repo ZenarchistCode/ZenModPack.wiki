@@ -36,6 +36,7 @@ Mods which add loot the game via types.xml:
 * [Zippo Lighter](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zippo-Lighter)
 
 # Server-Side Mods
+Mods which purely run server-side:
 * [Chicken Coops](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Chicken-Coops)
 * [Firewood Piles](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Firewood-Piles)
 * [Leftover Junk](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Leftovers-Junk)
