@@ -17,6 +17,7 @@
 * [Cause of Death](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Cause-of-Death)
 * [Chess Board](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Chess)
 * [Chicken Coops](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Chicken-Coops)
+* [Concussion Grenade](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Concussion-Grenade)
 * [Crafting Sounds](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Crafting-Sounds)
 * [Ear Plugs](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Ear-Plugs)
 * [Firewood Piles](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Firewood-Piles)
