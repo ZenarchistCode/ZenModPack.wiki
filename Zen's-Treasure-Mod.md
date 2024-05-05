@@ -1,3 +1,5 @@
+![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/31fe2edc-0709-4437-83ce-bb771d51d7ca)
+
 # What Is This?
 
 My treasure photo mod is inspired by [Hunterz' Treasure mod](https://steamcommunity.com/workshop/filedetails/?id=1982919196), but his mod lacked features I needed, so I made my own version of that same idea.
