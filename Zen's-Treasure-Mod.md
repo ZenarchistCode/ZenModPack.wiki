@@ -1,4 +1,4 @@
-![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/31fe2edc-0709-4437-83ce-bb771d51d7ca)
+![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/c0477648-f21e-4b56-86ca-f79b89ce46f1)
 
 # What Is This?
 
