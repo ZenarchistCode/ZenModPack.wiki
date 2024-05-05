@@ -46,4 +46,4 @@ Keep in mind that any modded items will only drop empty versions of themselves a
 
 To disable this mod set `"ZenLeftovers": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
 
-NOTE: This will not disable the action of getting junk from cardboard boxes (eg. empty cereal boxes) - that action requires sync'ing this config to the client and I decided not to bother because I figure it's not a big deal. But if you really want to stop players getting paper from cereal boxes, modify the action condition for `ActionGetJunkPaper.c`
+**NOTE:** This will not disable the action of getting junk from cardboard boxes (eg. empty cereal boxes) - that action requires sync'ing this config to the client and I decided not to bother because I figure it's not a big deal. But if you really want to stop players getting paper from empty cereal boxes + rice + powdered milk, modify the action condition for `ActionGetJunkPaper.c`
