@@ -4,6 +4,8 @@
 * [Master Mod Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config)
 * [Zen Utilities / Logger](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Utilities)
 ***
+
+# Mod Config Guides
 * [Anti-Combat Log](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Anti%E2%80%90Combat-Logout)
 * [Auto-Run](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-AutoRun)
 * [Broken Glasses](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Broken-Glasses)
