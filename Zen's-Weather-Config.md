@@ -4,13 +4,15 @@
 
 This is a modified version of affenb3rt's [PresetWeather mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2844108808).
 
-My version of this mod has only one difference: the weather config in the JSON file is randomized using weighted chance rather than simply picking a random array element.
+Obviously a huge shout-out to affenb3rt for releasing his mods open-source and allowing modders like myself to modify and redistribute his code.
 
-This means you can have thunderstorms/blizzards rarer than regular rain/snow/clear weather etc.
+My version of this mod has only one major difference: the weather config in the JSON file is randomized using weighted chance rather than simply picking a random array element.
 
-There is more info on how the mod works inside the source code, but for server owners all you really need to know is how to configure the weather config.
+This means you can have thunderstorms/blizzards/etc weather events be more rare than regular rain/snow/clear weather etc.
 
-# Weather.json Config
+There is more info on how the mod works inside the actual source code for those who know how to read it, but for most server owners all you really need to know is how to configure the weather config which I'll explain below.
+
+# ZenWeather.json Config
 
 This mod is disabled by default since it affects the weather system which is a core element of any server. Many server owners probably do not want to override their vanilla game weather with this config, so if you want to use this mod you'll need to enable it in the Master Config (instructions below).
 
@@ -18,9 +20,15 @@ When you run your server for the first time with this mod enabled it will genera
 
 This is the file path:
 
-`%server_root/mpmissions/map_name/weather.json`
+`%server_root/profiles/Zenarchist/ZenWeather.json`
 
-And here is a description of each config setting:
+The mod will automatically generate a `ZenWeather.json` config file with some preset settings in it, but these will need to be tweaked as they have not been tested thoroughly and were just provided as an example template. 
+
+My server alternates between summer/winter so my weather config is a bit more complex than most servers will require, so I did not include my server's config as a template.
+
+But to add your own presets is fairly easy, just set the transition and duration time to 2-3 minutes per preset and set `"DebugOn": 1` in the config to test weather configs and see text messages in-game and in your server's script logs explaining what the weather system is doing.
+
+Here is a description of each config setting:
 
 <pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">[</span>
 <span class="line_wrapper">    {</span>
