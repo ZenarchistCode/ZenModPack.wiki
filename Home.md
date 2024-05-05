@@ -8,7 +8,7 @@ These mods either don't affect game mechanics in a major way (ie. ZenSleep & Zen
 
 This pack will contain the latest versions of my best mods, with all bugfixes/improvements applied.
 
-These improvements may or may not be applied to the standalone versions of my mods due to lack of time to maintain everything, so if you use a lot of my mods then I recommended using this modpack instead of the individual repacked mods and just turn off the mods you don't want active in the master config. 
+These improvements may or may not be applied to the standalone versions of my mods due to lack of time to maintain everything, so if you use a lot of my mods then I recommended using this modpack instead of the individual repacked mods and just turn off the mods you don't want active in the [Master Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config). 
 
 This is another reason why I made this modpack - to keep all my mods organized and in one place.
 
