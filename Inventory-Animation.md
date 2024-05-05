@@ -8,7 +8,7 @@ It adds an animation to make it obvious when another player is looking inside th
 
 I've stripped out most of the config, when you open your inventory your character preview screen is not animated - only other players can see the animation.
 
-The delay is set to 2 seconds by default. But if you want to change this, modify `ANIMATION_DELAY` in `ZenModPack/scripts/3_game/config/InventoryAnimation/VIASettings.c` and repack the mod.
+The delay is set to 2 seconds by default which I've found to be the perfect setting on my server. But if you want to change this, modify `ANIMATION_DELAY` in `ZenModPack/scripts/3_game/config/InventoryAnimation/VIASettings.c` and repack the mod.
 
 # Master Config
 
