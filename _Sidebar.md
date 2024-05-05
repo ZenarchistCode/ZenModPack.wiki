@@ -11,6 +11,7 @@
 * [Car Workbench](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Car-Workbench)
 * [Catch Rain](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Catch-Rain)
 * [Cause of Death](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Cause-of-Death)
+* [Chess Board](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Chess)
 * [Ear Plugs](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Ear-Plugs)
 * [Firewood Piles](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Firewood-Piles)
 * [Fire Fuel](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Fire-Fuel)
