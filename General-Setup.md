@@ -1,3 +1,7 @@
+# Requirements
+
+This modpack requires [Community Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) mod to work.
+
 # General Setup Guide
 
 The first thing I recommend doing is setting up a custom types.xml folder structure to keep all my mod entries separate from other mods and vanilla config.
@@ -25,10 +29,6 @@ And either paste in the XML files included inside the mod folder, or create thes
 This will keep all my mod's types entries separate from other mods + the vanilla XMLs.
 
 For those new to server admin, you can do this for any mod's `types.xml` and you can even split up the vanilla types.xml to separate food/ammo/weapons etc to keep things better organized.
-
-# Requirements
-
-This modpack requires [Community Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) mod to work.
 
 # Templates & Examples
 
