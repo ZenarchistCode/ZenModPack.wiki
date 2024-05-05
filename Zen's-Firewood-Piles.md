@@ -39,7 +39,7 @@ So check out the source code if you're wanting to add dynamic interactions to ot
 <pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">{</span>
 <span class="line_wrapper">    "ConfigVersion": "1", // Don't touch this</span>
 <span class="line_wrapper">    "LogsOn": 0, // Turns text logs on/off</span>
-<span class="line_wrapper">    "DebugOn": 0, // Turn on/off debug objects (leave off unless debugging)</span>
+<span class="line_wrapper">    "DebugOn": 0, // Turn on/off debug objects (leave off unless debugging/adding new WoodTypes objects)</span>
 <span class="line_wrapper">    "DumpObjectLocations": 0, // Re-dump the firewood locations (leave off unless changing maps etc)</span>
 <span class="line_wrapper">    "SpawnFirewoodObjects": 1, // Turn on/off the firewood pile spawning</span>
 <span class="line_wrapper">    "NoWoodLeftMessage": "It seems the wood left in this pile is wet and rotten, I can't use this...", // The message for no more wood</span>
