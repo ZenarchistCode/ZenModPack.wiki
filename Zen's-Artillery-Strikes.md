@@ -62,3 +62,31 @@ I recommend removing regular red & green smoke grenades from your loot table whe
 # Master Config
 
 There is no master config for this mod - simply don't add it (or remove it) from your `types.xml` to stop this item from spawning.
+
+# Types.xml
+
+<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">    &lt;!-- Artillery strike grenade --&gt;</span>
+<span class="line_wrapper">    &lt;type name="Zen_ArtillerySmokeGrenade"&gt;</span>
+<span class="line_wrapper">        &lt;nominal&gt;2&lt;/nominal&gt;</span>
+<span class="line_wrapper">        &lt;lifetime&gt;14400&lt;/lifetime&gt;</span>
+<span class="line_wrapper">        &lt;restock&gt;7200&lt;/restock&gt;</span>
+<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
+<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
+<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
+<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
+<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/&gt;</span>
+<span class="line_wrapper">        &lt;category name="weapons"/&gt;</span>
+<span class="line_wrapper">        &lt;usage name="Military"/&gt;</span>
+<span class="line_wrapper">    &lt;/type&gt;</span>
+<span class="line_wrapper">    &lt;type name="Zen_ArtillerySmokeGrenadeChem"&gt;</span>
+<span class="line_wrapper">        &lt;nominal&gt;2&lt;/nominal&gt;</span>
+<span class="line_wrapper">        &lt;lifetime&gt;14400&lt;/lifetime&gt;</span>
+<span class="line_wrapper">        &lt;restock&gt;3600&lt;/restock&gt;</span>
+<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
+<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
+<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
+<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
+<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/&gt;</span>
+<span class="line_wrapper">        &lt;category name="weapons"/&gt;</span>
+<span class="line_wrapper">        &lt;usage name="ContaminatedArea"/&gt;</span>
+<span class="line_wrapper">    &lt;/type&gt;</span></pre>
