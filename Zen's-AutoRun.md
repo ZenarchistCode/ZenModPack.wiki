@@ -1,3 +1,5 @@
+![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/676cfcdb-5b79-4364-805d-c1591e26e1da)
+
 # What Is This?
 
 This is a mod based on code written by [DaemonForge](https://github.com/DaemonForge/dayz-mod-autorun).
