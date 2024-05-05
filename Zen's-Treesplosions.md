@@ -12,6 +12,8 @@ There is a JSON config that allows you to specify the blast radius and what tree
 
 # ZenTreesplosions.json Config
 
+`%server_profile/Zenarchist/ZenTreesplosions.json`
+
 <pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">        {</span>
 <span class="line_wrapper">            "ExplosiveType": "M67Grenade", // Explosive classname</span>
 <span class="line_wrapper">            "Radius": 10, // Explosion radius in meters</span>
