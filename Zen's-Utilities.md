@@ -36,4 +36,4 @@ Here is a description of what each setting does:
 
 # Master Config
 
-To disable all server logs, set `"ZenModLogger": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable my custom server logs set `"ZenModLogger": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
