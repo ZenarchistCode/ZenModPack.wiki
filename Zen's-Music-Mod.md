@@ -61,7 +61,7 @@ Adding new music/audio cassettes is fairly easy, you just need to export the aud
 <span class="line_wrapper">{</span>
 <span class="line_wrapper">    class Zen_Cassette_Base;</span>
 <span class="line_wrapper"></span>
-<span class="line_wrapper">    // Trader guitar music</span>
+<span class="line_wrapper">    // Trader guitar music - NOTE: This is the physical cassette item config that players find in-game as loot.</span>
 <span class="line_wrapper">    class Zen_Cassette_Trader1 : Zen_Cassette_Base</span>
 <span class="line_wrapper">    {</span>
 <span class="line_wrapper">        scope = 2;</span>
@@ -77,28 +77,13 @@ Adding new music/audio cassettes is fairly easy, you just need to export the aud
 <span class="line_wrapper">{</span>
 <span class="line_wrapper">    class Zen_Cassette_SoundShader_Base;</span>
 <span class="line_wrapper"></span>
-<span class="line_wrapper">    // Trader music - NOTE: SoundShader classname must match CfgVehicles classname (Zen_Cassette_Trader1 etc)</span>
+<span class="line_wrapper">    // Trader music - NOTE: SoundShader classname must match CfgVehicles classname (Zen_Cassette_Trader1 etc) - my mod automatically finds the right shader based on the cassette classname</span>
 <span class="line_wrapper">    class Zen_Cassette_Trader1_SoundShader : Zen_Cassette_SoundShader_Base { samples[] = { { "ZenMusic\data\sounds\trader1", 1 } }; };</span>
 <span class="line_wrapper">}</span>
 <span class="line_wrapper"></span>
 <span class="line_wrapper">class CfgSoundSets</span>
 <span class="line_wrapper">{</span>
 <span class="line_wrapper">    // Trader songs - NOTE: Make sure soundShader[] matches the cfg from above for each tape ^</span>
-<span class="line_wrapper">    class Zen_Cassette_Trader1_SoundSet { soundShaders[] = { "Zen_Cassette_Trader1_SoundShader" }; };</span>
-<span class="line_wrapper">}</span>
-<span class="line_wrapper"></span></pre>
-<span class="line_wrapper"></span>
-<span class="line_wrapper">class CfgSoundShaders</span>
-<span class="line_wrapper">{</span>
-<span class="line_wrapper">    class Zen_Cassette_SoundShader_Base;</span>
-<span class="line_wrapper"></span>
-<span class="line_wrapper">    // Trader music</span>
-<span class="line_wrapper">    class Zen_Cassette_Trader1_SoundShader : Zen_Cassette_SoundShader_Base { samples[] = { { "ZenMusic\data\sounds\trader1", 1 } }; };</span>
-<span class="line_wrapper">}</span>
-<span class="line_wrapper"></span>
-<span class="line_wrapper">class CfgSoundSets</span>
-<span class="line_wrapper">{</span>
-<span class="line_wrapper">    // Trader songs</span>
 <span class="line_wrapper">    class Zen_Cassette_Trader1_SoundSet { soundShaders[] = { "Zen_Cassette_Trader1_SoundShader" }; };</span>
 <span class="line_wrapper">}</span>
 <span class="line_wrapper"></span></pre>
