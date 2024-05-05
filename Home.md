@@ -14,4 +14,4 @@ This is another reason why I made this modpack - to keep all my mods organized a
 
 This modpack includes a `#define ZENMODPACK` so you can use `#ifdef ZENMODPACK` to detect/override things if required, or you can just modify the source code and repack the mod.
 
-# This wiki and project is a work-in-progress - check back often!
+# This wiki is a work-in-progress - check back often!
