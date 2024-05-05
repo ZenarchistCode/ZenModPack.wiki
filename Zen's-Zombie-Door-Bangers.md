@@ -6,6 +6,8 @@ This mod adds the ability for zombies/infected to bash open doors.
 
 It's inspired by Liven's [PvZ Mod](https://steamcommunity.com/workshop/filedetails/?id=2051775667) (shout-out to his excellent mods!), but mine uses a slightly different method for detecting door locations based on their open/close sound position.
 
+Note: this mod is NOT compatible with PvZ, use one or the other.
+
 Unlike the amazing PvZ mod which changes many core vanilla zombie features, this mod does not touch anything else to do with zombies.
 
 It just makes aggro'd zombies hit any doors they are standing near until they open. I initially developed it for my Namalsk server where I did not want to run PvZ but still wanted zeds to knock open doors.
