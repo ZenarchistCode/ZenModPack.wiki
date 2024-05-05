@@ -32,6 +32,57 @@ This means you can place fire wood piles out on the ice on Namalsk for example, 
 
 So check out the source code if you're wanting to add dynamic interactions to other static objects other than fire wood piles.
 
+# ZenFirewoodConfig.json
+
+`%server_profile/Zenarchist/ZenFirewoodConfig.json`
+
+<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">{</span>
+<span class="line_wrapper">    "ConfigVersion": "1", // Don't touch this</span>
+<span class="line_wrapper">    "LogsOn": 0, // Turns text logs on/off</span>
+<span class="line_wrapper">    "DebugOn": 0, // Turn on/off debug objects (leave off unless debugging)</span>
+<span class="line_wrapper">    "DumpObjectLocations": 0, // Re-dump the firewood locations (leave off unless changing maps etc)</span>
+<span class="line_wrapper">    "SpawnFirewoodObjects": 1, // Turn on/off the firewood pile spawning</span>
+<span class="line_wrapper">    "NoWoodLeftMessage": "It seems the wood left in this pile is wet and rotten, I can't use this...", // The message for no more wood</span>
+<span class="line_wrapper">    "WoodTypes": [</span>
+<span class="line_wrapper">        {</span>
+<span class="line_wrapper">            "TypeName": "_woodreserve", // The static object classname to attach this to</span>
+<span class="line_wrapper">            "MinWood": 0, // The minimum amount of wood randomly spawned on this pile</span>
+<span class="line_wrapper">            "MaxWood": 6, // The maximum amount of wood randomly spawned on this pile</span>
+<span class="line_wrapper">            "ChanceOfBleed": 0.33000001311302187, // Chance of getting a bleed if not wearing gloves</span>
+<span class="line_wrapper">            "DamageGloves": 10.0, // Damage to gloves when harvesting wood</span>
+<span class="line_wrapper">            "DamageTool": 10.0, // Damage to hatchet/axe/etc when harvesting wood</span>
+<span class="line_wrapper">            "Offset": [ // 3D position offset of this object when attached to static woodpile obj</span>
+<span class="line_wrapper">                0.0,</span>
+<span class="line_wrapper">                0.0,</span>
+<span class="line_wrapper">                0.0</span>
+<span class="line_wrapper">            ],</span>
+<span class="line_wrapper">            "Orient": [ // 3D orientation offset of this object when attached to static woodpile obj</span>
+<span class="line_wrapper">                0.0,</span>
+<span class="line_wrapper">                0.0,</span>
+<span class="line_wrapper">                0.0</span>
+<span class="line_wrapper">            ]</span>
+<span class="line_wrapper">        },</span>
+<span class="line_wrapper">        {</span>
+<span class="line_wrapper">            "TypeName": "_woodpile_forest", // A different static wood pile object</span>
+<span class="line_wrapper">            "MinWood": 0,</span>
+<span class="line_wrapper">            "MaxWood": 6,</span>
+<span class="line_wrapper">            "ChanceOfBleed": 0.33000001311302187,</span>
+<span class="line_wrapper">            "DamageGloves": 10.0,</span>
+<span class="line_wrapper">            "DamageTool": 10.0,</span>
+<span class="line_wrapper">            "Offset": [ // Different offset required for this obj</span>
+<span class="line_wrapper">                0.0,</span>
+<span class="line_wrapper">                0.30000001192092898,</span>
+<span class="line_wrapper">                0.0</span>
+<span class="line_wrapper">            ],</span>
+<span class="line_wrapper">            "Orient": [ // Different orientation required (use DebugOn to see the object rotation)</span>
+<span class="line_wrapper">                90.0,</span>
+<span class="line_wrapper">                0.0,</span>
+<span class="line_wrapper">                90.0</span>
+<span class="line_wrapper">            ]</span>
+<span class="line_wrapper">        }</span>
+<span class="line_wrapper">    ],</span>
+<span class="line_wrapper">    "WoodPositions": [] // List of automatically-detected static firewood locations. Don't touch this.</span></pre>
+
 # Master Config
 
 To disable this mod set `"ZenFireWood": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
