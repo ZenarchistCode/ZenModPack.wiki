@@ -1,4 +1,4 @@
-# Mod Config Guides
+# General Information
 
 * [General Setup Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/General-Setup)
 * [Master Mod Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config)
