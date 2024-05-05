@@ -19,3 +19,11 @@ And here's a video guide on how to add/change fonts: https://youtu.be/KSwArPgOcw
 # Master Config
 
 To disable this mod set `"ZenNotes": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+
+# Types.xml
+
+<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">    &lt;!-- Written notes --&gt;</span>
+<span class="line_wrapper">    &lt;type name="ZenNote"&gt;</span>
+<span class="line_wrapper">        &lt;lifetime&gt;5260000&lt;/lifetime&gt;</span>
+<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/&gt;</span>
+<span class="line_wrapper">    &lt;/type&gt;</span></pre>
