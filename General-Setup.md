@@ -26,6 +26,10 @@ This will keep all my mod's types entries separate from other mods + the vanilla
 
 For those new to server admin, you can do this for any mod's `types.xml` and you can even split up the vanilla types.xml to separate food/ammo/weapons etc to keep things better organized.
 
+# Requirements
+
+This modpack requires [Community Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) mod to work.
+
 # Templates & Examples
 
 Inside the mod folder from the Steam Workshop of this packed mod, you will find a bunch of example templates & config copied directly from my server at HardcoreDayZ.com
