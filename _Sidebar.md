@@ -12,17 +12,23 @@ Mods which affect game mechanics:
 * [Broken Glasses](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Broken-Glasses)
 * [Catch Rain](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Catch-Rain)
 * [Cause of Death](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Cause-of-Death)
+* [Chicken Coops](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Chicken-Coops)
 * [Crafting Sounds](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Crafting-Sounds)
 * [Ear Plugs](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Ear-Plugs)
 * [Fire Fuel](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Fire-Fuel)
+* [Firewood Piles](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Firewood-Piles)
 * [Immersive Login](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Immersive-Login)
 * [Inventory Animation](https://github.com/ZenarchistCode/ZenModPack/wiki/Inventory-Animation)
+* [Leftover Junk](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Leftovers-Junk)
 * [Music](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Music-Mod)
 * [Notes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Notes)
 * [Pimp My Ride](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Pimp-My-Ride)
+* [Player Graves](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Player-Graves)
 * [Repair Pumps](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Pumps)
 * [Repair Wells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Wells)
 * [Time Bomb](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Time-Bomb)
+* [Treasure](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treasure-Mod)
+* [Zombie Door Bangers](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zombie-Door-Bangers)
 
 # Loot / Objects
 Mods which add loot the game:
@@ -38,14 +44,9 @@ Mods which add loot the game:
 * [Zippo Lighter](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zippo-Lighter)
 
 # Server-Side Mods
-Mods which purely run server-side:
-* [Chicken Coops](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Chicken-Coops)
-* [Firewood Piles](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Firewood-Piles)
-* [Leftover Junk](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Leftovers-Junk)
+Mods which run server-side:
 * [Persistent Trees](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Persistent-Trees)
-* [Player Graves](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Player-Graves)
 * [Static Barbed Wire](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Static-Barbed-Wire)
-* [Treasure](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treasure-Mod)
 * [Treesplosions](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treesplosions)
 * [Weather Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Weather-Config)
-* [Zombie Door Bangers](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zombie-Door-Bangers)
+
