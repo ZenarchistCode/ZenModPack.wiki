@@ -1,8 +1,10 @@
 # What Is This?
 
-This mod adds a small glovebox compartment inside vehicles.
+This mod adds a small glovebox compartment inside vehicles (20 slots, 2x 10 rows).
 
 It only adds them to vanilla cars, and it can only be viewed while sitting in the front seat.
+
+Only small items can be placed inside due to the inventory dimensions, so it's only really for storing tiny items (like you would in a real car).
 
 Note: enabling this mod will also enable accessing the inventory while in a car (only the player inventory - not the vehicle inventory, and you cannot view items on the ground outside of the car).
 
