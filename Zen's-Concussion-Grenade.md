@@ -8,14 +8,14 @@ It's basically just a simple re-textured flashbang that deals 100% shock damage 
 
 Just another option for those survivors out there who prefer to take their opponents alive...
 
-# ZenConcussionGrenadeConfig Config
+# ZenConcussionGrenade Config
 
 `%server_profile/Zenarchist/ZenConcussionGrenadeConfig.json`
 
 <pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">{</span>
 <span class="line_wrapper">    "ConfigVersion": "1", // Don't touch this</span>
-<span class="line_wrapper">    "UnconMinTime": 5, // Minimum seconds uncon</span>
-<span class="line_wrapper">    "UnconMaxTime": 10 // Maximum seconds uncon (selected randomly between these two values)</span>
+<span class="line_wrapper">    "UnconMinTime": 120, // Minimum seconds uncon</span>
+<span class="line_wrapper">    "UnconMaxTime": 120  // Maximum seconds uncon (selected randomly between these two values)</span>
 <span class="line_wrapper">}</span></pre>
 
 # Master Config
