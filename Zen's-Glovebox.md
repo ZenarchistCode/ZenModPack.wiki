@@ -12,7 +12,9 @@ _Note: enabling this mod will also enable accessing the inventory while in a car
 
 # Adding Modded Cars
 
-To add the glovebox to modded cars, here is an example *.cpp file config:
+To add the glovebox to modded cars you'll need to add custom `cpp` config.
+
+Here is an example `*.cpp` file config for adding it to an Expansion land rover:
 
 <pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">    // Expansion </span>
 <span class="line_wrapper">    class Expansion_Landrover_Base: CarScript</span>
