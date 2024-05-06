@@ -18,7 +18,6 @@ Mods which affect game mechanics:
 * [Ear Plugs](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Ear-Plugs)
 * [Fire Fuel](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Fire-Fuel)
 * [Firewood Piles](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Firewood-Piles)
-* [Glovebox](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Glovebox)
 * [Immersive Login](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Immersive-Login)
 * [Inventory Animation](https://github.com/ZenarchistCode/ZenModPack/wiki/Inventory-Animation)
 * [Leftover Junk](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Leftovers-Junk)
@@ -30,6 +29,7 @@ Mods which affect game mechanics:
 * [Repair Wells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Wells)
 * [Time Bomb](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Time-Bomb)
 * [Treasure](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treasure-Mod)
+* [Vehicle Glovebox](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Glovebox)
 * [Zombie Door Bangers](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zombie-Door-Bangers)
 
 # Loot / Objects
