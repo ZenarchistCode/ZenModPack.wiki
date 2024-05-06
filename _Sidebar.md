@@ -6,7 +6,7 @@
 ***
 
 # Game Mechanics
-Mods which directly affect game mechanics:
+Mods which affect game mechanics:
 * [Anti-Combat Log](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Anti%E2%80%90Combat-Logout)
 * [Auto-Run](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-AutoRun)
 * [Broken Glasses](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Broken-Glasses)
@@ -25,7 +25,7 @@ Mods which directly affect game mechanics:
 * [Time Bomb](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Time-Bomb)
 
 # Loot / Objects
-Mods which add loot the game via types.xml:
+Mods which add loot the game:
 * [Artillery Strikes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Artillery-Strikes)
 * [Camo Net Ghillie](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camo-Net-Ghillie)
 * [Camo Net Shelter](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camo-Net-Shelter)
