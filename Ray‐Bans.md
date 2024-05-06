@@ -6,9 +6,7 @@ This mod adds wearable ray-ban sunglasses to the game.
 
 # Types.xml
 
-<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">&lt;?xml version="1.0" encoding="UTF-8" standalone="yes"?&gt;</span>
-<span class="line_wrapper">&lt;types&gt;</span>
-<span class="line_wrapper">    &lt;!-- Raybans --&gt;</span>
+<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">    &lt;!-- Raybans --&gt;</span>
 <span class="line_wrapper">    &lt;type name="ZenRaybans_Black"&gt;</span>
 <span class="line_wrapper">        &lt;nominal&gt;6&lt;/nominal&gt;</span>
 <span class="line_wrapper">        &lt;lifetime&gt;14400&lt;/lifetime&gt;</span>
@@ -60,5 +58,4 @@ This mod adds wearable ray-ban sunglasses to the game.
 <span class="line_wrapper">        &lt;category name="clothes"/&gt;</span>
 <span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
 <span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">&lt;/types&gt;</span></pre>
+<span class="line_wrapper">    &lt;/type&gt;</span></pre>
