@@ -8,7 +8,7 @@ It's basically just a simple re-textured flashbang that deals 100% shock damage 
 
 Just another option for those survivors out there who prefer to take their opponents alive...
 
-# ZenConcussionGrenadeConfig.json Config
+# ZenConcussionGrenadeConfig Config
 
 `%server_profile/Zenarchist/ZenConcussionGrenadeConfig.json`
 
