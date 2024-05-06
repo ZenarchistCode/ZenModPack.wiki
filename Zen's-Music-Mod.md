@@ -28,7 +28,7 @@ The good news is this is pretty easy to do - there is a guide below.
 <span class="line_wrapper">    ]</span>
 <span class="line_wrapper">}</span></pre>
 
-Note: enabling `AllowCarInventory` will enable accessing the inventory while in a car (only the player inventory - not the vehicle inventory, and you cannot view items on the ground outside of the car).
+Note: enabling the optional `AllowCarInventory` setting will enable accessing the inventory while in a car (only the player inventory - not the vehicle inventory, and you cannot view items on the ground outside of the car). This allows players to swap cassettes while in a vehicle.
 
 # Static Boombox
 
