@@ -28,6 +28,8 @@ The good news is this is pretty easy to do - there is a guide below.
 <span class="line_wrapper">    ]</span>
 <span class="line_wrapper">}</span></pre>
 
+Note: enabling `AllowCarInventory` will enable accessing the inventory while in a car (only the player inventory - not the vehicle inventory, and you cannot view items on the ground outside of the car).
+
 # Static Boombox
 
 The static boombox is a boombox that can be placed at the trader/safe zones/etc which players can interact with (play/pause/next song/volume up/down), but cannot move the boombox or take the cassette or place any cassette inside. The song list is randomly selected based on the cassette types listed in `StaticBoomboxSongs`.
