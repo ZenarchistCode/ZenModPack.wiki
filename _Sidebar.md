@@ -47,7 +47,7 @@ Mods which add loot the game:
 # Cosmetic Items
 Wearable gear or quest/market loot:
 * [Wolf Mask](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Wolf-Mask)
-* Raybans
+* [Raybans](https://github.com/ZenarchistCode/ZenModPack/wiki/Ray%E2%80%90Bans)
 * Bunny Mask
 * Runes
 
