@@ -43,14 +43,14 @@ Mods which add loot the game:
 * [Zippo Lighter](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zippo-Lighter)
 
 # Cosmetic Items
-Mods which add wearable gear or loot for quests/market:
+Wearable gear or quest/market loot:
 * [Wolf Mask](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Wolf-Mask)
 Raybans
 Bunny Mask
 Runes
 
 # Server-Side Mods
-Mods which run server-side:
+Server-side mods:
 * [Persistent Trees](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Persistent-Trees)
 * [Static Barbed Wire](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Static-Barbed-Wire)
 * [Treesplosions](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treesplosions)
