@@ -34,6 +34,48 @@ Here is a description of what each setting does:
 
 'Ghost Items' can occur when some mods don't handle hologram placement correctly. It's rare, but I've seen situations where sometimes there are dozens if not hundreds of objects spawned at 0 0 0 (vector.Zero) coordinates on my server due to bad hologram placement checks. Enabling `ShouldDeleteGhostItems` will delete any objects found at 0 0 0 and log them into the text logs for further investigation.
 
+# PlayerMessageConfig.json
+
+In the folder `%server_profile/Zenarchist/Utilities/PlayerReportConfig.json` you will find a file where you can send messages to players in-game when they login. You can also spawn items on them with this method. This file is reloaded every time a player logs in to keep it fresh and updated between server restarts.
+
+This is a great way to communicate with players and compensate items for them/spawn event gear on them etc without needing to be online as an admin. All you need is their Bohemia UID or SteamID and a list of items to spawn. A default config is generated in this folder so you can see how to spawn items.
+
+A Bohemia ID looks something like this: `4s_12UDE-PKYemc7adlZyKGVSrwzIMW0T69Q39CerkE=`
+
+It's basically a private encrypted version of a player's SteamID and BattlEye ID and whenever a player logs in to the server their UID will be printed to the server logs along with their steam profile name. It's recommended to use this wherever possible to ensure the player's privacy, but if you can't find their UID or the player gives you their SteamID you can use that as the BohemiaID as well and it will work the same way.
+
+You can find this ID for whichever player you need to send a message to by checking CFTools/CFCloud/VPPAdmin/Server Logs by searching a player's name with a tool like (Agent Ransack)[https://www.mythicsoft.com/agentransack/], or by asking the player for their SteamID and searching your CFTools/CFCloud player database or using the SteamID directly in the `PlayerMessageConfig.json` file.
+
+If you have server logs enabled, whenever a player dies their entire inventory will be printed to the server logs in such a way that they can be copy & pasted directly into this config. It helps with compensating players who died to bugs, hackers, server crashes/lag etc much faster than spawning in their gear one by one. It also tracks each item's health and quantity to keep the compensation fair.
+
+You can find the PVP/player death logs in `%server_profile/Zenarchist/Logs/TODAYS_DATE/ZenMod_pvp.log` - you can use a tool like Agent Ransack to search this file for the player's name or UID if needed as often there will be a lot of info logged there.
+
+The config for spawning items is simple, just add them to the SpawnItems list (check the example config) - there are 3 options:
+
+`"Classname"`
+`"Classname(quantity)"`
+`"Classname(health/quantity)"`
+
+If it's an item like a gun you can just use the `"Classname"` option, if you want to spawn a pristine item with quantity set you can just use `"Classname(23)"` to spawn 23x the item, to spawn an item with health and quantity set use `"Classname(health/quantity)"`.
+
+Here is an example config:
+
+<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">{</span>
+<span class="line_wrapper">    "PlayerReplies": [</span>
+<span class="line_wrapper">        {</span>
+<span class="line_wrapper">            "BohemiaID": "4s_12UDE-PKYemc7adlZyKGVSrwzIMW0T32Q39CerkE=",</span>
+<span class="line_wrapper">            "Message": "Sorry for that last server crash deleting your stash of 69 nails and fully geared SVD. You'll find them respawned underneath you.",</span>
+<span class="line_wrapper">            "SpawnItems": [</span>
+<span class="line_wrapper">                "Nail(69)",</span>
+<span class="line_wrapper">                "SVD",</span>
+<span class="line_wrapper">                "Mag_SVD_10Rnd(100)",</span>
+<span class="line_wrapper">                "PSO11Optic",</span>
+<span class="line_wrapper">                "Battery9V(100)"</span>
+<span class="line_wrapper">            ]</span>
+<span class="line_wrapper">        }</span>
+<span class="line_wrapper">    ]</span>
+<span class="line_wrapper">}</span></pre>
+
 # Master Config
 
 To disable my custom server logs set `"ZenModLogger": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
