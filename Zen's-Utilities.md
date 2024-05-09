@@ -63,7 +63,7 @@ Here is an example config:
 <pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">{</span>
 <span class="line_wrapper">    "PlayerReplies": [</span>
 <span class="line_wrapper">        {</span>
-<span class="line_wrapper">            "BohemiaID": "4s_12UDE-PKYemc7adlZyKGVSrwzIMW0T32Q39CerkE=",</span>
+<span class="line_wrapper">            "BohemiaID": "4s_12UDE-PKYemc7adlZyKGVSrwzIMW0T69Q39CerkE=",</span>
 <span class="line_wrapper">            "Message": "Sorry for that last server crash deleting your stash of 69 nails and fully geared SVD. You'll find them respawned underneath you.",</span>
 <span class="line_wrapper">            "SpawnItems": [</span>
 <span class="line_wrapper">                "Nail(69)",</span>
