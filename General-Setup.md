@@ -2,6 +2,8 @@
 
 This modpack requires [Community Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) mod to work.
 
+_**ADDING OR REMOVING THIS MOD REQUIRES A SERVER WIPE TO AVOID CORRUPTED STORAGE DATA!**_
+
 # General Setup Guide
 
 The first thing I recommend doing is setting up a custom types.xml folder structure to keep all my mod entries separate from other mods and vanilla config.
