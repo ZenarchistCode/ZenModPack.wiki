@@ -40,6 +40,7 @@ Mods which add gear the game:
 * [Car Workbench](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Car-Workbench)
 * [Chess Board](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Chess)
 * [Concussion Grenade](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Concussion-Grenade)
+* [Swiss Knife](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Swiss-Knife)
 * [Tire Rack](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Tire-Rack)
 * [Viking Axe](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Viking-Axe)
 * [Zippo Lighter](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zippo-Lighter)
