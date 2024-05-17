@@ -15,9 +15,9 @@ You can use the Lie Down action by pressing F on them - but again, unless this i
 <pre class="code_syntax" style="color:#000000;background:#ffffff;"><span class="line_wrapper">    &lt;!-- Sleeping bags --&gt;</span>
 <span class="line_wrapper">    &lt;type name="ZenSleepingBagBlack_Packed"&gt;</span>
 <span class="line_wrapper">        &lt;nominal&gt;5&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;5&lt;/min&gt;</span>
+<span class="line_wrapper">        &lt;min&gt;4&lt;/min&gt;</span>
 <span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
+<span class="line_wrapper">        &lt;restock&gt;1800&lt;/restock&gt;</span>
 <span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
 <span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
 <span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
@@ -28,9 +28,9 @@ You can use the Lie Down action by pressing F on them - but again, unless this i
 <span class="line_wrapper">    &lt;/type&gt;</span>
 <span class="line_wrapper">    &lt;type name="ZenSleepingBagBlue_Packed"&gt;</span>
 <span class="line_wrapper">        &lt;nominal&gt;5&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;5&lt;/min&gt;</span>
+<span class="line_wrapper">        &lt;min&gt;4&lt;/min&gt;</span>
 <span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
+<span class="line_wrapper">        &lt;restock&gt;1800&lt;/restock&gt;</span>
 <span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
 <span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
 <span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
@@ -41,9 +41,9 @@ You can use the Lie Down action by pressing F on them - but again, unless this i
 <span class="line_wrapper">    &lt;/type&gt;</span>
 <span class="line_wrapper">    &lt;type name="ZenSleepingBagGrey_Packed"&gt;</span>
 <span class="line_wrapper">        &lt;nominal&gt;5&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;5&lt;/min&gt;</span>
+<span class="line_wrapper">        &lt;min&gt;4&lt;/min&gt;</span>
 <span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
+<span class="line_wrapper">        &lt;restock&gt;1800&lt;/restock&gt;</span>
 <span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
 <span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
 <span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
@@ -54,9 +54,9 @@ You can use the Lie Down action by pressing F on them - but again, unless this i
 <span class="line_wrapper">    &lt;/type&gt;</span>
 <span class="line_wrapper">    &lt;type name="ZenSleepingBagRed_Packed"&gt;</span>
 <span class="line_wrapper">        &lt;nominal&gt;5&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;5&lt;/min&gt;</span>
+<span class="line_wrapper">        &lt;min&gt;4&lt;/min&gt;</span>
 <span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
+<span class="line_wrapper">        &lt;restock&gt;1800&lt;/restock&gt;</span>
 <span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
 <span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
 <span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
@@ -67,9 +67,9 @@ You can use the Lie Down action by pressing F on them - but again, unless this i
 <span class="line_wrapper">    &lt;/type&gt;</span>
 <span class="line_wrapper">    &lt;type name="ZenSleepingBagGreen_Packed"&gt;</span>
 <span class="line_wrapper">        &lt;nominal&gt;5&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;5&lt;/min&gt;</span>
+<span class="line_wrapper">        &lt;min&gt;4&lt;/min&gt;</span>
 <span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
+<span class="line_wrapper">        &lt;restock&gt;1800&lt;/restock&gt;</span>
 <span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
 <span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
 <span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
