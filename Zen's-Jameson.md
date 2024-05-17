@@ -6,7 +6,7 @@ This mod adds everyone's favourite Irish whisky - Jameson.
 
 It inherits from Vodka so any mods that use vodka to add alcohol effects etc should work with this item too.
 
-There is an empty version of this bottle which can only hold water, intended for use with my [Leftover's mod](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Leftovers-Junk).
+There is an empty version of this bottle which can only hold water `Empty_ZenJameson`, intended for use with my [Leftover's mod](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Leftovers-Junk).
 
 # Types.xml
 
