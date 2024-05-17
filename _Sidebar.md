@@ -4,7 +4,6 @@
 * [Master Mod Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config)
 * [Zen Utilities / Logger](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Utilities)
 * [Known Bugs & Issues](https://github.com/ZenarchistCode/ZenModPack/wiki/Known-Issues)
-* ADD ADMIN REPLY CFG TO UTILITIES
 ***
 
 # Game Mechanics
