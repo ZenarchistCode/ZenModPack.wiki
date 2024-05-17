@@ -1,3 +1,5 @@
+![modicon](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/955a6ad9-a92b-4c53-a0ed-eff5773cbaa3)
+
 # What Is This?
 
 This mod adds random camp sites that spawn around the map for players to stumble across.
