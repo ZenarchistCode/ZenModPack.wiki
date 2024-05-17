@@ -13,7 +13,7 @@ You can use the Lie Down action by pressing F on them - but again, unless this i
 # Types.xml
 
 <pre class="code_syntax" style="color:#000000;background:#ffffff;"><span class="line_wrapper">    &lt;!-- Sleeping bags --&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenSleepingBagBlackPacked"&gt;</span>
+<span class="line_wrapper">    &lt;type name="ZenSleepingBagBlack_Packed"&gt;</span>
 <span class="line_wrapper">        &lt;nominal&gt;5&lt;/nominal&gt;</span>
 <span class="line_wrapper">        &lt;min&gt;5&lt;/min&gt;</span>
 <span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
@@ -26,7 +26,7 @@ You can use the Lie Down action by pressing F on them - but again, unless this i
 <span class="line_wrapper">        &lt;value /&gt;</span>
 <span class="line_wrapper">        &lt;category name="clothes" /&gt;</span>
 <span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenSleepingBagBluePacked"&gt;</span>
+<span class="line_wrapper">    &lt;type name="ZenSleepingBagBlue_Packed"&gt;</span>
 <span class="line_wrapper">        &lt;nominal&gt;5&lt;/nominal&gt;</span>
 <span class="line_wrapper">        &lt;min&gt;5&lt;/min&gt;</span>
 <span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
@@ -39,7 +39,7 @@ You can use the Lie Down action by pressing F on them - but again, unless this i
 <span class="line_wrapper">        &lt;value /&gt;</span>
 <span class="line_wrapper">        &lt;category name="clothes" /&gt;</span>
 <span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenSleepingBagGreyPacked"&gt;</span>
+<span class="line_wrapper">    &lt;type name="ZenSleepingBagGrey_Packed"&gt;</span>
 <span class="line_wrapper">        &lt;nominal&gt;5&lt;/nominal&gt;</span>
 <span class="line_wrapper">        &lt;min&gt;5&lt;/min&gt;</span>
 <span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
@@ -52,7 +52,7 @@ You can use the Lie Down action by pressing F on them - but again, unless this i
 <span class="line_wrapper">        &lt;value /&gt;</span>
 <span class="line_wrapper">        &lt;category name="clothes" /&gt;</span>
 <span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenSleepingBagRedPacked"&gt;</span>
+<span class="line_wrapper">    &lt;type name="ZenSleepingBagRed_Packed"&gt;</span>
 <span class="line_wrapper">        &lt;nominal&gt;5&lt;/nominal&gt;</span>
 <span class="line_wrapper">        &lt;min&gt;5&lt;/min&gt;</span>
 <span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
@@ -65,7 +65,7 @@ You can use the Lie Down action by pressing F on them - but again, unless this i
 <span class="line_wrapper">        &lt;value /&gt;</span>
 <span class="line_wrapper">        &lt;category name="clothes" /&gt;</span>
 <span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenSleepingBagGreenPacked"&gt;</span>
+<span class="line_wrapper">    &lt;type name="ZenSleepingBagGreen_Packed"&gt;</span>
 <span class="line_wrapper">        &lt;nominal&gt;5&lt;/nominal&gt;</span>
 <span class="line_wrapper">        &lt;min&gt;5&lt;/min&gt;</span>
 <span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
@@ -80,23 +80,23 @@ You can use the Lie Down action by pressing F on them - but again, unless this i
 <span class="line_wrapper">    &lt;/type&gt;</span>
 <span class="line_wrapper">    </span>
 <span class="line_wrapper">    &lt;!-- Deployed --&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenSleepingBagDeployedBlack"&gt;</span>
+<span class="line_wrapper">    &lt;type name="ZenSleepingBagBlack_Deployed"&gt;</span>
 <span class="line_wrapper">        &lt;lifetime&gt;604800&lt;/lifetime&gt; &lt;!-- 1 week --&gt;</span>
 <span class="line_wrapper">        &lt;flags count_in_map="1" count_in_hoarder="0" count_in_cargo="0" count_in_player="0" crafted="1" deloot="0" /&gt;</span>
 <span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenSleepingBagDeployedBlue"&gt;</span>
+<span class="line_wrapper">    &lt;type name="ZenSleepingBagBlue_Deployed"&gt;</span>
 <span class="line_wrapper">        &lt;lifetime&gt;604800&lt;/lifetime&gt; &lt;!-- 1 week --&gt;</span>
 <span class="line_wrapper">        &lt;flags count_in_map="1" count_in_hoarder="0" count_in_cargo="0" count_in_player="0" crafted="1" deloot="0" /&gt;</span>
 <span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenSleepingBagDeployedGrey"&gt;</span>
+<span class="line_wrapper">    &lt;type name="ZenSleepingBagGrey_Deployed"&gt;</span>
 <span class="line_wrapper">        &lt;lifetime&gt;604800&lt;/lifetime&gt; &lt;!-- 1 week --&gt;</span>
 <span class="line_wrapper">        &lt;flags count_in_map="1" count_in_hoarder="0" count_in_cargo="0" count_in_player="0" crafted="1" deloot="0" /&gt;</span>
 <span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenSleepingBagDeployedRed"&gt;</span>
+<span class="line_wrapper">    &lt;type name="ZenSleepingBagRed_Deployed"&gt;</span>
 <span class="line_wrapper">        &lt;lifetime&gt;604800&lt;/lifetime&gt; &lt;!-- 1 week --&gt;</span>
 <span class="line_wrapper">        &lt;flags count_in_map="1" count_in_hoarder="0" count_in_cargo="0" count_in_player="0" crafted="1" deloot="0" /&gt;</span>
 <span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenSleepingBagDeployedGreen"&gt;</span>
+<span class="line_wrapper">    &lt;type name="ZenSleepingBagGreen_Deployed"&gt;</span>
 <span class="line_wrapper">        &lt;lifetime&gt;604800&lt;/lifetime&gt; &lt;!-- 1 week --&gt;</span>
 <span class="line_wrapper">        &lt;flags count_in_map="1" count_in_hoarder="0" count_in_cargo="0" count_in_player="0" crafted="1" deloot="0" /&gt;</span>
 <span class="line_wrapper">    &lt;/type&gt;</span></pre>
