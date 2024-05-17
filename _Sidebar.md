@@ -44,6 +44,7 @@ Mods which add gear the game:
 * [Jameson Whisky](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Jameson)
 * [Raybans](https://github.com/ZenarchistCode/ZenModPack/wiki/Ray%E2%80%90Bans)
 * [Runes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Runes)
+* [Sleeping Bags](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Sleeping-Bags)
 * [Swiss Knife](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Swiss-Knife)
 * [Tire Rack](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Tire-Rack)
 * [Viking Axe](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Viking-Axe)
