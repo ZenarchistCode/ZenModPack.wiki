@@ -33,8 +33,8 @@ Mods which affect game mechanics:
 * [Vehicle Glovebox](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Glovebox)
 * [Zombie Door Bangers](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zombie-Door-Bangers)
 
-# Loot / Objects
-Mods which add loot the game:
+# Gear / Objects
+Mods which add gear the game:
 * [Artillery Strikes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Artillery-Strikes)
 * [Camo Net Ghillie](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camo-Net-Ghillie)
 * [Camo Net Shelter](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camo-Net-Shelter)
@@ -50,7 +50,7 @@ Wearable gear or quest/market loot:
 * [Bunny Easter Mask](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Bunny-Mask)
 * [Jameson Whisky](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Jameson)
 * [Raybans](https://github.com/ZenarchistCode/ZenModPack/wiki/Ray%E2%80%90Bans)
-* Runes
+* [Runes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Runes)
 * [Wolf Mask](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Wolf-Mask)
 
 # Server-Side Mods
