@@ -2,7 +2,7 @@
 
 # Raybans
 
-The RVMATs aren't applying properly when worn on the face.
+The damage RVMATs aren't applying properly when worn on the face.
 
 # Bunny Mask
 
