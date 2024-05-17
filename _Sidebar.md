@@ -48,7 +48,7 @@ Mods which add loot the game:
 # Cosmetic Items
 Wearable gear or quest/market loot:
 * [Bunny Easter Mask](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Bunny-Mask)
-* Jameson Whisky
+* [Jameson Whisky](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Jameson)
 * [Raybans](https://github.com/ZenarchistCode/ZenModPack/wiki/Ray%E2%80%90Bans)
 * Runes
 * [Wolf Mask](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Wolf-Mask)
