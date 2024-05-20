@@ -42,6 +42,7 @@ Mods which add gear the game:
 * [Chess Board](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Chess)
 * [Concussion Grenade](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Concussion-Grenade)
 * [Jameson Whisky](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Jameson)
+* [Ladders](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Ladders)
 * [Raybans](https://github.com/ZenarchistCode/ZenModPack/wiki/Ray%E2%80%90Bans)
 * [Runes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Runes)
 * [Sleeping Bags](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Sleeping-Bags)
