@@ -47,6 +47,7 @@ Mods which add gear the game:
 * [Sleeping Bags](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Sleeping-Bags)
 * [Swiss Knife](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Swiss-Knife)
 * [Tire Rack](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Tire-Rack)
+* [Treehouse](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treehouse)
 * [Viking Axe](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Viking-Axe)
 * [Wolf Mask](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Wolf-Mask)
 * [Zippo Lighter](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zippo-Lighter)
