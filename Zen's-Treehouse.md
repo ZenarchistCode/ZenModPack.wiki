@@ -13,3 +13,8 @@ It doesn't have a config or types entry - you must place this object using the `
 Personally I just place a bunch using the DayZ-Editor along with a tree in the tree hole (`bldr_plnt_t_FagusSylvatica_2d_summer` works great), export them using the `init.c` `SpawnObject()` method, and spawn them on startup.
 
 There are guides on YouTube about how to spawn DayZ-Editor placed structures in-game so search on there for guides if required.
+
+# Treehouse Classnames:
+
+`Land_ZenTreeHouse_Ladder` - Treehouse with a structure on top.
+`Land_ZenTreeHouse_Bare` - Treehouse with only empty platform on top.
