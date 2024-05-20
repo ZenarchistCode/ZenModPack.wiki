@@ -17,4 +17,5 @@ There are guides on YouTube about how to spawn DayZ-Editor placed structures in-
 # Treehouse Classnames:
 
 `Land_ZenTreeHouse_Ladder` - Treehouse with a structure on top.
+
 `Land_ZenTreeHouse_Bare` - Treehouse with only empty platform on top.
