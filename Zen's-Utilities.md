@@ -74,7 +74,7 @@ Here is an example config:
 <span class="line_wrapper">    ]</span>
 <span class="line_wrapper">}</span></pre>
 
-# ZenFunctions
+# ZenFunctions.c
 
 For you modders out there who want to build on this modpack, there are some useful functions located in `ZenFunctions.c` under `ZenModPack/scripts/4_World/Classes/ZenMods/ZenFunctions`.
 
