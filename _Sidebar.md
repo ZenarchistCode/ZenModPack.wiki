@@ -27,6 +27,7 @@ Mods which affect game mechanics:
 * [Player Graves](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Player-Graves)
 * [Repair Pumps](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Pumps)
 * [Repair Wells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Wells)
+* [SplitUI](https://github.com/ZenarchistCode/ZenModPack/wiki/SplitUI)
 * [Time Bomb](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Time-Bomb)
 * [Treasure](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treasure-Mod)
 * [Vehicle Glovebox](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Glovebox)
