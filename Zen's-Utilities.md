@@ -78,7 +78,7 @@ Here is an example config:
 
 For you modders out there who want to build on this modpack, there are some useful functions located in `ZenFunctions.c` under `ZenModPack/scripts/4_World/Classes/ZenMods/ZenFunctions`.
 
-There's some brief explanations of what the functions in there do - such as orientating an entity to face a vector position (thanks ChatGPT), sending chat messages via server and/or client for debugging, getting the camera angle, aligning entities to the terrain beneath them and a few other features.
+There's some brief explanations included in that file of what the functions in there do - such as orientating an entity to face a vector position (thanks ChatGPT), sending chat messages via server and/or client for debugging, getting the camera angle, aligning entities to the terrain beneath them and a few other features.
 
 There is also a sneaky feature under ActionBase.c which allows you to set a display priority for actions. For example, on my server you can skin zombies and also search their inventory. The skin action was given priority over the search action since it's a vanilla action (skinning), which was annoying because most players search zombies far more often than skinning them.
 
