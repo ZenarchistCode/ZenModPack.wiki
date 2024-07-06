@@ -2,7 +2,7 @@ This modpack includes a bunch of static objects for placement with DayZ Editor o
 
 Here is a list of items, updated 6th July 2024:
 
-`
+```
 // Ice sheet for covering lakes and ponds on winter maps
 Land_IceSheet 
 
@@ -33,4 +33,4 @@ Zen_EternalFireplace
 
 // A vanilla christmas tree with no music/loot spawns
 Zen_ChristmasTree_Green
-`
+```
