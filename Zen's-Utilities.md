@@ -88,7 +88,12 @@ So use the `override int Zen_GetDisplayPriority()` function on Actions and retur
 
 There are a bunch of random miscellaneous tools spread throughout the mod, many of which I'm sure I'll forget to mention so poke around if you're curious.
 
-One useful feature that comes to mind is the persistent Player UID system - my mod syncs a unique player ID to all players on the server both client-side and server-side which makes it possible to track which player did what between the client and server. The UID is unique to each player and is "cached" so that if the player disconnects and reconnects they retain the same UID.
+One useful feature that comes to mind is the persistent Player UID system.
+
+`PlayerBase.c -> int GetZenPlayerUID()`
+`PlayerBase.c -> GetPlayerByZenUID(int id)`
+
+My mod syncs a unique player ID to all players on the server both client-side and server-side which makes it possible to track which player did what between the client and server. The UID is unique to each player and is "cached" so that if the player disconnects and reconnects they retain the same UID.
 
 For example, I use my `int GetZenPlayerUID()` function in `PlayerBase.c` on my PVE server to prevent players from picking up an item within 2 minutes of dropping it unless their UID matches the player which dropped the item (ie. they are the one who dropped it). 
 
