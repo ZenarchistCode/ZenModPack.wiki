@@ -84,6 +84,14 @@ There is also a sneaky feature under ActionBase.c which allows you to set a disp
 
 So use the `override int Zen_GetDisplayPriority()` function on Actions and return an `int` higher than `0` to force that action to display first. The action with the highest priority value will always display first.
 
+# Miscellaneous Info
+
+There are a bunch of random miscellaneous tools spread throughout the mod, many of which I'm sure I'll forget to mention so poke around if you're curious.
+
+One useful feature that comes to mind is the Player UID system - my mod syncs a unique player ID to all players on the server both client-side and server-side which makes it possible to track which player did what between the client and server.
+
+For example, I use my `GetZenPlayerUID()` function on my PVE server to prevent players from picking up an item within 2 minutes of dropping it unless their UID matches the player which dropped the item. This stops players stealing items from other players, and if a player drops an item and logs out and back in, their UID will sync to the client again so they can still pick up their own dropped items before the time-out.
+
 # Master Config
 
 To disable my custom server logs set `"ZenModLogger": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
