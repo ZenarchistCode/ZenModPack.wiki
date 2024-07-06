@@ -90,9 +90,9 @@ There are a bunch of random miscellaneous tools spread throughout the mod, many 
 
 One useful feature that comes to mind is the persistent Player UID system.
 
-`PlayerBase.c -> int GetZenPlayerUID()`
+`PlayerBase.c| int GetZenPlayerUID()`
 
-`PlayerBase.c -> GetPlayerByZenUID(int id)`
+`PlayerBase.c| PlayerBase GetPlayerByZenUID(int id)`
 
 My mod syncs a unique player ID to all players on the server both client-side and server-side which makes it possible to track which player did what between the client and server. The UID is unique to each player and is "cached" so that if the player disconnects and reconnects they retain the same UID.
 
