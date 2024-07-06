@@ -47,6 +47,7 @@ Mods which add gear the game:
 * [Raybans](https://github.com/ZenarchistCode/ZenModPack/wiki/Ray%E2%80%90Bans)
 * [Runes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Runes)
 * [Sleeping Bags](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Sleeping-Bags)
+* [Static Objects](https://github.com/ZenarchistCode/ZenModPack/wiki/Static-Objects)
 * [Swiss Knife](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Swiss-Knife)
 * [Tire Rack](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Tire-Rack)
 * [Treehouse](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treehouse)
