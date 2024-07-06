@@ -100,6 +100,8 @@ For example, I use my `int GetZenPlayerUID()` function in `PlayerBase.c` on my P
 
 This stops players stealing items from other players if someone drops an item briefly, and if a player drops an item and logs out and back in then their UID will sync to the client so they can still pick up their own dropped items before the 2-minute time-out.
 
+This UID is also used in the functionality of my [Anti-Combat Logout](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Anti%E2%80%90Combat-Logout) mod.
+
 # Master Config
 
 To disable my custom server logs set `"ZenModLogger": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
