@@ -1,3 +1,5 @@
+![static](https://github.com/user-attachments/assets/8c4b531e-2665-4d7e-a61e-559a04d1c754)
+
 This modpack includes a bunch of static objects for placement with DayZ Editor or other admin tools.
 
 Here is a list of items, updated 6th July 2024:
