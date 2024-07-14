@@ -21,4 +21,4 @@ Note: you can create a new folder in your types folder called "Zenarchist" and m
 ```
 
 
-The `mapgroupproto.xml` additions are only if you want hunting loot to spawn in my static [treehouses](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treehouse) (which must be placed using DayZ Editor or admin tools).
+The [mapgroupproto.xml](https://github.com/ZenarchistCode/ZenModPackExamples/blob/XML/mapgroupproto.xml) additions are only if you want hunting loot to spawn in my static [treehouses](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treehouse) (which must be placed using DayZ Editor or admin tools).
