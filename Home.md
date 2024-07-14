@@ -23,7 +23,7 @@ If you do decide to add or remove this mod mid-wipe, make sure to backup your se
 - And [WeatherPresets](https://steamcommunity.com/sharedfiles/filedetails/?id=2844108808) also by affenb3rt, modified to add weighted chance.
 - EarPlugs & AutoRun is based on code originally written by [Daemonforge](https://github.com/DaemonForge).
 - My treasure photo mod is inspired by [Hunterz mod](https://steamcommunity.com/workshop/filedetails/?id=1982919196), but his mod lacked features I needed, so I made my own version of that same idea.
-- Credit to [SpaceCat](https://steamcommunity.com/id/spacecatboy/myworkshopfiles/?appid=221100) for some ideas and bugfixing suggestions over the past few months (and players on my server).
+- Credit to [SpaceCat](https://steamcommunity.com/id/spacecatboy/myworkshopfiles/?appid=221100) for some ideas and bugfixing suggestions over the past few months (and players on [my server](https://hardcoredayz.com)).
 - Credit to [Expansion team](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007) and [Syberia Project](https://steamcommunity.com/sharedfiles/filedetails/?id=2569522069) team - I learned a lot from studying their code.
 - Credit to any 3D model authors - check individual mods for specific credit and links to their work/licenses.
 - Credit to the DayZ modding community as a whole - learned everything I know from studying other people's open-source mods and Discord discussions.
