@@ -34,7 +34,7 @@ For those new to server admin, you can do this for any mod's `types.xml` and you
 
 The JSON config files for each mod will be automatically generated the first time you start your server with my modpack installed.
 
-You can view my personal server's JSON config setup by [clicking here](https://github.com/ZenarchistCode/ZenModPack/wiki/XMLs-and-JSON-Examples) if you want to use them for reference or just copy & paste my server config.
+You can view my personal server's JSON config setup by [clicking here](https://github.com/ZenarchistCode/ZenModPackExamples/tree/JSON/Zenarchist) if you want to use them for reference or just copy & paste my server config.
 
 There's a lot to learn and tweak with these mods, but I've made them as auto-pilot as possible and configuring them individually is mostly optional - but I highly recommend looking through my example files to get an idea of how the mods work and how to tweak their settings.
 
