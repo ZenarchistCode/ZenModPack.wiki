@@ -20,7 +20,7 @@ And add this code to it underneath the `</defaults>` tag:
 
 Then create this folder structure: `%server_folder/mpmissions/map_name/db/CustomTypes/Zenarchist`
 
-And either paste in the XML files included inside the mod folder, or create these two text files and add the types in separately for each mod you plan to use:
+And either paste in the XML files from this [example XML config](https://github.com/ZenarchistCode/ZenModPack/wiki/XMLs-and-JSON-Examples), or create these two text files and add the types in separately for each mod you plan to use:
 
 `%server_folder/mpmissions/map_name/db/CustomTypes/Zenarchist/types.xml`
 
@@ -29,6 +29,14 @@ And either paste in the XML files included inside the mod folder, or create thes
 This will keep all my mod's types entries separate from other mods + the vanilla XMLs.
 
 For those new to server admin, you can do this for any mod's `types.xml` and you can even split up the vanilla types.xml to separate food/ammo/weapons etc to keep things better organized.
+
+# JSON Config:
+
+The JSON config files for each mod will be automatically generated the first time you start your server with my modpack installed.
+
+You can view my personal server's JSON config setup by [clicking here](https://github.com/ZenarchistCode/ZenModPack/wiki/XMLs-and-JSON-Examples) if you want to use them for reference or just copy & paste my server config.
+
+There's a lot to learn and tweak with these mods, but I've made them as auto-pilot as possible and configuring them individually is mostly optional - but I highly recommend looking through my example files to get an idea of how the mods work and how to tweak their settings.
 
 # Templates & Examples
 
