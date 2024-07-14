@@ -14,4 +14,8 @@ This is another reason why I made this modpack - to keep all my mods organized a
 
 This modpack also includes a `#define ZENMODPACK` so you can use `#ifdef ZENMODPACK` to detect/override things if required, or if you know what you're doing as a modder you can just modify the source code and repack my mod.
 
+I recommend installing this mod on a fresh wipe given the size of content and features, but that's not a requirement. Removing this mod "may" require a wipe - in my testing it didn't cause any issues, but again, given the complexity there are likely to be issues adding/removing this mod mid-wipe so I'd recommend waiting for your server wipe before adding or removing this pack to be safe.
+
+If you do add or remove this mod mid-wipe, make sure to backup your server's persistent storage folder first typically found in `%server_root%/mpmissions/dayzOffline.map/storage_1`
+
 # This wiki is a work-in-progress
