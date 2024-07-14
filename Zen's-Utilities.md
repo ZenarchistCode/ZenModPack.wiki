@@ -8,6 +8,12 @@ It's mainly for mod developers who want to build on my mod base/modpack code - t
 
 It does come with some basic config however, so this wiki will explain what the various config does.
 
+# Logger
+
+My modpack generates a whole bunch of logs in the profiles folder for debugging and moderating the server.
+
+Check the Logs folder in `%server_profiles%/Zenarchist/Logs` for the log text files.
+
 # ZenUtilities.json Config
 
 This modpack will create a default `ZenUtilities` config file in your profiles folder `%server_root/profiles/Zenarchist/ZenUtilities.json`
