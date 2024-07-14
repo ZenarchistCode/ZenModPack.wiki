@@ -1,3 +1,5 @@
+![pimp](https://github.com/user-attachments/assets/d9217a0f-f1ae-4e2f-a383-aa105f378706)
+
 # What Is This?
 
 This mod allows players to attach chemlights underneath their cars to create a neon glow.
