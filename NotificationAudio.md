@@ -2,7 +2,7 @@
 
 This mod automatically plays a soundset whenever a specific text notification is detected.
 
-I originally made this to be used with SurvivorMissions, but technically it can be used for any notification and for any purpose.
+I originally made this to be used with [SurvivorMissions](https://steamcommunity.com/sharedfiles/filedetails/?id=1988925918), but technically it can be used for any notification and for any purpose.
 
 Here is an example config:
 
