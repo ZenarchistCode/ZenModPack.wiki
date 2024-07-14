@@ -1,3 +1,5 @@
+![music](https://github.com/user-attachments/assets/fae5e386-25a4-4574-bd63-d75bc10ff662)
+
 # What Is This?
 
 This mod adds music cassettes to the game, along with a boombox, a walkman, and the ability to play music in cars.
