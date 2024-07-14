@@ -1,4 +1,4 @@
-![static](https://github.com/user-attachments/assets/f8ed5b6b-3875-46e1-aa55-2e62d21389bc)
+![static](https://github.com/user-attachments/assets/3adc3fc7-1b05-4080-a970-98640f9105dd)
 
 This modpack includes a bunch of static objects for placement with DayZ Editor or other admin tools.
 
