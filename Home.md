@@ -19,8 +19,8 @@ I recommend installing this mod on a fresh wipe given the size of content and fe
 If you do decide to add or remove this mod mid-wipe, make sure to backup your server's persistent storage folder first typically found in `%server_root%/mpmissions/dayzOffline.map/storage_1` so you can restore it if any major problems occur.
 
 # Credit:
-- This pack also includes [ViewInventory](https://steamcommunity.com/sharedfiles/filedetails/?id=2833363308) mod made by affenb3rt: https://steamcommunity.com/sharedfiles/filedetails/?id=2833363308
-- And [WeatherPresets](https://steamcommunity.com/sharedfiles/filedetails/?id=2844108808) also by affenb3rt, modified to add weighted chance: https://steamcommunity.com/sharedfiles/filedetails/?id=2844108808
+- This pack also includes [ViewInventory](https://steamcommunity.com/sharedfiles/filedetails/?id=2833363308) mod made by affenb3rt.
+- And [WeatherPresets](https://steamcommunity.com/sharedfiles/filedetails/?id=2844108808) also by affenb3rt, modified to add weighted chance.
 - EarPlugs & AutoRun is based on code originally written by [Daemonforge](https://github.com/DaemonForge).
 - My treasure photo mod is inspired by [Hunterz mod](https://steamcommunity.com/workshop/filedetails/?id=1982919196), but his mod lacked features I needed, so I made my own version of that same idea.
 - Credit to [SpaceCat](https://steamcommunity.com/id/spacecatboy/myworkshopfiles/?appid=221100) for some ideas and bugfixing suggestions over the past few months.
