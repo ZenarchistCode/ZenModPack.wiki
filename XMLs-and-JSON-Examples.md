@@ -19,3 +19,5 @@ Note: you can create a new folder in your types folder called "Zenarchist" and m
 		<file name="cfgspawnabletypes.xml" type="spawnabletypes" />
 	</ce>
 ```
+
+The `mapgroupproto.xml` additions are only if you want hunting loot to spawn in my static [treehouses](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treehouse) (which must be placed using DayZ Editor or admin tools).
