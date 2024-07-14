@@ -34,6 +34,8 @@ This means that if you don't use the "#ifdef WINTER" on your own server and you 
 
 Basically, when I swap between summer and winter, all photo textures will swap to the corresponding season without needing to spawn new photo items in or have a winter version of each item - but most of you won't need to worry about that unless you want to mimic my server's seasonal style.
 
+I've included a Git repository for an example treasure config - [click here](https://github.com/ZenarchistCode/ZenModPackExamples/tree/ZenTreasureExample) to see it.
+
 That means you can define new photos very quickly - here are some config examples (make sure to read the next section to learn how to set up loot config):
 
 <pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">    <span style="color:#9999a9; ">//! LIVONIA PHOTO CONFIG:</span></span>
