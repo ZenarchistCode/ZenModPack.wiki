@@ -23,6 +23,7 @@ Mods which affect game mechanics:
 * [Leftover Junk](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Leftovers-Junk)
 * [Music](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Music-Mod)
 * [Notes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Notes)
+* [Notification Audio](https://github.com/ZenarchistCode/ZenModPack/wiki/NotificationAudio)
 * [Pimp My Ride](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Pimp-My-Ride)
 * [Player Graves](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Player-Graves)
 * [Repair Pumps](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Pumps)
