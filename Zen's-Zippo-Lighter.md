@@ -1,4 +1,4 @@
-![zippo](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/edf70583-2075-4ad1-8d8f-890a89ab5472)
+![zippo](https://github.com/user-attachments/assets/698787a1-5c90-4028-bd59-bfd35e09fba9)
 
 # What Is This?
 
