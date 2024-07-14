@@ -6,7 +6,7 @@ This modpack requires [Community Framework](https://steamcommunity.com/sharedfil
 
 [Click here](https://github.com/ZenarchistCode/ZenModPack/wiki/XMLs-and-JSON-Examples) for a guide on how my modpack's JSON and XML config works.
 
-The first thing I recommend doing is setting up a custom types.xml folder structure to keep all my mod entries separate from other mods and vanilla config.
+The first thing I recommend doing is setting up a custom `types.xml` folder structure to keep all my mod entries separate from other mods and vanilla config.
 
 The way to do this is easy, just open this file:
 
