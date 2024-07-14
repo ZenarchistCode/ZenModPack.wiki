@@ -1,0 +1,21 @@
+# JSON Config Example
+
+Here is a full JSON config for my personal server which has been running for 2+ years now:
+
+[JSON Example Config](https://github.com/ZenarchistCode/ZenModPackExamples/tree/JSON)
+
+# XMLs (types etc)
+
+Here is a full `types.xml`, `cfgspawnabletypes.xml` and `mapgroupproto.xml` example config:
+
+[XML Example Config]()
+
+Note: you can create a new folder in your types folder called "Zenarchist" and merge these types with your vanilla types while keeping the files separate by modifying your `cfgeconomycore.xml` file to include the following code:
+
+```
+	<ce folder="db/CustomTypes/Zenarchist">
+		<file name="types.xml" type="types" />
+		<file name="events.xml" type="events" />
+		<file name="cfgspawnabletypes.xml" type="spawnabletypes" />
+	</ce>
+```
