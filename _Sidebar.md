@@ -1,6 +1,7 @@
 # General Information
 
 * [General Setup Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/General-Setup)
+* [JSON & XML Config](https://github.com/ZenarchistCode/ZenModPack/wiki/XMLs-and-JSON-Examples)
 * [Master Mod Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config)
 * [Utilities / Logger](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Utilities)
 * [Known Bugs & Issues](https://github.com/ZenarchistCode/ZenModPack/wiki/Known-Issues)
