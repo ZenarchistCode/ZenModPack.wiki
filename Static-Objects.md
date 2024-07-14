@@ -2,7 +2,7 @@
 
 This modpack includes a bunch of static objects for placement with DayZ Editor or other admin tools.
 
-Here is a list of items, updated 6th July 2024:
+Here is a list of items, updated 14th July 2024:
 
 ```
 // Ice sheet for covering lakes and ponds on winter maps
