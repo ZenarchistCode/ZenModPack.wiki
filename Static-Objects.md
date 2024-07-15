@@ -35,4 +35,20 @@ Zen_EternalFireplace
 
 // A vanilla christmas tree with no music/loot spawns
 Zen_ChristmasTree_Green
+
+// A mural decal from 28 days later
+Zen_Decal_Mural_Repent
+```
+
+To create your own murals/decals, you need a 2D image texture and add it to your config.cpp like so:
+
+```
+class Zen_Decal_Mural_Base;
+class Zen_Decal_Mural_Repent: Zen_Decal_Mural_Base
+{
+	scope=1;
+	hiddenSelections[]={"texture"};
+	hiddenSelectionsTextures[]={"your_mod_folder/your_texture.paa"};
+};
+```
 ```
