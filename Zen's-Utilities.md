@@ -90,6 +90,39 @@ There is also a sneaky feature under ActionBase.c which allows you to set a disp
 
 So use the `override int Zen_GetDisplayPriority()` function on Actions and return an `int` higher than `0` to force that action to display first. The action with the highest priority value will always display first.
 
+# Poll
+
+This mod comes with a rudimentary poll feature where you can ask players up to select up to 6 options and submit them.
+
+There is limited GUI functionality, all of the data is saved to JSON and you have to interpret the results there as an admin.
+
+The config is located in `%profiles%/Zenarchist/Utilities/Poll.json`
+
+If you enable a poll it will popup whenever a player logs in, until they select and submit an option, and then it will no longer display to that player. The players cannot see the results, only the admin can by viewing the JSON file.
+
+Here is the default config:
+
+```
+{
+    "CONFIG_VERSION": "1", // Don't touch
+    "PollID": -1, // Set to -1 to disable, 1 = new poll, 2 = new poll and reset old poll data etc.
+    "PollTitle": "This is an example poll", // Poll GUI title
+    "PollSubtitle": "More explanation in the smaller subtitle", // Poll explanation
+    "OnlyOneOption": 1, // Set to 0 to enable multiple selections, otherwise 1 means only 1 option allowed
+    "Option1": "Test poll", // Option 1, 2, 3 etc
+    "Option2": "Two options",
+    "Option3": "Three options",
+    "Option4": "",
+    "Option5": "",
+    "Option6": "",
+    "XXXXXXX": "POLL RESULTS:", // Purely for admin reading purposes 
+    "TotalVotes": 0, // Vote count
+    "RESULTS": [], // This will display the winning vote option(s)
+    "PlayerChoices": {}, // Saves/stores player selections for the current poll
+    "LastPollID": -1 // Don't touch - for the mod to detect a new poll change and wipe data
+}
+```
+
 # Miscellaneous Info
 
 There are a bunch of random miscellaneous tools spread throughout the mod, many of which I'm sure I'll forget to mention so poke around if you're curious.
