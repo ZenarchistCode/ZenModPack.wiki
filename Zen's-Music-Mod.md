@@ -6,6 +6,8 @@ This mod adds music cassettes to the game, along with a boombox, a walkman, and 
 
 My modpack comes with a few copyright-free classical music tracks, but you will have to add your own music cassettes if you want to expand the list.
 
+Playing music will sync to all clients (so if you drive up to a player or a player logs in mid-song, they'll hear what you're hearing).
+
 The good news is this is pretty easy to do - there is a guide below.
 
 # ZenMusic.json Config
