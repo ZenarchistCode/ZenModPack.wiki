@@ -37,6 +37,22 @@ modded class ZenAdminMessagePlugin
 }
 ```
 
+# Discord API
+
+The mod comes with a rudimentary discord API built into it which makes it really easy for you to send yourself Discord messages whenever you want using a JSON object builder.
+
+Here is an example of how to build your own Discord message with your own mods (obviously will require this mod as a dependency):
+
+```
+ZenDiscordMessage msg = new ZenDiscordMessage("Webhook Username");
+msg.SetTitle("Message Title");
+msg.SetMessage("Text to send - [add links](www.likethis.com)");
+msg.SetFooter("Some footer to put at bottom of message");
+msg.SetColor(255, 0, 0); // Color (Red, Green, Blue 0-255)
+msg.AddWebhooks(GetZenDiscordConfig().AdminWebhooks); // A TStringArray/array<string> of webhooks
+GetZenDiscordAPI().SendMessage(msg); // Send the built message to the webhooks
+```
+
 # JSON Config
 
 This mod comes with a detailed JSON config which will automatically be created in `%server_profile%/Zenarchist/Utilities/ZenDiscordConfig.json`
