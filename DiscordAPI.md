@@ -55,7 +55,7 @@ GetZenDiscordAPI().SendMessage(msg); // Send the built message to the webhooks
 
 # JSON Config
 
-This mod comes with a detailed JSON config which will automatically be created in `%server_profile%/Zenarchist/Utilities/ZenDiscordConfig.json`
+This mod comes with a detailed JSON config which will be automatically created in `%server_profile%/Zenarchist/Utilities/ZenDiscordConfig.json`
 
 I included a bunch of text options for multi-language support - just replace the English messages with your language.
 
