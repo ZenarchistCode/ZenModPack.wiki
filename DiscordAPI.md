@@ -19,9 +19,9 @@ modded class ZenAdminMessagePlugin
         if (command == "example")
         {
             // do something
-            Print(params.Get(0)); // Print the first parameter the player sent
-            Print(text); // Print the text sent by the player
-            return true; // Tell the game we handled this command - don't relay it back to regular chat
+            Print(params.Get(0)); // Print the first parameter the player sent (each space represents a new parameter)
+            Print(text); // Print the text sent by the player (includes ALL parameters as one text string)
+            return true; // Tell the game we handled this command - don't relay it back to regular public chat!
         }
 
         return false;
