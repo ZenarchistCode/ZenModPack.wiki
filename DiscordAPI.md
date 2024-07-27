@@ -4,6 +4,8 @@ This mod includes a whole bunch of Discord integration functionality - ranging f
 
 The raid alarm can be built and managed by players in-game to send Webhook messages to their own Discord channels.
 
+Click here to view a video guide of how to set the raid alarm up: https://youtu.be/fgJRFBte8SQ
+
 It was obviously inspired by Daemonforge's Raid Alarm mod, but this mod was built from scratch and does not use any of his code or his Universal API - it's purely standalone.
 
 It comes with some basic chat commands as well - such as "!admin" to send a Discord message to the server's Discord to notify admins of a request for help (or bug report / player report etc), as well as a "!tele X Y" command to teleport the admins to a location on the map.
