@@ -39,9 +39,9 @@ modded class ZenAdminMessagePlugin
 
 # Discord API
 
-The mod comes with a rudimentary discord API built into it which makes it really easy for you to send yourself Discord messages whenever you want using a JSON object builder.
+The mod comes with a rudimentary discord API built into it which makes it really easy for you to send Discord messages to a list of webhook(s) whenever you want, using a simple-to-use JSON object builder.
 
-Here is an example of how to build your own Discord message with your own mods (obviously will require this mod as a dependency):
+Here is an example of how to build your own Discord message with your own mods (obviously doing this will require this `@ZenDiscordAPI` or `@ZenModPack` mod as a dependency):
 
 ```
 ZenDiscordMessage msg = new ZenDiscordMessage("Webhook Username");
