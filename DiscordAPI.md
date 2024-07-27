@@ -8,7 +8,7 @@ Click here to view a video guide of how to set the raid alarm up: https://youtu.
 
 It was obviously inspired by Daemonforge's Raid Alarm mod, but this mod was built from scratch and does not use any of his code or his Universal API - it's purely standalone.
 
-It comes with some basic chat commands as well - such as `!admin` to send a Discord message to the server's Discord to notify admins of a request for help (or bug report / player report etc - any text after "!admin Example text message" will be relayed to discord), as well as a `!tele X Y` command to teleport the admins to a location on the map.
+It comes with some basic chat commands as well - such as `!admin` to send a Discord message to the server's Discord to notify admins of a request for help (or bug report / player report etc - any text after "!admin Example text message" will be relayed to Discord), as well as a `!tele X Y` command to teleport the admins to a location on the map.
 
 The chat commands are easily moddable by overriding this class:
 
