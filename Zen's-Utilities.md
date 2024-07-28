@@ -48,6 +48,16 @@ Here is a description of what each setting does:
 
 'Ghost Items' can occur when some mods don't handle hologram placement correctly. It's rare, but I've seen situations where sometimes there are dozens if not hundreds of objects spawned at 0 0 0 (vector.Zero) coordinates on my server due to bad hologram placement checks. Enabling `ShouldDeleteGhostItems` will delete any objects found at 0 0 0 and log them into the text logs for further investigation.
 
+# Performance Tracking
+
+Settings `CountServerFPS` to 1 will enable performance tracking. Whenever the server's FPS dips below `ServerFPSWarning` any players driving cars will be notified of the increased risk of desync.
+
+If `CountServerFPS` is set to zero performance analysis will be disabled.
+
+If `ServerFPSWarning` is set to zero warnings will be disabled.
+
+If performance monitoring is enabled and certain actions caused the server's FPS to drop X% according to `ServerActionFPSDropWarningPct` setting, an Error log will be printed flagging the action that caused the FPS drop. This is useful for optimizing actions which have a large negative impact on server performance (eg. too many `GetObjectsAt()` calls or excessive `for` loops etc).
+
 # PlayerMessageConfig.json
 
 In the folder `%server_profile/Zenarchist/Utilities/PlayerReportConfig.json` you will find a file where you can send messages to players in-game when they login. You can also spawn items on them with this method. This file is reloaded every time a player logs in to keep it fresh and updated between server restarts.
