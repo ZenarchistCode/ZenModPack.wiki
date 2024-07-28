@@ -50,7 +50,7 @@ Here is a description of what each setting does:
 
 # Performance Tracking
 
-Settings `CountServerFPS` to 1 will enable performance tracking. Whenever the server's FPS dips below `ServerFPSWarning` any players driving cars will be notified of the increased risk of desync.
+Setting `CountServerFPS` in `ZenUtilities.json` to 1 will enable performance tracking. Whenever the server's FPS dips below `ServerFPSWarning` any players driving cars will be notified of the increased risk of desync.
 
 If `CountServerFPS` is set to zero performance analysis will be disabled.
 
