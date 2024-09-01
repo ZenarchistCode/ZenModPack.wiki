@@ -93,7 +93,7 @@ I included a bunch of text options for multi-language support - just replace the
     "MapURL": "https://www.izurvive.com/livoniaSat/", // The Map url for your world (includes link to position in discord messages)
     "RaidAlarmRequiresTerritory": 1, // Setting up raid alarms requires a territory? 0/1
     "RaidRadarDishInvincible": 0, // Radar dishes are invulnerable? 0/1
-    "RaidRadarDishCheckRoofTimerMinutes": 30, // How often to check for a roof above the radar dish (set to 0 to disable)
+    "RaidRadarDishCheckRoofTimerMinutes": 30, // How often to check for a roof above the radar dish (set to 0 to only check on restarts, set to -1 to disable)
     "RaidDetectionDistance": 150, // How far from the raid station can a raid be detected
     "RaidAlarmResetInMinutes": 5.0, // How long it takes for a raid alarm sound effect to expire
     "RaidPlaySound": 1, // Turn on/off raid sound (0/1)
