@@ -64,6 +64,7 @@ Mods which add gear the game:
 # Server-Side Mods
 Mods which run purely server-side:
 * [Camp Sites](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camp-Sites)
+* [Ice Lakes](https://github.com/ZenarchistCode/ZenModPack/wiki/Ice-Planes)
 * [Persistent Trees](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Persistent-Trees)
 * [Static Barbed Wire](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Static-Barbed-Wire)
 * [Treesplosions](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treesplosions)
