@@ -17,7 +17,7 @@ It cannot be repaired or have its quantity restored - once its used up, it's don
 # Types.xml
 
 ```
-	<type name="ZenFlint">
+    <type name="ZenFlint">
         <nominal>10</nominal>
         <lifetime>14400</lifetime>
         <restock>3600</restock>
