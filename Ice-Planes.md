@@ -1,6 +1,8 @@
 This mod is a somewhat experimental mod.
 
-I'm using it on my live server, but it's a bit of a work-in-progress and not for everyone's taste. Its mechanics are completely disabled by default but for anyone running Winter maps, I'll explain how to set it up if you're interested.
+I'm using it on my live server, but it's a bit of a work-in-progress and not for everyone's taste. 
+
+Its mechanics are completely disabled by default, but for anyone running Winter maps I'll explain how to set it up if you're interested.
 
 This mod adds frozen ice planes over the top of lakes and ponds in-game.
 
