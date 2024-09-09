@@ -1,6 +1,8 @@
 This mod is a somewhat experimental mod.
 
-I'm using it on my live server, but it's a bit of a work-in-progress and not for everyone's taste. 
+I'm using it on my live server, but it's a bit of a niche mod and not for everyone's taste.
+
+The reason it's included in my mod pack is because it has a tiny file size and minimal code, so why not.
 
 Its mechanics are completely disabled by default, but for anyone running Winter maps I'll explain how to set it up if you're interested.
 
