@@ -16,7 +16,7 @@ It cannot be repaired or have its quantity restored - once its used up, it's don
 
 # Items That Can Strike Flint
 
-Here is a list of hard-coded items which can be used to strike a flame with the flint:
+Here is a list of hard-coded items which can be used to strike a flame with the flint (modify `ActionPrepareZenFlint.c` and repack to add/remove any items):
 
 ```
 static const ref array<string> TOOLS_FLINT =
