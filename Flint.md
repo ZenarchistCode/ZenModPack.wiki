@@ -14,6 +14,40 @@ Using the flint will damage the tool (eg. knife) you're using over time and it o
 
 It cannot be repaired or have its quantity restored - once its used up, it's done for.
 
+# Items That Can Strike Flint
+
+Here is a list of hard-coded items which can be used to strike a flame with the flint:
+
+```
+static const ref array<string> TOOLS_FLINT =
+{
+	"Hatchet",
+	"WoodAxe",
+	"Cleaver",
+	"CombatKnife",
+	"CrudeMachete",
+	"FangeKnife",
+	"HuntingKnife",
+	"KitchenKnife",
+	"KukriKnife",
+	"Machete",
+	"OrientalMachete",
+	"Screwdriver",
+	"AK_Bayonet",
+	"M9A1_Bayonet",
+	"Mosin_Bayonet",
+	"SKS_Bayonet",
+	"Crowbar",
+	"PipeWrench",
+	"Wrench",
+	"Lugwrench",
+	"CanOpener",
+	"Pickaxe",
+	"Iceaxe",
+	"Pliers"
+};
+```
+
 # Types.xml
 
 ```
