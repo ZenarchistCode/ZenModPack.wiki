@@ -31,18 +31,18 @@ To set this mod up you'll need to do a few things. First, you'll need to copy th
 ```
 static void SpawnIcePlanes(string pointAS, string pointBS, string pointCS, string pointDS, float height = 0.0, float gridSizeMeters = 8.0)
 {
-	if (height == 0.0)
-		return;
-	
-	pointAS.Replace("/", "0");
-	pointBS.Replace("/", "0");
-	pointCS.Replace("/", "0");
-	pointDS.Replace("/", "0");
-	
-	vector pointA = pointAS.ToVector();
-	vector pointB = pointBS.ToVector();
-	vector pointC = pointCS.ToVector();
-	vector pointD = pointDS.ToVector();
+    if (height == 0.0)
+        return;
+    
+    pointAS.Replace("/", "0");
+    pointBS.Replace("/", "0");
+    pointCS.Replace("/", "0");
+    pointDS.Replace("/", "0");
+    
+    vector pointA = pointAS.ToVector();
+    vector pointB = pointBS.ToVector();
+    vector pointC = pointCS.ToVector();
+    vector pointD = pointDS.ToVector();
 
     // Find the min/max bounds for X and Z from the 4 points
     float minX = Math.Min(pointA[0], Math.Min(pointB[0], Math.Min(pointC[0], pointD[0])));
@@ -53,8 +53,8 @@ static void SpawnIcePlanes(string pointAS, string pointBS, string pointCS, strin
     // Calculate grid counts based on the bounding box
     int gridXCount = Math.Ceil((maxX - minX) / gridSizeMeters);
     int gridZCount = Math.Ceil((maxZ - minZ) / gridSizeMeters);
-	
-	int objectSpawnCount = 0;
+    
+    int objectSpawnCount = 0;
 
     // Spawn the ice planes within the bounds
     for (int x = 0; x < gridXCount; x++)
@@ -67,12 +67,12 @@ static void SpawnIcePlanes(string pointAS, string pointBS, string pointCS, strin
             vector spawnPos = Vector(spawnX, height, spawnZ);
 
             // Spawn the ice plane
-			SpawnObject("Land_ZenIceSheet_4x4", spawnPos, "0 0 0", false, false);
-			objectSpawnCount++;
+            SpawnObject("Land_ZenIceSheet_4x4", spawnPos, "0 0 0", false, false);
+            objectSpawnCount++;
         }
     }
-	
-	Print("Spawned " + objectSpawnCount + " ice planes @ " + pointA);
+    
+    Print("Spawned " + objectSpawnCount + " ice planes @ " + pointA);
 }
 ```
 
