@@ -4,6 +4,8 @@ I'm using it on my live server, but it's a bit of a work-in-progress and not for
 
 Its mechanics are completely disabled by default, but for anyone running Winter maps I'll explain how to set it up if you're interested.
 
+# What Is This?
+
 This mod adds frozen ice planes over the top of lakes and ponds in-game.
 
 It does not do this automatically - you must go into the DayZ Editor and set some of this up yourself. It takes time - it took me about 2 hours to do all of Livonia (I'll include my Winter Livonia config below).
