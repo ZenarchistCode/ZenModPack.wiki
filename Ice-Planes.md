@@ -1,0 +1,164 @@
+This mod is a somewhat experimental mod.
+
+I'm using it on my live server, but it's a bit of a work-in-progress and not for everyone's taste. Its mechanics are completely disabled by default but for anyone running Winter maps, I'll explain how to set it up if you're interested.
+
+This mod adds frozen ice planes over the top of lakes and ponds in-game.
+
+It does not do this automatically - you must go into the DayZ Editor and set some of this up yourself. It takes time - it took me about 2 hours to do all of Livonia (I'll include my Winter Livonia config below).
+
+Once an "ice plane" is spawned over a lake, players cannot fish, drink or collect water from that lake UNLESS they cut a hole in it using a pickaxe or iceaxe.
+
+Here is an example of an ice lake on Livonia:
+
+![iceplanes](https://github.com/user-attachments/assets/2814a0d2-d01a-4285-8856-4491c65f6e1e)
+
+And here is an example of a hole cut in it for drinking/fishing through:
+
+![iceplanes-hole](https://github.com/user-attachments/assets/6af8d8d2-b649-4bfe-9694-f6f9aa87460b)
+
+# Setup
+
+This mod will require some advanced server knowledge. If you're not an experienced DayZ server host, probably skip this mod.
+
+To set this mod up you'll need to do a few things. First, you'll need to copy this code into your `init.c` for your server:
+
+```
+static void SpawnIcePlanes(string pointAS, string pointBS, string pointCS, string pointDS, float height = 0.0, float gridSizeMeters = 8.0)
+{
+	if (height == 0.0)
+		return;
+	
+	pointAS.Replace("/", "0");
+	pointBS.Replace("/", "0");
+	pointCS.Replace("/", "0");
+	pointDS.Replace("/", "0");
+	
+	vector pointA = pointAS.ToVector();
+	vector pointB = pointBS.ToVector();
+	vector pointC = pointCS.ToVector();
+	vector pointD = pointDS.ToVector();
+
+    // Find the min/max bounds for X and Z from the 4 points
+    float minX = Math.Min(pointA[0], Math.Min(pointB[0], Math.Min(pointC[0], pointD[0])));
+    float maxX = Math.Max(pointA[0], Math.Max(pointB[0], Math.Max(pointC[0], pointD[0])));
+    float minZ = Math.Min(pointA[2], Math.Min(pointB[2], Math.Min(pointC[2], pointD[2])));
+    float maxZ = Math.Max(pointA[2], Math.Max(pointB[2], Math.Max(pointC[2], pointD[2])));
+
+    // Calculate grid counts based on the bounding box
+    int gridXCount = Math.Ceil((maxX - minX) / gridSizeMeters);
+    int gridZCount = Math.Ceil((maxZ - minZ) / gridSizeMeters);
+	
+	int objectSpawnCount = 0;
+
+    // Spawn the ice planes within the bounds
+    for (int x = 0; x < gridXCount; x++)
+    {
+        for (int z = 0; z < gridZCount; z++)
+        {
+            // Calculate the position for each ice plane
+            float spawnX = minX + (x * gridSizeMeters);
+            float spawnZ = minZ + (z * gridSizeMeters);
+            vector spawnPos = Vector(spawnX, height, spawnZ);
+
+            // Spawn the ice plane
+			SpawnObject("Land_ZenIceSheet_4x4", spawnPos, "0 0 0", false, false);
+			objectSpawnCount++;
+        }
+    }
+	
+	Print("Spawned " + objectSpawnCount + " ice planes @ " + pointA);
+}
+```
+
+This little function will "fill" in a set square with ice planes.
+
+So all you have to do is go on to [izurvive.com](https://www.izurvive.com/livoniaSat/) and copy the 4 square coordinates of the lake you want to cover with ice and paste them into this function, like so:
+
+```
+SpawnIcePlanes("1378.12 / 11758.98", "1478.52 / 11756.64", "1381.25 / 11690.23", "1483.59 / 11686.33", 324.6);
+```
+
+Notice that you don't need to edit the copied coordinates at all - the "/" will be converted into the height coordinate provided at the end of the function (in this case `324.6`)
+
+Once you've copied your 4 corners for the lake you want to cover with ice, you need to go in-game preferably using DayZ Editor with my `ZenModPack.pbo` included in your client modlist and place the object called `Land_ZenIceSheet_4x4_Hole` over the lake you're covering with ice.
+
+You want the water to be visible through the ice hole in a realistic kind of way. Once you've placed that object where you want it, copy the Height coordinate (Y coord) into the function above - and you're done!
+
+I'll provide my full Winter Livonia config for my server's `init.c` below.
+
+It's a bit of a process, but well worth it if you like adding hardcore survival elements like this to your Winter server.
+
+# My Winter Livonia Config
+
+```
+init.c:
+void main()
+{
+        // YOUR REGULAR INIT.C GOES HERE
+	
+	ZenSpawn_LivoniaIceLakes();
+}
+
+static void ZenSpawn_LivoniaIceLakes()
+{
+	SpawnIcePlanes("1378.12 / 11758.98", "1478.52 / 11756.64", "1381.25 / 11690.23", "1483.59 / 11686.33", 324.6);
+	SpawnIcePlanes("1710.55 / 11436.72", "1819.92 / 11441.41", "1713.67 / 11330.08", "1827.34 / 11330.47", 302.958069);
+	SpawnIcePlanes("1954.69 / 12142.97", "2033.59 / 12146.09", "1957.81 / 12070.31", "2041.41 / 12072.66", 324.327118);
+	SpawnIcePlanes("2036.91 / 10741.80", "2072.07 / 10742.19", "2032.03 / 10829.10", "2065.82 / 10829.10", 262.385315);
+	SpawnIcePlanes("3148.83 / 11931.25", "3242.19 / 11935.94", "3157.03 / 11848.83", "3241.80 / 11844.92", 249.516403);
+	SpawnIcePlanes("3685.16 / 12562.89", "3741.02 / 12559.77", "3687.11 / 12515.62", "3743.36 / 12516.02", 234.599243);
+	SpawnIcePlanes("4082.81 / 10867.58", "4162.50 / 10863.67", "4088.28 / 10789.84", "4162.50 / 10791.02", 214.339615);
+	SpawnIcePlanes("5545.31 / 11819.14", "5588.28 / 11819.53", "5544.14 / 11780.08", "5586.72 / 11782.03", 196.268341);
+	SpawnIcePlanes("7197.46 / 11753.52", "7238.09 / 11757.62", "7201.37 / 11704.10", "7238.09 / 11703.32", 175.996185);
+	SpawnIcePlanes("9621.09 / 12325.00", "9746.88 / 12314.84", "9636.72 / 12217.19", "9751.56 / 12216.41", 199.062683);
+	SpawnIcePlanes("10724.41 / 11515.82", "10786.33 / 11516.60", "10726.37 / 11455.08", "10782.23 / 11456.64", 172.216171);
+	SpawnIcePlanes("11264.45 / 12530.86", "11316.41 / 12530.47", "11265.63 / 12495.31", "11314.45 / 12491.80", 252.648453);
+	SpawnIcePlanes("11660.55 / 11351.17", "11763.67 / 11358.59", "11664.45 / 11294.53", "11762.11 / 11294.53", 176.087219);
+	SpawnIcePlanes("11736.33 / 9075.39", "11787.89 / 9075.78", "11741.80 / 8997.27", "11784.77 / 8998.05", 187.596191);
+	SpawnIcePlanes("10909.38 / 9262.11", "10991.80 / 9266.80", "10910.16 / 9171.48", "10996.09 / 9173.05", 184.057159);
+	SpawnIcePlanes("736.72 / 8586.72", "854.69 / 8592.97", "739.06 / 8495.31", "853.52 / 8494.14", 221.561386);
+	SpawnIcePlanes("502.73 / 8117.19", "594.14 / 8127.34", "508.98 / 7995.70", "598.44 / 7991.02", 200.934860);
+	SpawnIcePlanes("5672.66 / 9481.25", "5741.41 / 9482.03", "5678.13 / 9396.88", "5742.97 / 9395.31", 184.178);
+	SpawnIcePlanes("6040.23 / 10332.81", "6075.00 / 10332.03", "6042.58 / 10283.59", "6076.95 / 10284.38", 189.492);
+	SpawnIcePlanes("8085.94 / 9254.69", "8160.16 / 9266.41", "8089.06 / 9154.69", "8151.56 / 9154.69", 265.489);
+	SpawnIcePlanes("3464.84 / 7417.19", "3527.73 / 7421.88", "3467.97 / 7333.98", "3532.81 / 7330.86", 213.088);
+	SpawnIcePlanes("6807.03 / 8164.06", "6883.59 / 8160.16", "6807.81 / 8094.53", "6882.03 / 8095.31", 208.241);
+	SpawnIcePlanes("5796.48 / 7710.16", "5834.77 / 7717.58", "5796.09 / 7644.92", "5833.59 / 7647.27", 208.241);
+	SpawnIcePlanes("8052.73 / 8554.30", "8113.67 / 8557.81", "8061.72 / 8453.52", "8114.06 / 8454.69", 236.627);
+	SpawnIcePlanes("9374.22 / 8712.50", "9459.38 / 8705.47", "9375.00 / 8649.22", "9459.38 / 8647.66", 223.015);
+	SpawnIcePlanes("1123.44 / 5211.72", "1307.81 / 5217.19", "1135.94 / 4952.34", "1309.37 / 4956.25", 246.762);
+	SpawnIcePlanes("4175.00 / 5772.66", "4263.28 / 5782.81", "4189.84 / 5619.53", "4267.97 / 5618.75", 258.073);
+	SpawnIcePlanes("5342.97 / 7004.69", "5426.56 / 7011.72", "5347.66 / 6934.38", "5423.44 / 6935.94", 249.412);
+	SpawnIcePlanes("8255.47 / 7060.16", "8303.91 / 7064.06", "8259.77 / 6996.09", "8302.34 / 6998.44", 260.817);
+	SpawnIcePlanes("8413.28 / 7920.31", "8488.67 / 7926.17", "8414.06 / 7860.55", "8489.06 / 7859.77", 264.675);
+	SpawnIcePlanes("9733.59 / 7789.06", "9788.28 / 7796.09", "9738.28 / 7732.03", "9787.50 / 7729.69", 230.0);
+	SpawnIcePlanes("11278.13 / 7706.64", "11339.84 / 7709.38", "11280.47 / 7654.30", "11340.23 / 7652.73", 194.571);
+	SpawnIcePlanes("12135.16 / 7975.00", "12293.75 / 7985.16", "12139.06 / 7884.38", "12291.41 / 7886.72", 224.14);
+	SpawnIcePlanes("6519.53 / 9069.53", "6649.22 / 9075.78", "6528.13 / 8801.56", "6662.50 / 8801.56", 203.515);
+	SpawnIcePlanes("8047.66 / 5525.00", "8147.66 / 5535.16", "8053.13 / 5434.38", "8146.88 / 5432.03", 241.938);
+	SpawnIcePlanes("7660.55 / 5023.05", "7743.36 / 5025.78", "7665.23 / 4911.33", "7744.92 / 4907.81", 250.433);
+	SpawnIcePlanes("7852.73 / 4688.28", "7883.59 / 4694.92", "7853.91 / 4647.66", "7884.77 / 4650.39", 262.577);
+	SpawnIcePlanes("6926.56 / 4586.91", "7014.84 / 4587.89", "6934.96 / 4504.10", "7016.80 / 4501.95", 273.261);
+	SpawnIcePlanes("12332.42 / 4762.11", "12619.14 / 4767.58", "12332.81 / 4533.59", "12627.34 / 4533.98", 226.077);
+	SpawnIcePlanes("1140.82 / 3890.04", "1175.20 / 3889.06", "1143.55 / 3849.02", "1175.00 / 3849.61", 295.923);
+	SpawnIcePlanes("1908.40 / 4552.73", "1945.12 / 4554.10", "1909.37 / 4518.55", "1944.53 / 4518.55", 265.985);
+	SpawnIcePlanes("6466.02 / 4629.69", "6564.84 / 4628.52", "6467.19 / 4596.88", "6564.84 / 4598.44", 307.582);
+	SpawnIcePlanes("6165.04 / 4491.21", "6205.08 / 4492.77", "6166.80 / 4463.67", "6206.45 / 4462.70", 336.682);
+	SpawnIcePlanes("12079.69 / 3896.09", "12180.08 / 3904.69", "12083.59 / 3825.78", "12185.55 / 3822.66", 214.238);
+	SpawnIcePlanes("1853.12 / 2839.45", "1934.37 / 2843.75", "1857.03 / 2757.81", "1937.50 / 2761.72", 348.357);
+	SpawnIcePlanes("3738.28 / 3028.91", "3786.72 / 3026.56", "3742.19 / 2987.50", "3789.84 / 2988.28", 370.423);
+	SpawnIcePlanes("9364.06 / 3511.72", "9391.41 / 3509.38", "9366.41 / 3471.09", "9390.63 / 3471.09", 279.555);
+	SpawnIcePlanes("10503.13 / 3082.81", "10533.98 / 3081.84", "10503.52 / 3049.61", "10535.16 / 3049.80", 265.151);
+	SpawnIcePlanes("11031.64 / 3787.50", "11085.55 / 3800.00", "11034.77 / 3723.44", "11085.55 / 3722.27", 285.248);
+	SpawnIcePlanes("6825.39 / 3321.09", "6971.48 / 3325.00", "6829.69 / 3217.58", "6976.56 / 3212.50", 297.65);
+	SpawnIcePlanes("4203.91 / 3105.47", "4399.22 / 3102.34", "4204.69 / 2950.00", "4397.66 / 2952.34", 379.345);
+	SpawnIcePlanes("11555.47 / 2040.23", "11646.48 / 2041.80", "11557.03 / 1973.44", "11646.48 / 1974.22", 261.839);
+	SpawnIcePlanes("10552.73 / 1676.17", "10613.67 / 1678.52", "10556.25 / 1591.80", "10608.20 / 1594.92", 234.168);
+	SpawnIcePlanes("10578.52 / 1450.00", "10633.59 / 1450.39", "10581.64 / 1365.23", "10637.50 / 1367.97", 231.69);
+	SpawnIcePlanes("10706.25 / 951.17", "10798.05 / 944.92", "10710.55 / 877.34", "10798.44 / 880.08", 226.472);
+	SpawnIcePlanes("11328.91 / 1107.03", "11444.53 / 1107.03", "11339.84 / 987.50", "11446.88 / 989.06", 227.352);
+	SpawnIcePlanes("2407.81 / 1392.19", "2450.00 / 1389.06", "2409.37 / 1309.38", "2450.78 / 1310.16", 434.642);
+	SpawnIcePlanes("3417.19 / 884.38", "3454.69 / 882.42", "3421.48 / 846.09", "3458.20 / 844.92", 387.728);
+	SpawnIcePlanes("5543.75 / 1822.27", "5641.02 / 1822.27", "5546.09 / 1775.39", "5643.36 / 1775.00", 388.226);
+}
+```
