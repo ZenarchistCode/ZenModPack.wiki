@@ -94,7 +94,18 @@ Here's an example of me working on a small frozen pond - all I did was place the
 
 ![icelakes](https://github.com/user-attachments/assets/168cc2f2-e663-437c-ab02-872ed44eb25d)
 
-I'll provide my full Winter Livonia config for my server's `init.c` below.
+Some lakes are awkwardly shaped or have dam walls built into them - the grid system will usually not match the shape of these lakes.
+
+Sometimes the ice sheets will spawn inside the dam walls and look weird, or spawn on low ground areas surrounding the lake and likewise look weird.
+
+To fix this, you need to go in-game using admin tools and copy the positions of the offending lakes and add them to this array BEFORE spawning the lakes:
+
+```
+	// Flag specific ice planes to NOT spawn in the grid (useful for awkward shaped lakes or lakes with dam walls etc)
+	IGNORE_ICE_PLANE_POSITIONS.Insert("11542.952148 261.838989 1974.800049");
+```
+
+I'll provide my full Winter Livonia config for my server's `init.c` below which covers every reasonably-sized lake on the map (it doesn't cover the massive ones like the ones near Grabin which would require a stupid amount of objects).
 
 It's a bit of a process, but well worth it if you like adding hardcore survival elements like this to your Winter server.
 
