@@ -90,6 +90,10 @@ Once you've copied your 4 corners for the lake you want to cover with ice, you n
 
 You want the water to be visible through the ice hole in a realistic kind of way. Once you've placed that object where you want it, copy the Height coordinate (Y coord) into the function above - and you're done!
 
+Here's an example of me working on a small frozen pond - all I did was place the hole correctly, copy the height coordinate and then copy out the 4 corners on izurvive into my function:
+
+![icelakes](https://github.com/user-attachments/assets/168cc2f2-e663-437c-ab02-872ed44eb25d)
+
 I'll provide my full Winter Livonia config for my server's `init.c` below.
 
 It's a bit of a process, but well worth it if you like adding hardcore survival elements like this to your Winter server.
