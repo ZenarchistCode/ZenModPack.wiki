@@ -26,9 +26,11 @@ And here is an example of a hole cut in it for drinking/fishing through:
 
 This mod will require some advanced server knowledge. If you're not an experienced DayZ server host, probably skip this mod.
 
-To set this mod up you'll need to do a few things. First, you'll need to copy this code into your `init.c` for your server:
+To set this mod up you'll need to do a few things. First, you'll need to copy this code into your `init.c` in the `mpmissions` folder for your server:
 
 ```
+static ref array<string> IGNORE_ICE_PLANE_POSITIONS = new array<string>;
+
 static void SpawnIcePlanes(string pointAS, string pointBS, string pointCS, string pointDS, float height = 0.0, float gridSizeMeters = 8.0)
 {
     if (height == 0.0)
@@ -65,6 +67,16 @@ static void SpawnIcePlanes(string pointAS, string pointBS, string pointCS, strin
             float spawnX = minX + (x * gridSizeMeters);
             float spawnZ = minZ + (z * gridSizeMeters);
             vector spawnPos = Vector(spawnX, height, spawnZ);
+            
+            bool skipThis = false;
+            for (int i = 0; i < IGNORE_ICE_PLANE_POSITIONS.Count(); i++)
+            {
+                if (vector.Distance(IGNORE_ICE_PLANE_POSITIONS.Get(i).ToVector(), spawnPos) < 0.1)
+                    skipThis = true;
+            }
+            
+            if (skipThis)
+                continue;
 
             // Spawn the ice plane
             SpawnObject("Land_ZenIceSheet_4x4", spawnPos, "0 0 0", false, false);
@@ -122,6 +134,18 @@ void main()
 
 static void ZenSpawn_LivoniaIceLakes()
 {
+	// Flag specific ice planes to NOT spawn in the grid (useful for awkward shaped lakes or lakes with dam walls etc)
+	IGNORE_ICE_PLANE_POSITIONS.Insert("11542.952148 261.838989 1974.800049");
+	IGNORE_ICE_PLANE_POSITIONS.Insert("11534.952148 261.838989 1974.800049");
+	IGNORE_ICE_PLANE_POSITIONS.Insert("11534.952148 261.838989 1998.800049");
+	IGNORE_ICE_PLANE_POSITIONS.Insert("11534.952148 261.838989 2006.800049");
+	IGNORE_ICE_PLANE_POSITIONS.Insert("11534.952148 261.838989 2014.800049");
+	IGNORE_ICE_PLANE_POSITIONS.Insert("11542.952148 261.838989 2006.800049");
+	IGNORE_ICE_PLANE_POSITIONS.Insert("11542.952148 261.838989 2014.800049");
+	IGNORE_ICE_PLANE_POSITIONS.Insert("11542.952148 261.838989 2022.800049");
+	IGNORE_ICE_PLANE_POSITIONS.Insert("11534.952148 261.838989 2022.800049");
+
+	// Spawn ice planes
 	SpawnIcePlanes("1378.12 / 11758.98", "1478.52 / 11756.64", "1381.25 / 11690.23", "1483.59 / 11686.33", 324.6);
 	SpawnIcePlanes("1710.55 / 11436.72", "1819.92 / 11441.41", "1713.67 / 11330.08", "1827.34 / 11330.47", 302.958069);
 	SpawnIcePlanes("1954.69 / 12142.97", "2033.59 / 12146.09", "1957.81 / 12070.31", "2041.41 / 12072.66", 324.327118);
@@ -173,13 +197,21 @@ static void ZenSpawn_LivoniaIceLakes()
 	SpawnIcePlanes("11031.64 / 3787.50", "11085.55 / 3800.00", "11034.77 / 3723.44", "11085.55 / 3722.27", 285.248);
 	SpawnIcePlanes("6825.39 / 3321.09", "6971.48 / 3325.00", "6829.69 / 3217.58", "6976.56 / 3212.50", 297.65);
 	SpawnIcePlanes("4203.91 / 3105.47", "4399.22 / 3102.34", "4204.69 / 2950.00", "4397.66 / 2952.34", 379.345);
-	SpawnIcePlanes("11555.47 / 2040.23", "11646.48 / 2041.80", "11557.03 / 1973.44", "11646.48 / 1974.22", 261.839);
 	SpawnIcePlanes("10552.73 / 1676.17", "10613.67 / 1678.52", "10556.25 / 1591.80", "10608.20 / 1594.92", 234.168);
 	SpawnIcePlanes("10578.52 / 1450.00", "10633.59 / 1450.39", "10581.64 / 1365.23", "10637.50 / 1367.97", 231.69);
 	SpawnIcePlanes("10706.25 / 951.17", "10798.05 / 944.92", "10710.55 / 877.34", "10798.44 / 880.08", 226.472);
 	SpawnIcePlanes("11328.91 / 1107.03", "11444.53 / 1107.03", "11339.84 / 987.50", "11446.88 / 989.06", 227.352);
 	SpawnIcePlanes("2407.81 / 1392.19", "2450.00 / 1389.06", "2409.37 / 1309.38", "2450.78 / 1310.16", 434.642);
 	SpawnIcePlanes("3417.19 / 884.38", "3454.69 / 882.42", "3421.48 / 846.09", "3458.20 / 844.92", 387.728);
-	SpawnIcePlanes("5543.75 / 1822.27", "5641.02 / 1822.27", "5546.09 / 1775.39", "5643.36 / 1775.00", 388.226);
+	SpawnIcePlanes("5543.75 / 1822.27", "5641.02 / 1822.27", "5546.09 / 1775.39", "5643.36 / 1775.00", 388.226);	
+	SpawnIcePlanes("11534.95 / 1994.15", "11542.58 / 1966.80", "11596.28 / 2040.62", "11655.86 / 1972.66", 261.839);
+	SpawnIcePlanes("2441.99 / 6621.29", "2478.32 / 6620.70", "2446.48 / 6586.13", "2476.56 / 6586.72", 284.529);
+	SpawnIcePlanes("3373.05 / 6769.53", "3415.23 / 6767.58", "3379.30 / 6681.25", "3415.62 / 6683.20", 224.403);
+	SpawnIcePlanes("10168.75 / 6029.69", "10382.03 / 6034.38", "10174.22 / 5828.91", "10372.66 / 5828.91", 216.548);
+	SpawnIcePlanes("8483.20 / 5142.19", "8577.34 / 5144.14", "8483.98 / 5034.38", "8585.16 / 5037.11", 265.253);
+	SpawnIcePlanes("626.56 / 2445.90", "616.21 / 2321.68", "704.69 / 2444.92", "699.80 / 2328.71", 320.439);
+
+	IGNORE_ICE_PLANE_POSITIONS.Clear();
+	delete IGNORE_ICE_PLANE_POSITIONS;
 }
 ```
