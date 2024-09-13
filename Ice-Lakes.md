@@ -29,6 +29,50 @@ This mod will require some advanced server knowledge. If you're not an experienc
 To set this mod up you'll need to do a few things. First, you'll need to copy this code into your `init.c` in the `mpmissions` folder for your server:
 
 ```
+static Object SpawnObject(string type, vector position, vector orientation = "0 0 0", float scale = 1.0, bool replace = true, bool useScale = false)
+{
+    // Overwrite scale to 1.0
+    if (!useScale)
+        scale = 1.0;
+    
+    // Get objects within 1 meter of the spawn
+    array<Object> objectsNearby = new array<Object>;
+    GetGame().GetObjectsAtPosition3D(position, 0.25, objectsNearby, null);
+    
+    // Delete any existing objects
+    foreach(Object z_obj : objectsNearby)
+    {
+        if (z_obj.GetType() == type && z_obj.GetPosition() == position && z_obj.GetOrientation() == orientation)
+        {
+            if (!replace)
+                return NULL;
+            
+            GetGame().ObjectDelete(z_obj);
+        }
+    }
+    
+    Object obj = GetGame().CreateObjectEx(type, position, ECE_SETUP | ECE_UPDATEPATHGRAPH | ECE_CREATEPHYSICS);
+    if (!obj) 
+    {
+        Error("Failed to create object " + type);
+        return NULL;
+    }
+
+    obj.SetPosition(position);
+    obj.SetOrientation(orientation);
+    obj.SetOrientation(obj.GetOrientation());
+    obj.SetScale(scale);
+    obj.Update();
+    obj.SetAffectPathgraph(true, false);
+    
+    if (obj.CanAffectPathgraph()) 
+    {
+        GetGame().GetCallQueue(CALL_CATEGORY_SYSTEM).CallLater(GetGame().UpdatePathgraphRegionByObject, 100, false, obj);
+    }
+    
+    return obj;
+}
+
 static ref array<string> IGNORE_ICE_PLANE_POSITIONS = new array<string>;
 
 static void SpawnIcePlanes(string pointAS, string pointBS, string pointCS, string pointDS, float height = 0.0, float gridSizeMeters = 8.0)
@@ -79,7 +123,7 @@ static void SpawnIcePlanes(string pointAS, string pointBS, string pointCS, strin
                 continue;
 
             // Spawn the ice plane
-            SpawnObject("Land_ZenIceSheet_4x4", spawnPos, "0 0 0", false, false);
+            SpawnObject("Land_ZenIceSheet_4x4", spawnPos, "0 0 0");
             objectSpawnCount++;
         }
     }
@@ -289,11 +333,55 @@ static void SpawnIcePlanes(string pointAS, string pointBS, string pointCS, strin
                 continue;
 
             // Spawn the ice plane
-            SpawnObject("Land_ZenIceSheet_4x4", spawnPos, "0 0 0", false, false);
+            SpawnObject("Land_ZenIceSheet_4x4", spawnPos, "0 0 0");
             objectSpawnCount++;
         }
     }
     
     Print("Spawned " + objectSpawnCount + " ice planes @ " + pointA);
+}
+
+static Object SpawnObject(string type, vector position, vector orientation = "0 0 0", float scale = 1.0, bool replace = true, bool useScale = false)
+{
+    // Overwrite scale to 1.0
+    if (!useScale)
+        scale = 1.0;
+    
+    // Get objects within 1 meter of the spawn
+    array<Object> objectsNearby = new array<Object>;
+    GetGame().GetObjectsAtPosition3D(position, 0.25, objectsNearby, null);
+    
+    // Delete any existing objects
+    foreach(Object z_obj : objectsNearby)
+    {
+        if (z_obj.GetType() == type && z_obj.GetPosition() == position && z_obj.GetOrientation() == orientation)
+        {
+            if (!replace)
+                return NULL;
+            
+            GetGame().ObjectDelete(z_obj);
+        }
+    }
+    
+    Object obj = GetGame().CreateObjectEx(type, position, ECE_SETUP | ECE_UPDATEPATHGRAPH | ECE_CREATEPHYSICS);
+    if (!obj) 
+    {
+        Error("Failed to create object " + type);
+        return NULL;
+    }
+
+    obj.SetPosition(position);
+    obj.SetOrientation(orientation);
+    obj.SetOrientation(obj.GetOrientation());
+    obj.SetScale(scale);
+    obj.Update();
+    obj.SetAffectPathgraph(true, false);
+    
+    if (obj.CanAffectPathgraph()) 
+    {
+        GetGame().GetCallQueue(CALL_CATEGORY_SYSTEM).CallLater(GetGame().UpdatePathgraphRegionByObject, 100, false, obj);
+    }
+    
+    return obj;
 }
 ```
