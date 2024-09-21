@@ -42,17 +42,17 @@ Basically, after adding this mod (or modpack) to your server and running your se
 
 This file is a `.c` file, not a JSON file.
 
-It's basically an alternative to `init.c` where most custom objects are spawned in server-side, but I moved mine here to make it easier to set up the mod.
+It's basically an alternative to the `init.c` method where most custom objects are spawned in server-side using the `void main()` function like the DayZ Editor teaches, but I moved mine here to make it easier to set up the mod and keep everything separate from `init.c` and with my other mod config files.
 
-To spawn a new ice plane you need to get the 4 coordinates from iZurvive or in-game, and a height coordinate for the ice sheet in-game, and paste them into this function inside `%server_profiles/Zenarchist/ZenIceLakes.c`:
+To spawn an ice plane over a lake you need to get the 4 coordinates from iZurvive or in-game, and a height coordinate for the ice sheet in-game, and paste them into this function inside `%server_profiles/Zenarchist/ZenIceLakes.c` like so:
 
 ```
 SpawnZenIcePlanes("1378.12 / 11758.98", "1478.52 / 11756.64", "1381.25 / 11690.23", "1483.59 / 11686.33", 324.6);
 ```
 
-Notice that you don't need to edit the copied coordinates at all - the "/" will be converted into the height coordinate provided at the end of the function (in this case `324.6`)
+Notice that you don't need to edit the copied coordinates at all if using iZurvive - the "/" will be automatically converted into the height coordinate provided at the end of the function (in this case `324.6`)
 
-Once you've copied your 4 corners for the lake you want to cover with ice, you need to go in-game preferably using DayZ Editor with my `ZenModPack.pbo` or `ZenIceSheets.pbo` included in your client modlist and place the object called `Land_ZenIceSheet_4x4_Hole` over the lake you're covering with ice.
+Once you've copied your 4 corners for the lake you want to cover with ice, you need to go in-game, preferably using DayZ Editor with my `ZenModPack.pbo` or `ZenIceSheets.pbo` included in your client modlist, and place the object called `Land_ZenIceSheet_4x4_Hole` over the lake you're covering with ice.
 
 You want the water to be visible through the ice hole in a realistic kind of way. Once you've placed that object where you want it, copy the Height coordinate (Y coord) into the function above - and you're done!
 
@@ -71,7 +71,7 @@ To fix this, you need to go in-game using admin tools and copy the positions of 
 	IGNORE_ICE_PLANE_POSITIONS.Insert("11542.952148 261.838989 1974.800049");
 ```
 
-As mentioned, my full Livonia default config is included with the mod, but I'll also include it below so you can see how everything works.
+As mentioned, my full Livonia default config is included with the mod, but I'll also include it on this wiki page below so you can see how everything works if you're adding frozen lakes to a new map.
 
 All of this is explained visually and step-by-step in the YouTube video guide [mentioned above](https://youtu.be/Y6QIpjKFc14).
 
