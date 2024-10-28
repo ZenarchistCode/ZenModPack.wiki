@@ -1,3 +1,13 @@
+# 28th October 2024:
+* Added dynamic contaminated zone loot config
+  -> Allows you to override what type of loot spawns in dynamic gas bombings
+  -> You can specify item type, quantity, distance from epicenter etc.
+  -> Check ZenDynamicContaminatedZoneLootConfig.json for info
+  -> Default config replicates vanilla chem gas grenades
+* Fixed weather config to work with 1.26 snow & fog
+  -> If you use ZenWeatherConfig it will back up your old cfg and create a new one
+  -> New config allows you to specify wind speed, volumetric fog, and snowfall
+
 # 10th September 2024:
 
 * Fixed some bugs with the raid alarm
