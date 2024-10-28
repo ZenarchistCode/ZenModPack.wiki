@@ -30,7 +30,7 @@ My server alternates between summer/winter so my weather config is a bit more co
 
 But to add your own presets is fairly easy, just set the transition and duration time to 2-3 minutes per preset and set `"DebugOn": 1` in the config to test weather configs and see text messages in-game and in your server's script logs explaining what the weather system is doing.
 
-Here is a description of each config setting and some example config for blizzards, rain and clear weather:
+Here is a description of each config setting and some example config for blizzards, rain, snow and clear weather:
 
 ```
 {
