@@ -1,10 +1,10 @@
 # 28th October 2024:
-* Added dynamic contaminated zone loot config
+* Added [dynamic contaminated zone loot config](https://github.com/ZenarchistCode/ZenModPack/wiki/Dynamic-Contaminated-Zone-Loot)
   * Allows you to override what type of loot spawns in dynamic gas bombings
   * You can specify item type, quantity, distance from epicenter etc.
   * Check ZenDynamicContaminatedZoneLootConfig.json for info
   * Default config replicates vanilla chem gas grenades
-* Fixed weather config to work with 1.26 snow & fog
+* Fixed (weather config)(https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Weather-Config) to work with 1.26 snow & fog
   * If you use ZenWeatherConfig it will back up your old cfg and create a new one
   * New config allows you to specify wind speed, volumetric fog, and snowfall
 
