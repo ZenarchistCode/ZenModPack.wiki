@@ -1,6 +1,6 @@
 # 28th October 2024:
 * Added dynamic contaminated zone loot config
-  -> Allows you to override what type of loot spawns in dynamic gas bombings
+  * Allows you to override what type of loot spawns in dynamic gas bombings
   -> You can specify item type, quantity, distance from epicenter etc.
   -> Check ZenDynamicContaminatedZoneLootConfig.json for info
   -> Default config replicates vanilla chem gas grenades
