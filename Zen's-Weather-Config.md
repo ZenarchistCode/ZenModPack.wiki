@@ -39,7 +39,7 @@ Here is a description of each config setting and some example config for blizzar
     "WeatherPresets": [
         {
             "name": "Blizzard", // Name of preset
-            "chance": 10.0, // Weighted chance of being selected
+            "chance": 10.0, // Weighted chance of being selected (higher the number, the more frequently this preset gets selected)
             "transition_minutes_min": 5.0, // Minimum/max minutes between transitions
             "transition_minutes_max": 10.0,
             "duration_minutes_min": 10.0, // Min/max minutes duration (stacks on top of transition)
