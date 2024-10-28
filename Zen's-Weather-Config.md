@@ -162,4 +162,6 @@ Be careful deleting any other files in this folder as this folder stores all of 
 
 # Master Config
 
-To disable this mod set `"ZenWeatherConfig": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json` (it's disabled by default)
+To enable this mod set `"ZenWeatherConfig": 1` in `%server_profile/Zenarchist/ZenModPackConfig.json` 
+
+It's disabled by default.
