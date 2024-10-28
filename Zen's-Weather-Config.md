@@ -162,4 +162,4 @@ Be careful deleting any other files in this folder as this folder stores all of 
 
 # Master Config
 
-To disable this mod set `"ZenAutoRun": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenWeatherConfig": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
