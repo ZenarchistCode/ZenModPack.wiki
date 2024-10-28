@@ -30,46 +30,121 @@ My server alternates between summer/winter so my weather config is a bit more co
 
 But to add your own presets is fairly easy, just set the transition and duration time to 2-3 minutes per preset and set `"DebugOn": 1` in the config to test weather configs and see text messages in-game and in your server's script logs explaining what the weather system is doing.
 
-Here is a description of each config setting:
+Here is a description of each config setting and some example config for blizzards, rain and clear weather:
 
-<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">[</span>
-<span class="line_wrapper">    {</span>
-<span class="line_wrapper">        "name": "Hurricane", // Weather preset name (for your reference)</span>
-<span class="line_wrapper">        "chance": 20.0, // Weighted chance of this weather being selected</span>
-<span class="line_wrapper">        "transition_minutes_min": 10.0, // Minimum minutes of transition between next selected weather preset</span>
-<span class="line_wrapper">        "transition_minutes_max": 20.0, // Maximum minutes of transition between next selected weather preset</span>
-<span class="line_wrapper">        "duration_minutes_min": 10.0, // Minimum duration of this weather preset AFTER transition to it</span>
-<span class="line_wrapper">        "duration_minutes_max": 30.0, // Maximum duration of this weather preset AFTER transition to it</span>
-<span class="line_wrapper">        "overcast_min": 0.8, // Minimum % setting of this weather element (eg. 0.8 = 80% overcast)</span>
-<span class="line_wrapper">        "overcast_max": 1.0, // Maximum % setting of this weather element (eg. 1.0 = 100% overcast)</span>
-<span class="line_wrapper">        "fog_min": 0.9, // Minimum fog %</span>
-<span class="line_wrapper">        "fog_max": 1.0, // Maximum fog %</span>
-<span class="line_wrapper">        "wind_min": 0.7, // Minimum wind strength %</span>
-<span class="line_wrapper">        "wind_max": 1.0, // Maximum wind strength %</span>
-<span class="line_wrapper">        "rain_min": 0.9, // Minimum rain %</span>
-<span class="line_wrapper">        "rain_max": 1.0, // Maximum rain %</span>
-<span class="line_wrapper">        "storm": 1, // 1/0 to enable/disable thunder</span>
-<span class="line_wrapper">        "thunder_timeout": 10.0 // Minimum time between thunder strikes</span>
-<span class="line_wrapper">    },</span>
-<span class="line_wrapper">    {</span>
-<span class="line_wrapper">        "name": "Clear Skies",</span>
-<span class="line_wrapper">        "chance": 200.0, // Much higher weighted chance than above preset, so will be selected more often</span>
-<span class="line_wrapper">        "transition_minutes_min": 15.0,</span>
-<span class="line_wrapper">        "transition_minutes_max": 30.0,</span>
-<span class="line_wrapper">        "duration_minutes_min": 30.0,</span>
-<span class="line_wrapper">        "duration_minutes_max": 90.0,</span>
-<span class="line_wrapper">        "overcast_min": 0.0,</span>
-<span class="line_wrapper">        "overcast_max": 0.30000001192092898,</span>
-<span class="line_wrapper">        "fog_min": 0.0,</span>
-<span class="line_wrapper">        "fog_max": 0.0,</span>
-<span class="line_wrapper">        "wind_min": 0.0,</span>
-<span class="line_wrapper">        "wind_max": 0.10000000149011612,</span>
-<span class="line_wrapper">        "rain_min": 0.0,</span>
-<span class="line_wrapper">        "rain_max": 0.0,</span>
-<span class="line_wrapper">        "storm": 0,</span>
-<span class="line_wrapper">        "thunder_timeout": 0.0</span>
-<span class="line_wrapper">    }</span>
-<span class="line_wrapper">]</span></pre>
+```
+{
+    "ConfigVersion": "3",
+    "DebugOn": 0, // Turn on in-game debug messages
+    "WeatherPresets": [
+        {
+            "name": "Blizzard", // Name of preset
+            "chance": 10.0, // Weighted chance of being selected
+            "transition_minutes_min": 5.0, // Minimum/max minutes between transitions
+            "transition_minutes_max": 10.0,
+            "duration_minutes_min": 10.0, // Min/max minutes duration (stacks on top of transition)
+            "duration_minutes_max": 20.0, // So this preset could last a max of 30 mins in total
+            "overcast_min": 0.9, // Overcast min/max 0-100% (randomly selected)
+            "overcast_max": 1.0,
+            "wind_maxspeed": 50.0, // Max wind speed m/s (default is usually around 20-30m/s)
+            "wind_min": 1.0, // 100% of max wind speed (0-1, 10% would be 0.1)
+            "wind_max": 1.0,
+            "rain_min": 0.0, // Rain intensity (0-100% represented as 0-1)
+            "rain_max": 0.0,
+            "snow_min": 1.0, // Snow intensity (0-100% represented as 0-1)
+            "snow_max": 1.0,
+            "fog_min": 1.0, // Fog intensity/distance (0-100% represented as 0-1) - 1 = VERY foggy and limited view distance
+            "fog_max": 1.0,
+            "storm": 0, // Enable/disable storms
+            "thunder_timeout": 0.0 // Minimum time between thunder
+        },
+        {
+            "name": "Blizzard With Rain",
+            "chance": 10.0,
+            "transition_minutes_min": 5.0,
+            "transition_minutes_max": 10.0,
+            "duration_minutes_min": 10.0,
+            "duration_minutes_max": 20.0,
+            "overcast_min": 0.9,
+            "overcast_max": 1.0,
+            "wind_maxspeed": 50.0,
+            "wind_min": 1.0,
+            "wind_max": 1.0,
+            "rain_min": 0.0,
+            "rain_max": 0.1,
+            "snow_min": 1.0,
+            "snow_max": 1.0,
+            "fog_min": 1.0,
+            "fog_max": 1.0,
+            "storm": 1,
+            "thunder_timeout": 180.0
+        },
+        {
+            "name": "Clear Skies",
+            "chance": 50.0,
+            "transition_minutes_min": 10.0,
+            "transition_minutes_max": 30.0,
+            "duration_minutes_min": 15.0,
+            "duration_minutes_max": 30.0,
+            "overcast_min": 0.0,
+            "overcast_max": 0.2,
+            "wind_maxspeed": 10.0,
+            "wind_min": 0.1,
+            "wind_max": 0.5,
+            "rain_min": 0.0,
+            "rain_max": 0.0,
+            "snow_min": 0.0,
+            "snow_max": 0.0,
+            "fog_min": 0.0,
+            "fog_max": 0.0,
+            "storm": 0,
+            "thunder_timeout": 0.0
+        },
+        {
+            "name": "Light Snow",
+            "chance": 100.0,
+            "transition_minutes_min": 5.0,
+            "transition_minutes_max": 10.0,
+            "duration_minutes_min": 5.0,
+            "duration_minutes_max": 10.0,
+            "overcast_min": 0.3,
+            "overcast_max": 0.5,
+            "wind_maxspeed": 10.0,
+            "wind_min": 0.1,
+            "wind_max": 0.5,
+            "rain_min": 0.0,
+            "rain_max": 0.0,
+            "snow_min": 0.1,
+            "snow_max": 0.5,
+            "fog_min": 0.0,
+            "fog_max": 0.1,
+            "storm": 0,
+            "thunder_timeout": 0.0
+        },
+        {
+            "name": "Light Rain",
+            "chance": 5.0,
+            "transition_minutes_min": 5.0,
+            "transition_minutes_max": 10.0,
+            "duration_minutes_min": 2.0,
+            "duration_minutes_max": 5.0,
+            "overcast_min": 0.5,
+            "overcast_max": 0.7,
+            "wind_maxspeed": 10.0,
+            "wind_min": 0.1,
+            "wind_max": 0.5,
+            "rain_min": 0.0,
+            "rain_max": 0.1,
+            "snow_min": 0.0,
+            "snow_max": 0.0,
+            "fog_min": 0.05,
+            "fog_max": 0.1,
+            "storm": 0,
+            "thunder_timeout": 0.0
+        }
+    ]
+}
+```
 
 # Weather.bin
 
