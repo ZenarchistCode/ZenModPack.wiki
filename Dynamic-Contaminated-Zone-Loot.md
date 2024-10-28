@@ -4,11 +4,11 @@ This mod allows you to override what type of loot spawns in dynamic gas bombings
 
 You can specify item type, quantity, distance from epicenter etc.
 
-Check ZenDynamicContaminatedZoneLootConfig.json for info, default config replicates vanilla chem gas grenades.
+Default config replicates vanilla chem gas grenades.
 
-# ZenTreesplosions.json Config
+# ZenDynamicContaminatedZoneLootConfig.json Config
 
-`%server_profile/Zenarchist/ZenTreesplosions.json`
+`%server_profile/Zenarchist/ZenDynamicContaminatedZoneLootConfig.json`
 
 ```
 {
