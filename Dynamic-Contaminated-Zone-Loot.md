@@ -10,6 +10,8 @@ Default config replicates vanilla chem gas grenades.
 
 `%server_profile/Zenarchist/ZenDynamicContaminatedZoneLootConfig.json`
 
+Example config:
+
 ```
 {
     "ItemLifetime": -1, // -1 means leftover loot is deleted when zone disappears, 0 means it inherits zone lifetime, > 0 sets the item lifetime (in secs)
