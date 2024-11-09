@@ -70,5 +70,4 @@ Mods which run purely server-side:
 * [Persistent Trees](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Persistent-Trees)
 * [Static Barbed Wire](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Static-Barbed-Wire)
 * [Treesplosions](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treesplosions)
-* [Weather Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Weather-Config)
 
