@@ -1,3 +1,7 @@
+# 9th November 2024:
+* Removed custom weather plugin due to inability to get vanilla weather systems to work how I want them to
+* Fixed broken glasses effect not working after last update
+
 # 28th October 2024:
 * Added [dynamic contaminated zone loot config](https://github.com/ZenarchistCode/ZenModPack/wiki/Dynamic-Contaminated-Zone-Loot)
   * Allows you to override what type of loot spawns in dynamic gas bombings
