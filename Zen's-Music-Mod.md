@@ -62,7 +62,7 @@ Here is an example config of how to do this in raw `*.cpp` code, but check the Z
 <span class="line_wrapper">        requiredAddons[] =</span>
 <span class="line_wrapper">        {</span>
 <span class="line_wrapper">            "DZ_Data",</span>
-<span class="line_wrapper">            "ZenModPack"</span>
+<span class="line_wrapper">            "ZenModPack" // Note: if using my standalone ZenMusic mod, this should be "ZenMusicBase"</span>
 <span class="line_wrapper">        };</span>
 <span class="line_wrapper">    }</span>
 <span class="line_wrapper">}</span>
