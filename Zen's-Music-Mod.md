@@ -106,6 +106,8 @@ For example, on my server all players spawn with a voiced cassette tape explaini
 
 This makes it easy to flag certain music cassettes for potentially being triggered as copyright infringement by streamers - and these streamers can turn on/off copyrighted music in the game settings when playing on your server under the Audio Settings tab.
 
+If you are using the standalone version of my music mod these features do not work - this feature is only for the ZenModPack.pbo version.
+
 # Master Config
 
 To disable this mod set `"ZenMusic": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
