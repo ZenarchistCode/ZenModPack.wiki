@@ -48,7 +48,7 @@ Basically it's an invisible static boombox works like a visible one but it's inv
 
 # Adding New Music
 
-Adding new music/audio cassettes is fairly easy, you just need to export the audio file you want to play as a `.ogg` file (I use the free program [Audacity](https://www.audacityteam.org/)) and pack it into the `ZenMusic.pbo` mod file then add it to your server modpack. 
+Adding new music/audio cassettes is fairly easy, you just need to export the audio file you want to play as a `.ogg` file (I use the free program [Audacity](https://www.audacityteam.org/) to import and convert audio files to `.ogg` format) and pack it into the `ZenMusic.pbo` mod file then add it to your server modpack. 
 
 I've included a Git repository for an example config - [click here](https://github.com/ZenarchistCode/ZenModPackExamples/tree/ZenMusicExample) to see it.
 
