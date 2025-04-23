@@ -72,11 +72,15 @@ Enjoy!
 
 # ZenSleepConfig.json
 
-The config below is copied straight out of the mod code and edited to be a little bit more readable. A "float" is a decimal number (eg. 1.23), an "int" is a whole number (eg. 70), a "bool" is a true/false value (eg. 1 or 0), and a "string" is just text. Always plays a comma (,) after a each list item EXCEPT on the final line where it is not required and will break the JSON file if you include it.
+The config below is copied straight out of the mod code and edited to be a little bit more readable. A "float" is a decimal number (eg. 1.23), an "int" is a whole number (eg. 70), a "bool" is a true/false value (eg. 1 or 0), and a "string" is just text. 
 
-If you make a mistake (eg. putting an "int" where a "float" should be or missing a comma) then the mod will override your config with the default values when the server restarts, so always make a backup before editing or use [JSON Lint](https://jsonlint.com/) to validate your JSON files if you are worried about losing your config.
+If you put a whole number where a float should be it will break the file, so pay attention when editing the file to ensure you add a decimal if you need to even if it's only a zero. And always place a comma (,) after a each list item EXCEPT on the final line where it is not required and will break the JSON file if you include it.
 
-The text might be hard to read here on GitHub so just click the little button below and to the right to copy it to your clipboard and then paste it into your preferred text editor if you can't read it easily here:
+If you make a mistake (eg. putting an "int" where a "float" should be or missing a comma) then the mod will override your config with the default values when the server restarts, so always make a backup before editing.
+
+Or ideally if you are not experienced with JSON files then simply use [JSON Lint](https://jsonlint.com/) to copy & paste your changes into their checker and it will validate your JSON files and inform you of any mistakes and where the mistake is located so you can fix it before you start the server up and lose all your changes.
+
+The text below might be hard to read here on GitHub so just click the little button below and to the right to copy it to your clipboard and then paste it into your preferred text editor if you can't read it easily here:
 
 ```
 
