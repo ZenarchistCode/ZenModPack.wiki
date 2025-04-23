@@ -72,7 +72,7 @@ Enjoy!
 
 # ZenSleepConfig.json
 
-The config below is copied straight out of the mod code and edited to be a little bit more readable. A "float" is a decimal number (eg. 1.23), an "int" is a whole number (eg. 70), a "bool" is a true/false value (eg. 1 or 0), and a "string" is just text. 
+The config below is copied straight out of the mod code and edited to be a little bit more readable. When you modify the JSON file all you really need to know is: a "float" is a decimal number (eg. 1.23), an "int" is a whole number (eg. 70), a "bool" is a true/false value (eg. 1 or 0), and a "string" is just text.
 
 If you put a whole number where a float should be it will break the file, so pay attention when editing the file to ensure you add a decimal if you need to even if it's only a zero. And always place a comma (,) after a each list item EXCEPT on the final line where it is not required and will break the JSON file if you include it.
 
