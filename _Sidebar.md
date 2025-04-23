@@ -71,3 +71,6 @@ Mods which run purely server-side:
 * [Static Barbed Wire](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Static-Barbed-Wire)
 * [Treesplosions](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treesplosions)
 
+# Other Mods
+My mods which are not included in this modpack directly:
+* [Sleeping Mod](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Sleeping-Mod)
