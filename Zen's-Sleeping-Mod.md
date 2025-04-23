@@ -153,7 +153,7 @@ class ZenSleepEffectsClientConfig
 	float AmountToBlurWhenRed = 1; // Amount to blur the screen when red flashing fatigue (1% = extremely subtle)
 	float AmountToVignetteWhenRedFlashing = 50; // Amount to apply blackened corners of screen when red flashing fatigue (takes ~5 minutes at red flashing to reach this value)
 	float AmountToVignetteWhenRed = 25; // Amount to apply blackened corners of screen when red fatigue (takes ~5 minutes at red to reach this value)
-	float DelaySecsUntilAudioAttenuation = 60; // How long to wait after lying down to sleep before engaging sleep attenuation
+	float DelaySecsUntilAudioAttenuation = 60; // How long to wait after lying down to sleep before engaging sleep attenuation (set to zero to disable)
 	bool AllowInventoryWhileSleeping = true; // Allow player to access their inventory while sleeping (can't drop or use any items in hands)
 	bool AllowClosedEyesEffectSleeping = true; // Enables the "closing eyes" effect
 	bool AllowHallucinationEffectRedFlashing = true; // Enables the chroma hallucination effect when yawning while red flashing
