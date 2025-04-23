@@ -72,13 +72,17 @@ Enjoy!
 
 # ZenSleepConfig.json
 
-This is copied straight out of the mod code and edited to be a little bit more readable. A "float" is a decimal number (eg. 1.23), an "int" as a whole number (eg. 70), a "bool" is a true/false value (eg. 1 or 0), and a "string" is just text. If you make a mistake the mod will override your config with the default values, so always make a backup before editing or use [JSON Lint](https://jsonlint.com/) to validate your JSON files if you are worried about losing your config.
+The config below is copied straight out of the mod code and edited to be a little bit more readable. A "float" is a decimal number (eg. 1.23), an "int" as a whole number (eg. 70), a "bool" is a true/false value (eg. 1 or 0), and a "string" is just text.
+
+If you make a mistake (eg. putting an "int" where a "float" should be) then the mod will override your config with the default values, so always make a backup before editing or use [JSON Lint](https://jsonlint.com/) to validate your JSON files if you are worried about losing your config.
+
+The text might be hard to read here on GitHub so just click the little button below and to the right to copy it to your clipboard and then paste it into your preferred text editor if you can't read it easily here:
 
 ```
 
 GeneralConfig
 {
-	float SecondsAsleepUntilFullRestApprox = ZenSleepConstants.FATIGUE_BASE_SECONDS_TIL_RESTED; // How long it takes from zero energy to full rest (WITHOUT any of the below gain multipliers applied)
+	float SecondsAsleepUntilFullRestApprox = 600.0; // How long it takes from zero energy to full rest (WITHOUT any of the below gain multipliers applied)
 	float FreshSpawnFatiguePercent = 70; // % of fatigue a fresh spawn begins with (100% = full rested)
 	float MaxFatiguePercentToAllowSleeping = 70; // Maximum % of fatigue to allow sleep (70%+ = full white, 16%+ = white with gap, 6%+ = yellow, 0.02%+ = red, < 0.02% = red flashing)
 	int FatigueLevelToNegativeImpactImmunity = 2; // 0 = full white, 1 = white with a gap, 2 = yellow, 3 = red, 4 = red flashing
