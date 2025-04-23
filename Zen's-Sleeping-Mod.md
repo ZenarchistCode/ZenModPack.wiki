@@ -72,9 +72,9 @@ Enjoy!
 
 # ZenSleepConfig.json
 
-The config below is copied straight out of the mod code and edited to be a little bit more readable. A "float" is a decimal number (eg. 1.23), an "int" as a whole number (eg. 70), a "bool" is a true/false value (eg. 1 or 0), and a "string" is just text.
+The config below is copied straight out of the mod code and edited to be a little bit more readable. A "float" is a decimal number (eg. 1.23), an "int" is a whole number (eg. 70), a "bool" is a true/false value (eg. 1 or 0), and a "string" is just text. Always plays a comma (,) after a each list item EXCEPT on the final line where it is not required and will break the JSON file if you include it.
 
-If you make a mistake (eg. putting an "int" where a "float" should be) then the mod will override your config with the default values, so always make a backup before editing or use [JSON Lint](https://jsonlint.com/) to validate your JSON files if you are worried about losing your config.
+If you make a mistake (eg. putting an "int" where a "float" should be or missing a comma) then the mod will override your config with the default values when the server restarts, so always make a backup before editing or use [JSON Lint](https://jsonlint.com/) to validate your JSON files if you are worried about losing your config.
 
 The text might be hard to read here on GitHub so just click the little button below and to the right to copy it to your clipboard and then paste it into your preferred text editor if you can't read it easily here:
 
