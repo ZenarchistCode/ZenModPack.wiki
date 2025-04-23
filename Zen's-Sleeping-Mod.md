@@ -71,8 +71,12 @@ https://buymeacoffee.com/zenarchist
 Enjoy!
 
 # ZenSleepConfig.json
+
+This is copied straight out of the mod code and edited to be a little bit more readable. A "float" is a decimal number (eg. 1.23), an "int" as a whole number (eg. 70), a "bool" is a true/false value (eg. 1 or 0), and a "string" is just text. If you make a mistake the mod will override your config with the default values, so always make a backup before editing or use [JSON Lint](https://jsonlint.com/) to validate your JSON files if you are worried about losing your config.
+
 ```
-class ZenSleepGeneralConfig
+
+GeneralConfig
 {
 	float SecondsAsleepUntilFullRestApprox = ZenSleepConstants.FATIGUE_BASE_SECONDS_TIL_RESTED; // How long it takes from zero energy to full rest (WITHOUT any of the below gain multipliers applied)
 	float FreshSpawnFatiguePercent = 70; // % of fatigue a fresh spawn begins with (100% = full rested)
@@ -82,19 +86,7 @@ class ZenSleepGeneralConfig
 	int PackedBagLifetime = 14400; // Overrides a freshly spawned bag's lifetime
 }
 
-class ZenSleepDrainConfig
-{
-	float GlobalDrainMultiplier = 1.0; // Speeds up/slows down all fatigue drainers
-	float DrainHeavyItemMultiplier = 1.0; // How much faster/slower to drain while carrying heavy item (eg. barrel)
-	float DrainWalkingMultiplier = 1.0; // Walking speed drain multiplier
-	float DrainJoggingMultiplier = 1.0; // Jogging speed drain (ie. normal W with no CTRL or shift pressed)
-	float DrainSprintingMultiplier = 1.0; // Full-sprint drain
-	float DrainWeightMultiplier = 1.0; // How much player weight affects drain (as a % of the stamina bar - the lower the stamina bar, the higher this multiplier is applied)
-	float DrainNightMultiplier = 1.5; // How much faster fatigue drains when the world is night time
-	float HealthLossPerSecRedFlashing = 0; // No health damage for zero fatigue left by default.
-}
-
-class ZenSleepGainConfig
+GainConfig
 {
 	float GlobalGainMultiplier = 1.0; // Speeds up/slows down all fatigue gainers
 	float GainNightMultiplier = 1.5; // These multipliers DO NOT stack (ie. at night AND inside = 2x gain, not 2.25x gain. The 1 is subtracted. Max multiplier if all conds are met is 2.5x)
@@ -122,7 +114,34 @@ class ZenSleepGainConfig
 	float MinSecsAsleepToTriggerHealthRecovery = 120; // Minimum seconds player needs to sleep to begin regaining health (if enabled)
 }
 
-class ZenSleepEffectsServerConfig
+DrainConfig
+{
+	float GlobalDrainMultiplier = 1.0; // Speeds up/slows down all fatigue drainers
+	float DrainHeavyItemMultiplier = 1.0; // How much faster/slower to drain while carrying heavy item (eg. barrel)
+	float DrainWalkingMultiplier = 1.0; // Walking speed drain multiplier
+	float DrainJoggingMultiplier = 1.0; // Jogging speed drain (ie. normal W with no CTRL or shift pressed)
+	float DrainSprintingMultiplier = 1.0; // Full-sprint drain
+	float DrainWeightMultiplier = 1.0; // How much player weight affects drain (as a % of the stamina bar - the lower the stamina bar, the higher this multiplier is applied)
+	float DrainNightMultiplier = 1.5; // How much faster fatigue drains when the world is night time
+	float HealthLossPerSecRedFlashing = 0; // No health damage for zero fatigue left by default.
+}
+
+ModifiersConfig
+{
+	ModifierDeactivatedPercent.Set("EpinephrineMdfr", -1); // 1% drain on energy
+	ModifierDeactivatedPercent.Set("MorphineMdfr", -1); // 1% drain on energy
+	ModifierDeactivatedPercent.Set("PainKillersMdfr", -0.5); // 0.5% drain on energy
+	ModifierDeactivatedPercent.Set("ContaminationStage3Mdfr", -100); // 100% drain on energy
+	ModifierDeactivatedPercent.Set("ZenSleep_Anesthetic", -100); // 100% drain on energy
+		
+	ModifierActivatedPercent.Set("SodaCan_ColorBase", 1); // 1% gain on energy
+	ModifierActivatedPercent.Set("ZenSleep_Amphetamine", 100); // 100% gain on energy
+
+	ModifierPausesSeconds.Set("EpinephrineMdfr", 300); // Epi pauses sleep drain for 5 minutes
+	ModifierPausesSeconds.Set("ZenSleep_Amphetamine", 900); // Speed pauses sleep drain for 15 minutes
+}
+
+ServerEffectsConfig
 {
 	float MinimumSecsBetweenYawnRedFlashing = 30; // Min seconds between triggering a yawn when red flashing fatigue
 	float MaximumSecsBetweenYawnRedFlashing = 300; // Max seconds between triggering a yawn when red flashing fatigue
@@ -146,8 +165,7 @@ class ZenSleepEffectsServerConfig
 	bool CanUnconWhileSwimming = false; // Turn on/off the ability to fall asleep while swimming
 }
 
-// These variables are sync'ed to the client and shared by the server
-class ZenSleepEffectsClientConfig
+ClientEffectsConfig
 {
 	float AmountToBlurWhenRedFlashing = 2; // Amount to blur the screen when red flashing fatigue (2% = very subtle)
 	float AmountToBlurWhenRed = 1; // Amount to blur the screen when red flashing fatigue (1% = extremely subtle)
@@ -161,41 +179,11 @@ class ZenSleepEffectsClientConfig
 	int CharacterMovementSpeedRedFlashing = 1; // Applies a character movement limitation when red flashing fatigue (0 = no effect, 1 = eInjuryHandlerLevels.WORN, 2 = DAMAGED, 3 = RUINED)
 	int CharacterMovementSpeedRed = 0; // Applies movement speed limitation when red fatigue (if above zero)
 	ref array<string> BedObjects; // List of bed objects the player can sleep on and receive benefits (heat buff/health gain/increased rest speed etc)
-
-	void ZenSleepEffectsClientConfig()
 	{
-		BedObjects = new array<string>;
 		BedObjects.Insert("MediumTent");
 		BedObjects.Insert("LargeTent");
 		BedObjects.Insert("ZenSleepingBag_Base");
 		BedObjects.Insert("ZenSleepingBagStatic_Base");
-	}
-}
-
-//! Be aware that modifiers here will NOT reactivate on reconnection. So if it's an important modifier effect, only apply it to the deactivation config.
-//  Same with the fatigue pause effect - to avoid requiring servers to wipe to add/remove this mod I don't save any of these values to PlayerBase on disconnect.
-class ZenSleepModifiers
-{
-	ref map<string, float> ModifierDeactivatedPercent;
-	ref map<string, float> ModifierActivatedPercent;
-	ref map<string, float> ModifierPausesSeconds;
-
-	void ZenSleepModifiers()
-	{
-		ModifierDeactivatedPercent = new map<string, float>;
-		ModifierDeactivatedPercent.Set("EpinephrineMdfr", -1); // 1% drain on energy
-		ModifierDeactivatedPercent.Set("MorphineMdfr", -1); // 1% drain on energy
-		ModifierDeactivatedPercent.Set("PainKillersMdfr", -0.5); // 0.5% drain on energy
-		ModifierDeactivatedPercent.Set("ContaminationStage3Mdfr", -100); // 100% drain on energy
-		ModifierDeactivatedPercent.Set("ZenSleep_Anesthetic", -100); // 100% drain on energy
-		
-		ModifierActivatedPercent = new map<string, float>;
-		ModifierActivatedPercent.Set("SodaCan_ColorBase", 1); // 1% gain on energy
-		ModifierActivatedPercent.Set("ZenSleep_Amphetamine", 100); // 100% gain on energy
-
-		ModifierPausesSeconds = new map<string, float>;
-		ModifierPausesSeconds.Set("EpinephrineMdfr", 300); // Epi pauses sleep drain for 5 minutes
-		ModifierPausesSeconds.Set("ZenSleep_Amphetamine", 900); // Speed pauses sleep drain for 15 minutes
 	}
 }
 ```
