@@ -2,7 +2,7 @@
 
 # ZenModPack - What is this?
 
-This is a mod pack containing 46+ of Zenarchist's stable and up-to-date mods.
+This is a mod pack containing 50+ of Zenarchist's stable and up-to-date mods.
 
 [Click here](https://github.com/ZenarchistCode/ZenModPack/archive/refs/heads/main.zip) to download the source code for this modpack.
 
