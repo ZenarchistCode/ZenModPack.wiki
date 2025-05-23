@@ -38,6 +38,31 @@ I've included a Git repository for an example treasure config - [click here](htt
 
 That means you can define new photos very quickly - here are some config examples (make sure to read the next section to learn how to set up loot config):
 
+```
+    //! LIVONIA PHOTO CONFIG:
+    class ZenTreasure_Photo01 : ZenTreasure_PhotoBase
+    {
+        scope = 2;
+        descriptionShort = "description #1";
+        treasure_stash_x = 11579; // Karlin power plant
+        treasure_stash_z = 6940;
+    }
+    class ZenTreasure_Photo02 : ZenTreasure_PhotoBase
+    {
+        scope = 2;
+        descriptionShort = "description #2";
+        treasure_stash_x = 10935; // Sitnik train cross intersection
+        treasure_stash_z = 9490;
+    }
+    class ZenTreasure_Photo03 : ZenTreasure_PhotoBase
+    {
+        scope = 2;
+        descriptionShort = "description #3";
+        treasure_stash_x = 8891; // Wrzcczczc
+        treasure_stash_z = 4464;
+    }
+```
+
 <pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">    <span style="color:#9999a9; ">//! LIVONIA PHOTO CONFIG:</span></span>
 <span class="line_wrapper">    <span style="color:#e66170; font-weight:bold; ">class</span> ZenTreasure_Photo01 <span style="color:#b060b0; ">:</span> ZenTreasure_PhotoBase</span>
 <span class="line_wrapper">    <span style="color:#b060b0; ">{</span></span>
