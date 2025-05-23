@@ -141,7 +141,8 @@ The first two stash types `Generic_Small` and `Generic_Large` will spawn their l
                     "MinHealth": 10, // Minimum health %
                     "SpawnChance": 0.8999999761581421, // Chance to spawn
                     "Attachments": [] // List of potential attachments
-                }```
+                }
+```
 
 # Master Config
 
