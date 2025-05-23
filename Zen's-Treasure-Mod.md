@@ -46,6 +46,7 @@ That means you can define new photos very quickly - here are some config example
         descriptionShort = "description #1";
         treasure_stash_x = 11579; // Karlin power plant
         treasure_stash_z = 6940;
+	mapName = "enoch";
     }
     class ZenTreasure_Photo02 : ZenTreasure_PhotoBase
     {
@@ -53,6 +54,7 @@ That means you can define new photos very quickly - here are some config example
         descriptionShort = "description #2";
         treasure_stash_x = 10935; // Sitnik train cross intersection
         treasure_stash_z = 9490;
+	mapName = "enoch";
     }
     class ZenTreasure_Photo03 : ZenTreasure_PhotoBase
     {
@@ -60,33 +62,13 @@ That means you can define new photos very quickly - here are some config example
         descriptionShort = "description #3";
         treasure_stash_x = 8891; // Wrzcczczc
         treasure_stash_z = 4464;
+	mapName = "enoch";
     }
 ```
 
-<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">    <span style="color:#9999a9; ">//! LIVONIA PHOTO CONFIG:</span></span>
-<span class="line_wrapper">    <span style="color:#e66170; font-weight:bold; ">class</span> ZenTreasure_Photo01 <span style="color:#b060b0; ">:</span> ZenTreasure_PhotoBase</span>
-<span class="line_wrapper">    <span style="color:#b060b0; ">{</span></span>
-<span class="line_wrapper">        scope <span style="color:#d2cd86; ">=</span> <span style="color:#008c00; ">2</span><span style="color:#b060b0; ">;</span></span>
-<span class="line_wrapper">        descriptionShort <span style="color:#d2cd86; ">=</span> <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">description #1</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">;</span></span>
-<span class="line_wrapper">        treasure_stash_x <span style="color:#d2cd86; ">=</span> <span style="color:#008c00; ">11579</span><span style="color:#b060b0; ">;</span> <span style="color:#9999a9; ">// Karlin power plant</span></span>
-<span class="line_wrapper">        treasure_stash_z <span style="color:#d2cd86; ">=</span> <span style="color:#008c00; ">6940</span><span style="color:#b060b0; ">;</span></span>
-<span class="line_wrapper">    <span style="color:#b060b0; ">}</span></span>
-<span class="line_wrapper">    <span style="color:#e66170; font-weight:bold; ">class</span> ZenTreasure_Photo02 <span style="color:#b060b0; ">:</span> ZenTreasure_PhotoBase</span>
-<span class="line_wrapper">    <span style="color:#b060b0; ">{</span></span>
-<span class="line_wrapper">        scope <span style="color:#d2cd86; ">=</span> <span style="color:#008c00; ">2</span><span style="color:#b060b0; ">;</span></span>
-<span class="line_wrapper">        descriptionShort <span style="color:#d2cd86; ">=</span> <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">description #2</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">;</span></span>
-<span class="line_wrapper">        treasure_stash_x <span style="color:#d2cd86; ">=</span> <span style="color:#008c00; ">10935</span><span style="color:#b060b0; ">;</span> <span style="color:#9999a9; ">// Sitnik train cross intersection</span></span>
-<span class="line_wrapper">        treasure_stash_z <span style="color:#d2cd86; ">=</span> <span style="color:#008c00; ">9490</span><span style="color:#b060b0; ">;</span></span>
-<span class="line_wrapper">    <span style="color:#b060b0; ">}</span></span>
-<span class="line_wrapper">    <span style="color:#e66170; font-weight:bold; ">class</span> ZenTreasure_Photo03 <span style="color:#b060b0; ">:</span> ZenTreasure_PhotoBase</span>
-<span class="line_wrapper">    <span style="color:#b060b0; ">{</span></span>
-<span class="line_wrapper">        scope <span style="color:#d2cd86; ">=</span> <span style="color:#008c00; ">2</span><span style="color:#b060b0; ">;</span></span>
-<span class="line_wrapper">        descriptionShort <span style="color:#d2cd86; ">=</span> <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">description #3</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">;</span></span>
-<span class="line_wrapper">        treasure_stash_x <span style="color:#d2cd86; ">=</span> <span style="color:#008c00; ">8891</span><span style="color:#b060b0; ">;</span> <span style="color:#9999a9; ">// Wrzcczczc</span></span>
-<span class="line_wrapper">        treasure_stash_z <span style="color:#d2cd86; ">=</span> <span style="color:#008c00; ">4464</span><span style="color:#b060b0; ">;</span></span>
-<span class="line_wrapper">    <span style="color:#b060b0; ">}</span></span></pre>
-
 Just make sure your photo number is unique and the mod will take care of the rest.
+
+"mapName" is optional, and really only necessary if you're running a map hive mod like Daemonforge's MapLink mod where players can move between maps. Leave this mapName parameter out of the config entirely when adding new photos if you aren't using the hive mod, and then the mod will treat all photos as valid and ignore the map name altogether.
 
 You can use the keyword `TREASURETYPE` to specify what type of stash it is, based on the `ZenTreasureConfig.json`'s `Description` for the `TreasureTypes`.
 
@@ -114,50 +96,52 @@ Here's a description of each setting:
 
 `PredefinedTypes`: This is a list of predefined loot types - for example, gun configs that include attachments etc. The `ConfigName` is what you put into your loot config to include this predefined loot type. Here's a detailed explanation:
 
-<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">PredefinedTypes</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#d2cd86; ">[</span></span>
-<span class="line_wrapper">        <span style="color:#ffffff; background:#dd0000; ">{</span></span>
-<span class="line_wrapper">            <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ConfigName</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Predef_SVD</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Config name for placing this into loot types later</span></span>
-<span class="line_wrapper">            <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Item</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#ffffff; background:#dd0000; ">{</span></span>
-<span class="line_wrapper">                <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ClassName</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">SVD</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Item classname</span></span>
-<span class="line_wrapper">                <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">MinQuantity</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Minimum quantity</span></span>
-<span class="line_wrapper">                <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">MaxQuantity</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Max quantity</span></span>
-<span class="line_wrapper">                <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">MinHealth</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">10</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Minimum health (max hp is 100%)</span></span>
-<span class="line_wrapper">                <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">SpawnChance</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#009f00; ">1.0</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Chance to spawn if this is selected</span></span>
-<span class="line_wrapper">                <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Attachments</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#d2cd86; ">[</span></span>
-<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Mag_SVD_10Rnd</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Magazine attachment</span></span>
-<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">PSO11Optic|h=0.01|c=0.5</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Optic attachment, h=0.01 is minimum health, c=0.5 is chance 50%</span></span>
-<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Battery9V</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">AmmoBox_762x54Tracer_20Rnd|c=0.9</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// c=0.9 = 90% chance to spawn this attachment</span></span>
-<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">AmmoBox_762x54Tracer_20Rnd|c=0.9</span><span style="color:#02d045; ">"</span></span>
-<span class="line_wrapper">                <span style="color:#d2cd86; ">]</span></span>
-<span class="line_wrapper">            <span style="color:#ffffff; background:#dd0000; ">}</span></span>
-<span class="line_wrapper">        <span style="color:#ffffff; background:#dd0000; ">}</span><span style="color:#d2cd86; ">,</span></span></pre>
+```
+    "PredefinedTypes": [
+        {
+            "ConfigName": "Predef_SVD", // Config name for placing this into loot types later
+            "Item": {
+                "ClassName": "SVD", // Item classname
+                "MinQuantity": 1, // Minimum quantity
+                "MaxQuantity": 1, // Max quantity
+                "MinHealth": 10, // Minimum health (max hp is 100%)
+                "SpawnChance": 1.0, // Chance to spawn if this is selected
+                "Attachments": [
+                    "Mag_SVD_10Rnd", // Magazine attachment
+                    "PSO11Optic|h=0.01|c=0.5", // Optic attachment, h=0.01 is minimum health, c=0.5 is chance 50%
+                    "Battery9V",
+                    "AmmoBox_762x54Tracer_20Rnd|c=0.9", // c=0.9 = 90% chance to spawn this attachment
+                    "AmmoBox_762x54Tracer_20Rnd|c=0.9"
+                ]
+            }
+        },
+```
 
 `TreasureTypes`: This is the actual list of treasure types/categories that will be spawned, containing all the different loot. For example you might want a basebuilding stash, a military stash, an ammo stash etc - this is where you set that up. Stashes are randomly selected with no weighting so keep them fairly generic.
 
 The first two stash types `Generic_Small` and `Generic_Large` will spawn their loot completely random based on the loot included in ALL stashes. So it's just a random mashup of all possible loot types.
 
-<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">        <span style="color:#b060b0; ">{</span></span>
-<span class="line_wrapper">            <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ConfigName</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">HuntingLoot_Small</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Config name for your reference</span></span>
-<span class="line_wrapper">            <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Description</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">hunting</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Description (is included in photo text)</span></span>
-<span class="line_wrapper">            <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ContainerType</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenTreasure_WoodenCrate</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Container type (can be anything)</span></span>
-<span class="line_wrapper">            <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Loot</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#d2cd86; ">[</span></span>
-<span class="line_wrapper">                <span style="color:#b060b0; ">{</span></span>
-<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ClassName</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Predef_SVD</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// A predefined loot type from PredefinedTypes</span></span>
-<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">MinQuantity</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Minimum quantity</span></span>
-<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">MaxQuantity</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Maximum quantity</span></span>
-<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">MinHealth</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">10</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Minimum health %</span></span>
-<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">SpawnChance</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#009f00; ">0</span><span style="color:#d2cd86; ">.</span><span style="color:#009f00; ">8999999761581421</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Chance to spawn</span></span>
-<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Attachments</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#d2cd86; ">[</span><span style="color:#d2cd86; ">]</span></span>
-<span class="line_wrapper">                <span style="color:#b060b0; ">}</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">                <span style="color:#b060b0; ">{</span></span>
-<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ClassName</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Ammo_762x54</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Classname of item</span></span>
-<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">MinQuantity</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">10</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Minimum quantity</span></span>
-<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">MaxQuantity</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">20</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Maximum quantity</span></span>
-<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">MinHealth</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">10</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Minimum health %</span></span>
-<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">SpawnChance</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#009f00; ">0</span><span style="color:#d2cd86; ">.</span><span style="color:#009f00; ">8999999761581421</span><span style="color:#d2cd86; ">,</span> <span style="color:#9999a9; ">// Chance to spawn</span></span>
-<span class="line_wrapper">                    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">Attachments</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#d2cd86; ">[</span><span style="color:#d2cd86; ">]</span> <span style="color:#9999a9; ">// List of potential attachments</span></span>
-<span class="line_wrapper">                <span style="color:#b060b0; ">}</span></span></pre>
+```     {
+            "ConfigName": "HuntingLoot_Small", // Config name for your reference
+            "Description": "hunting", // Description (is included in photo text)
+            "ContainerType": "ZenTreasure_WoodenCrate", // Container type (can be anything)
+            "Loot": [
+                {
+                    "ClassName": "Predef_SVD", // A predefined loot type from PredefinedTypes
+                    "MinQuantity": 1, // Minimum quantity
+                    "MaxQuantity": 1, // Maximum quantity
+                    "MinHealth": 10, // Minimum health %
+                    "SpawnChance": 0.8999999761581421, // Chance to spawn
+                    "Attachments": []
+                },
+                {
+                    "ClassName": "Ammo_762x54", // Classname of item
+                    "MinQuantity": 10, // Minimum quantity
+                    "MaxQuantity": 20, // Maximum quantity
+                    "MinHealth": 10, // Minimum health %
+                    "SpawnChance": 0.8999999761581421, // Chance to spawn
+                    "Attachments": [] // List of potential attachments
+                }```
 
 # Master Config
 
