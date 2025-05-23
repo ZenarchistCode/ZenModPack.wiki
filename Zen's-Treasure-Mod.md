@@ -158,378 +158,380 @@ If you have a lot of photos, I recommend not spawning all of them but instead ha
 
 Do not add the `ZenTreasure_RandomPhoto` item as a spawn into the types.xml however, because it will continuously respawn since the item `ZenTreasure_RandomPhoto` actually deletes itself the moment it appears and converts into a different photo item, so the game will constantly respawn it if it's included in `types.xml`.
 
-<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">    &lt;type name="ZenTreasure_Photo01"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo02"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo03"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo04"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">&lt;type name="ZenTreasure_Photo05"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo06"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo07"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo08"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo09"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo10"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo11"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo12"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo13"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo14"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo15"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo16"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo17"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo18"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo19"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo20"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo21"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo22"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo23"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo24"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenTreasure_Photo25"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;1&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;7200&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;1&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="food"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="shelves"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Coast"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Town"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span></pre>
+```
+ <type name="ZenTreasure_Photo01">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo02">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo03">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo04">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+<type name="ZenTreasure_Photo05">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo06">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo07">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo08">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo09">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo10">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo11">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo12">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo13">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo14">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo15">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo16">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo17">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo18">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo19">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo20">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo21">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo22">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo23">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo24">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+    <type name="ZenTreasure_Photo25">
+        <nominal>1</nominal>
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <tag name="shelves"/>
+        <usage name="Coast"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+    </type>
+```
