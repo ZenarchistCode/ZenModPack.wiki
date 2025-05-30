@@ -31,6 +31,7 @@ Mods which affect game mechanics:
 * [Repair Pumps](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Pumps)
 * [Repair Wells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Wells)
 * [SplitUI](https://github.com/ZenarchistCode/ZenModPack/wiki/SplitUI)
+* [Territories](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Territories)
 * [Vehicle Glovebox](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Glovebox)
 * [Weapon Engraving](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Weapon-Engraving)
 * [Zombie Door Bangers](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zombie-Door-Bangers)
