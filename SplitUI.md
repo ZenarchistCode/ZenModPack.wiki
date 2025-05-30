@@ -8,4 +8,4 @@ Idea inspired by SpaceCat.
 
 # Master Config
 
-To disable this mod set `"ZenSplitUI": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenSplitUI": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
