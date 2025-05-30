@@ -83,4 +83,4 @@ They are also a way for server admins to moderate how many base items/cargo item
 
 # Master Config
 
-To disable this mod set `"ZenTerritories": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenTerritories": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
