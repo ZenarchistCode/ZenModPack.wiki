@@ -44,5 +44,5 @@ There is a JSON config that allows you to specify damage zones for various game 
 
 Note: this mod is disabled by default as it can have a negative impact on server performance on servers that aren't very beefy.
 
-To enable this mod set `"ZenStaticBarbedWire": 1` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To enable this mod set `"ZenStaticBarbedWire": 1` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
 
