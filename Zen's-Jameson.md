@@ -11,3 +11,5 @@ There is an empty version of this bottle which can only hold water `Empty_ZenJam
 There is also a flask item added which contains whisky (`ZenFlask`) - when emptied it can be used to carry any liquid.
 
 If a player drinks too much whisky they will get stomach illness and/or fall unconscious.
+
+To enable/disable these items simply don't add the `types.xml` entries.
