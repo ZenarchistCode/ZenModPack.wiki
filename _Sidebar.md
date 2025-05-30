@@ -30,6 +30,7 @@ Mods which affect game mechanics:
 * [Pimp My Ride](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Pimp-My-Ride)
 * [Repair Pumps](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Pumps)
 * [Repair Wells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Wells)
+* [Shoving](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Shove-Mod)
 * [SplitUI](https://github.com/ZenarchistCode/ZenModPack/wiki/SplitUI)
 * [Territories](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Territories)
 * [Vehicle Glovebox](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Glovebox)
