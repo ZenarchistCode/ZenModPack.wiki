@@ -20,6 +20,8 @@ There are two lists in this file:
 
 `ServerSideModEnabled` are all mods which don't require client sync and only run on the server. Set them to 1 or 0 to enable/disable.
 
+`PersistentModEnabled` are all mods which require a wipe before enabling/disabling. All these mods are disabled by default. It's recommended to only enable or disable these mods after a fresh server database wipe to avoid corruption issues as these mods save data directly onto items and/or players in the game's database files.
+
 # Default Config
 
 Here is an example of the default config (may change as mods are added over time):
