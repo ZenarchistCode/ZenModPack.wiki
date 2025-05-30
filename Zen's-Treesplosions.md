@@ -25,4 +25,4 @@ There is a JSON config that allows you to specify the blast radius and what tree
 
 # Master Config
 
-To disable this mod set `"ZenTreesplosions": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenTreesplosions": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
