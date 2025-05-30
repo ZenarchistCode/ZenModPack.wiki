@@ -9,4 +9,4 @@ Enabling this mod just makes the game spawn my custom shelter types when deploye
 
 # Master Config
 
-Enable/disable with `ZenShelterCargo` setting in `ZenModPackConfig.json`
+Enable/disable with `ZenShelterCargo` setting in `profiles/Zenarchist/Utilities/ZenModPackConfig.json`
