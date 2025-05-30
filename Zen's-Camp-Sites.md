@@ -77,4 +77,4 @@ The camps will despawn after a while if no one finds them.
 
 # Master Config
 
-To disable this mod set `"ZenCampSites": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenCampSites": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
