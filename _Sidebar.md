@@ -68,6 +68,7 @@ Mods which add gear to the game:
 
 # Server-Side Mods
 Mods which run purely server-side:
+* [Blood Drip Trail](https://github.com/ZenarchistCode/ZenModPack/wiki/Blood-Drip-Trail)
 * [Camp Sites](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camp-Sites)
 * [Dynamic Zone Loot](https://github.com/ZenarchistCode/ZenModPack/wiki/Dynamic-Contaminated-Zone-Loot)
 * [Night Lighting Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Night-Lighting-Config)
