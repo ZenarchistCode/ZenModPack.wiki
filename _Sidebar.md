@@ -13,6 +13,7 @@
 Mods which affect game mechanics:
 * [Anti-Combat Log](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Anti%E2%80%90Combat-Logout)
 * [Auto-Run](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-AutoRun)
+* [Basebuilding Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Basebuilding-Config)
 * [Broken Glasses](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Broken-Glasses)
 * [Canteen Tablets](https://github.com/ZenarchistCode/ZenModPack/wiki/Canteen-Tablets)
 * [Catch Rain](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Catch-Rain)
