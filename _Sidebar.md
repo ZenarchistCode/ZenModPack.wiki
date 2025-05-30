@@ -68,5 +68,6 @@ Mods which run purely server-side:
 * [Camp Sites](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camp-Sites)
 * [Dynamic Zone Loot](https://github.com/ZenarchistCode/ZenModPack/wiki/Dynamic-Contaminated-Zone-Loot)
 * [Persistent Trees](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Persistent-Trees)
+* [Shelter Cargo](https://github.com/ZenarchistCode/ZenModPack/wiki/Shelter-Cargo)
 * [Static Barbed Wire](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Static-Barbed-Wire)
 * [Treesplosions](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treesplosions)
