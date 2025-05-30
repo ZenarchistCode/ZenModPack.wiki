@@ -25,6 +25,7 @@ Mods which affect game mechanics:
 * [Immersive Login](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Immersive-Login)
 * [Inventory Animation](https://github.com/ZenarchistCode/ZenModPack/wiki/Inventory-Animation)
 * [Leftover Junk](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Leftovers-Junk)
+* [Map Enhancement](https://github.com/ZenarchistCode/ZenModPack/wiki/Map-Enhancement)
 * [Notification Audio](https://github.com/ZenarchistCode/ZenModPack/wiki/NotificationAudio)
 * [Pimp My Ride](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Pimp-My-Ride)
 * [Repair Pumps](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Pumps)
