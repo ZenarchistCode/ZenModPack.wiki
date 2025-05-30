@@ -8,4 +8,4 @@ The lighting effect fades as the chemlight diminishes, and unlit chemlights emit
 
 # Master Config
 
-To disable this mod set `"ZenPimpMyRide": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenPimpMyRide": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
