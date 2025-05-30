@@ -91,4 +91,4 @@ Don't touch Offset or Orient, those are just there to allow you to add new chick
 
 # Master Config
 
-To disable this mod set `"ZenAutoRun": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenAutoRun": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
