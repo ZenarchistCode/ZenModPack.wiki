@@ -53,7 +53,6 @@ Mods which add gear to the game:
 * [Player Graves](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Player-Graves)
 * [Raybans](https://github.com/ZenarchistCode/ZenModPack/wiki/Ray%E2%80%90Bans)
 * [Runes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Runes)
-* [Sleeping Bags](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Sleeping-Bags)
 * [Static Objects](https://github.com/ZenarchistCode/ZenModPack/wiki/Static-Objects)
 * [Swiss Knife](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Swiss-Knife)
 * [Time Bomb](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Time-Bomb)
