@@ -16,4 +16,4 @@ It works on all fireplace types - outdoor, indoor, barrels etc.
 
 # Master Config
 
-To disable this mod set `"ZenFireFuel": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenFireFuel": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
