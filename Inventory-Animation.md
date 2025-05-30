@@ -12,4 +12,4 @@ The delay is set to 2 seconds by default which I've found to be the perfect sett
 
 # Master Config
 
-To disable this mod set `"ZenInventoryAnimation": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenInventoryAnimation": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
