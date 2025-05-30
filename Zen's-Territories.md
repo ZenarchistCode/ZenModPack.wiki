@@ -14,6 +14,8 @@ They are also a way for server admins to moderate how many base items/cargo item
 
 # Config Explanation:
 
+Config file: `profiles/Zenarchist/ZenTerritoriesConfig.json`
+
 ```
 {
     "DebugOn": 0, // Enable/disable debug messages for admins
