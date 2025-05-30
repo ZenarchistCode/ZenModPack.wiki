@@ -24,4 +24,4 @@ An example JSON config is included in the mod folder.
 
 # Master Config
 
-To disable this mod set `"ZenRepairPumps": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenRepairPumps": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
