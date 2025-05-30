@@ -35,7 +35,6 @@ Mods which affect game mechanics:
 * [SplitUI](https://github.com/ZenarchistCode/ZenModPack/wiki/SplitUI)
 * [Territories](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Territories)
 * [Vehicle Glovebox](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Glovebox)
-* [Zombie Loot Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Zombie-Config)
 * [Zombie Door Bangers](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zombie-Door-Bangers)
 
 # Gear / Objects
@@ -76,6 +75,7 @@ Mods which run purely server-side:
 * [Shelter Cargo](https://github.com/ZenarchistCode/ZenModPack/wiki/Shelter-Cargo)
 * [Static Barbed Wire](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Static-Barbed-Wire)
 * [Treesplosions](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treesplosions)
+* [Zombie Loot Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Zombie-Config)
 
 # Persistent Mods
 Mods which require a server wipe to enable/disable:
