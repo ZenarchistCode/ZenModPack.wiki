@@ -35,7 +35,7 @@ Mods which affect game mechanics:
 * [Zombie Door Bangers](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zombie-Door-Bangers)
 
 # Gear / Objects
-Mods which add gear the game:
+Mods which add gear to the game:
 
 * [Artillery Strikes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Artillery-Strikes)
 * [Bunny Easter Mask](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Bunny-Mask)
