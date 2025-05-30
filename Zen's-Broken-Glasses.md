@@ -8,4 +8,4 @@ The effect is worse on badly damaged glasses. It doesn't fully obstruct the view
 
 # Master Config
 
-To disable this mod set `"ZenBrokenGlasses": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenBrokenGlasses": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
