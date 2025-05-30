@@ -70,6 +70,7 @@ Mods which add gear to the game:
 Mods which run purely server-side:
 * [Camp Sites](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camp-Sites)
 * [Dynamic Zone Loot](https://github.com/ZenarchistCode/ZenModPack/wiki/Dynamic-Contaminated-Zone-Loot)
+* [Night Lighting Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Night-Lighting-Config)
 * [Persistent Trees](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Persistent-Trees)
 * [Shelter Cargo](https://github.com/ZenarchistCode/ZenModPack/wiki/Shelter-Cargo)
 * [Static Barbed Wire](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Static-Barbed-Wire)
