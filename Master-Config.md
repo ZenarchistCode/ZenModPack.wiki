@@ -24,39 +24,70 @@ There are two lists in this file:
 
 Here is an example of the default config (may change as mods are added over time):
 
-<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper"><span style="color:#b060b0; ">{</span></span>
-<span class="line_wrapper">    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ConfigVersion</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">1</span><span style="color:#02d045; ">"</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ModEnabled</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#b060b0; ">{</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenTimeBomb</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenWolfMask</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenLeftovers</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenEarPlugs</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenAntiCombatLogout</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenGhillie</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenGraves</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenRepairPumps</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenImmersiveLogin</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenCauseOfDeath</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenChess</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenRepairWells</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenCamoCamp</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenNotes</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenBrokenGlasses</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenTreasure</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenTireRack</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenAutoRun</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenCarWorkench</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenFireFuel</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenCatchRain</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenOpenCansRock</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span></span>
-<span class="line_wrapper">    <span style="color:#b060b0; ">}</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">    <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ServerSideModEnabled</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#b060b0; ">{</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenFireWood</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenChickenCoops</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenZippo</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenWeatherConfig</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">0</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenTreesplosions</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenPersistentTrees</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span><span style="color:#d2cd86; ">,</span></span>
-<span class="line_wrapper">        <span style="color:#02d045; ">"</span><span style="color:#00c4c4; ">ZenZombieDoors</span><span style="color:#02d045; ">"</span><span style="color:#b060b0; ">:</span> <span style="color:#008c00; ">1</span></span>
-<span class="line_wrapper">    <span style="color:#b060b0; ">}</span></span>
-<span class="line_wrapper"><span style="color:#b060b0; ">}</span></span></pre>
+```
+{
+    "ModEnabled": {
+        "ZenInventoryAnimation": 1,
+        "ZenNotes": 1,
+        "ZenBasebuildingConfig": 1,
+        "ZenRepairPumps": 0,
+        "ZenShove": 1,
+        "ZenTireRack": 0,
+        "ZenBackwardsCaps": 1,
+        "ZenGhillie": 1,
+        "ZenServerGUI": 1,
+        "ZenImmersiveLogin": 1,
+        "ZenAntiCombatLogout": 1,
+        "ZenMap": 1,
+        "ZenCauseOfDeath": 1,
+        "ZenSplitUI": 1,
+        "ZenCamoCamp": 1,
+        "ZenBrokenGlasses": 1,
+        "ZenBasebuldingConfig": 1,
+        "ZenFireFuel": 1,
+        "ZenEarPlugs": 1,
+        "ZenRaidAlarm": 1,
+        "ZenPainting": 1,
+        "ZenSaneHatchet": 1,
+        "ZenGlovebox": 1,
+        "ZenHologram": 1,
+        "ZenCatchRain": 1,
+        "ZenAutoRun": 1,
+        "ZenTimeBomb": 1,
+        "ZenTerritories": 1,
+        "ZenCanteenTablets": 1,
+        "ZenRepairWells": 0,
+        "ZenMusic": 1,
+        "ZenChess": 1,
+        "ZenCraftingSounds": 1,
+        "ZenCarWorkbench": 0,
+        "ZenImmersiveChatHUD": 1,
+        "ZenPimpMyRide": 1,
+        "ZenOpenCansRock": 1
+    },
+    "ServerSideModEnabled": {
+        "ZenFireWood": 1,
+        "ZenLeftovers": 1,
+        "ZenStaticBarbedWire": 0,
+        "ZenPersistentTrees": 0,
+        "ZenModLogger": 1,
+        "ZenGraves": 0,
+        "ZenZombieConfig": 1,
+        "ZenBloodDrips": 0,
+        "ZenChickenCoops": 1,
+        "ZenDynamicZoneLoot": 1,
+        "ZenShelterCargo": 1,
+        "ZenCampSites": 0,
+        "ZenNightConfig": 1,
+        "ZenTreesplosions": 1,
+        "ZenZombieDoors": 1,
+        "ZenTreasure": 1
+    },
+    "PersistentModEnabled": {
+        "ZenComboLocks": 1,
+        "ZenSleep": 1,
+        "ZenWeaponEngrave": 1,
+        "ZenAlcohol": 1
+    }
+}
+```
