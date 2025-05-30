@@ -29,7 +29,6 @@ Mods which affect game mechanics:
 * [Pimp My Ride](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Pimp-My-Ride)
 * [Repair Pumps](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Pumps)
 * [Repair Wells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Wells)
-* [Sleeping Mod](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Sleeping-Mod)
 * [SplitUI](https://github.com/ZenarchistCode/ZenModPack/wiki/SplitUI)
 * [Vehicle Glovebox](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Glovebox)
 * [Weapon Engraving](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Weapon-Engraving)
@@ -71,3 +70,7 @@ Mods which run purely server-side:
 * [Shelter Cargo](https://github.com/ZenarchistCode/ZenModPack/wiki/Shelter-Cargo)
 * [Static Barbed Wire](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Static-Barbed-Wire)
 * [Treesplosions](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treesplosions)
+
+# Persistent Mods
+Mods which require a server wipe to enable/disable:
+* [Sleeping Mod](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Sleeping-Mod)
