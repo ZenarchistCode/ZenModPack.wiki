@@ -33,6 +33,7 @@ Mods which affect game mechanics:
 * [Repair Pumps](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Pumps)
 * [Repair Wells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Wells)
 * [Shoving](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Shove-Mod)
+* [Spray Painting](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Spray-Painting)
 * [SplitUI](https://github.com/ZenarchistCode/ZenModPack/wiki/SplitUI)
 * [Territories](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Territories)
 * [Vehicle Glovebox](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Glovebox)
