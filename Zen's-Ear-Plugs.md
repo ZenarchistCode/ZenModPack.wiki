@@ -10,4 +10,4 @@ Press `N` by default to put the ear plugs in, and press `+` and `-` to increase/
 
 # Master Config
 
-To disable this mod set `"ZenEarPlugs": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenEarPlugs": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
