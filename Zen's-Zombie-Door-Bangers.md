@@ -54,4 +54,4 @@ There may be other bugs, but after running this on my servers for several months
 
 # Master Config
 
-To disable this mod set `"ZenZombieDoors": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenZombieDoors": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
