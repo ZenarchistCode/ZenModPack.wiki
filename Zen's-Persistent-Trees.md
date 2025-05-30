@@ -43,4 +43,4 @@ You can modify the config for this mod in `%server_profile/Zenarchist/ZenTreesCo
 
 # Master Config
 
-To disable this mod set `"ZenPersistentTrees": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenPersistentTrees": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
