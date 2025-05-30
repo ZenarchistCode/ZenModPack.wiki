@@ -6,3 +6,7 @@ This mod adds different cargo size for each shelter.
 * Turning this mod on/off mid-wipe won't break anything, it will only affect new shelters built AFTER it has been enabled
 
 Enabling this mod just makes the game spawn my custom shelter types when deployed instead of the vanilla shelter types.
+
+# Master Config
+
+Enable/disable with `ZenShelterCargo` setting in `ZenModPackConfig.json`
