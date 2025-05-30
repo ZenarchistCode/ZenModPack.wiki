@@ -35,6 +35,7 @@ Mods which affect game mechanics:
 * [SplitUI](https://github.com/ZenarchistCode/ZenModPack/wiki/SplitUI)
 * [Territories](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Territories)
 * [Vehicle Glovebox](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Glovebox)
+* [Zombie Loot Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Zombie-Config)
 * [Zombie Door Bangers](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zombie-Door-Bangers)
 
 # Gear / Objects
