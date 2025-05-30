@@ -34,4 +34,4 @@ Here is an example `*.cpp` file config for adding it to an Expansion land rover:
 
 # Master Config
 
-To disable this mod set `"ZenGlovebox": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenGlovebox": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
