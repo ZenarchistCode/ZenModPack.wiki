@@ -1,1 +1,0 @@
-This `Zen_NBCCase` object is a re-skinned protector case which can carry a full NBC suit as attached items. To disable it just don't add the `types.xml` entry.
