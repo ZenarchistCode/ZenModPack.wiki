@@ -14,6 +14,7 @@ Mods which affect game mechanics:
 * [Anti-Combat Log](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Anti%E2%80%90Combat-Logout)
 * [Auto-Run](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-AutoRun)
 * [Broken Glasses](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Broken-Glasses)
+* [Canteen Tablets](https://github.com/ZenarchistCode/ZenModPack/wiki/Canteen-Tablets)
 * [Catch Rain](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Catch-Rain)
 * [Cause of Death](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Cause-of-Death)
 * [Chicken Coops](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Chicken-Coops)
@@ -37,6 +38,7 @@ Mods which affect game mechanics:
 # Gear / Objects
 Mods which add gear to the game:
 
+* [Alcohol](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Jameson)
 * [Artillery Strikes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Artillery-Strikes)
 * [Bunny Easter Mask](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Bunny-Mask)
 * [Camo Net Ghillie](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camo-Net-Ghillie)
@@ -45,7 +47,6 @@ Mods which add gear to the game:
 * [Chess Board](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Chess)
 * [Concussion Grenade](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Concussion-Grenade)
 * [Flint](https://github.com/ZenarchistCode/ZenModPack/wiki/Flint)
-* [Jameson Whisky](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Jameson)
 * [Ladders](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Ladders)
 * [Music](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Music-Mod)
 * [Notes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Notes)
@@ -59,6 +60,7 @@ Mods which add gear to the game:
 * [Tire Rack](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Tire-Rack)
 * [Treasure](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treasure-Mod)
 * [Treehouse](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treehouse)
+* [Various Random Items](https://github.com/ZenarchistCode/ZenModPack/wiki/Various-Items)
 * [Viking Axe](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Viking-Axe)
 * [Zippo Lighter](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zippo-Lighter)
 
