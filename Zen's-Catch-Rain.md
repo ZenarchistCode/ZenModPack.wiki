@@ -26,4 +26,4 @@ I included a stringtable so translations should work for all languages (although
 
 # Master Config
 
-To disable this mod set `"ZenCatchRain": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenCatchRain": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
