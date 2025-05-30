@@ -96,4 +96,4 @@ if (mapPlugin)
 
 # Master Config
 
-To disable this mod set `"ZenMap": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenMap": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
