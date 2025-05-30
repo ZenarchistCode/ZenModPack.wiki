@@ -28,6 +28,7 @@ Mods which affect game mechanics:
 * [Pimp My Ride](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Pimp-My-Ride)
 * [Repair Pumps](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Pumps)
 * [Repair Wells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Wells)
+* [Sleeping Mod](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Sleeping-Mod)
 * [SplitUI](https://github.com/ZenarchistCode/ZenModPack/wiki/SplitUI)
 * [Vehicle Glovebox](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Glovebox)
 * [Weapon Engraving](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Weapon-Engraving)
@@ -66,11 +67,6 @@ Mods which add gear the game:
 Mods which run purely server-side:
 * [Camp Sites](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camp-Sites)
 * [Dynamic Zone Loot](https://github.com/ZenarchistCode/ZenModPack/wiki/Dynamic-Contaminated-Zone-Loot)
-* [Ice Lakes](https://github.com/ZenarchistCode/ZenModPack/wiki/Ice-Lakes)
 * [Persistent Trees](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Persistent-Trees)
 * [Static Barbed Wire](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Static-Barbed-Wire)
 * [Treesplosions](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treesplosions)
-
-# Other Mods
-My mods which are not included in this modpack directly:
-* [Sleeping Mod](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Sleeping-Mod)
