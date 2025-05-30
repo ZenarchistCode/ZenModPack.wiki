@@ -34,7 +34,6 @@ Mods which affect game mechanics:
 * [SplitUI](https://github.com/ZenarchistCode/ZenModPack/wiki/SplitUI)
 * [Territories](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Territories)
 * [Vehicle Glovebox](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Glovebox)
-* [Weapon Engraving](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Weapon-Engraving)
 * [Zombie Door Bangers](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zombie-Door-Bangers)
 
 # Gear / Objects
@@ -77,3 +76,4 @@ Mods which run purely server-side:
 # Persistent Mods
 Mods which require a server wipe to enable/disable:
 * [Sleeping Mod](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Sleeping-Mod)
+* [Weapon Engraving](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Weapon-Engraving)
