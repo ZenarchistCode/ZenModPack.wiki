@@ -22,11 +22,15 @@ For example, drinking a full bottle of Jameson (750ml) will give them severe sto
 
 Alcohol drains at a rate of 25mL per minute, so a full bottle of Jameson = ~30 minutes until it is completely out of their system.
 
+The point of this is to make it so if you are red thirsty but find some booze, sure, you can drink it - but be careful to sip it or you will make yourself sick. Just mixes up things a little bit by adding a new consumable with a drawback if the player isn't mindful of how they consume it.
+
 To enable/disable these alcoholic items simply don't add their `types.xml` entries to your loot.
 
 # Persistence
 
 If you enable the persistence of this mod then the effect of the alcohol saves to the player between logouts.
+
+Persistence is totally optional - the mod will behave the same without it enabled, however if the player logs out their alcohol level will reset so when they get sick from drinking too much they can just re-log.
 
 It's recommended to only enable or disable mods in the Persistent mod category after a fresh server wipe to avoid data corruption issues which can occur when saving or loading brand new data to an existing character or item in the game's database which wasn't present from the start of the current server's wipe cycle.
 
