@@ -4,4 +4,4 @@ This mod adds the ability to "shove" restrained players in the direction you're 
 
 # Master Config
 
-To disable this mod set `"ZenShove": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenShove": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
