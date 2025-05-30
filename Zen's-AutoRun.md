@@ -10,4 +10,4 @@ My version is adapted to reduce movement speed while the inventory is open.
 
 # Master Config
 
-To disable this mod set `"ZenAutoRun": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenAutoRun": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
