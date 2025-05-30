@@ -28,4 +28,4 @@ As with all my mods, it's open-source and you're free to do what you want with i
 
 # Master Config
 
-To disable this mod set `"ZenImmersiveChatHUD": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenImmersiveChatHUD": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
