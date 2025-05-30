@@ -10,4 +10,4 @@ Watch [this YouTube video](https://www.youtube.com/watch?v=ND4mN1dFYnw) to see a
 
 # Master Config
 
-To disable this mod set `"ZenCraftingSounds": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenCraftingSounds": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
