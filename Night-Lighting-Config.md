@@ -6,6 +6,8 @@ There are two options: one is random on each restart, the other is dependent on 
 
 # Config Example:
 
+Config file: `profiles/Zenarchist/ZenNightConfig.json`
+
 ```
 {
     "OvercastToTriggerDarkNights": 0.6, // Overcast level between 0-1 to trigger a super dark night when night falls
