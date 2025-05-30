@@ -4,6 +4,8 @@ This mod allows adding simple loot spawns via JSON, and adding extra shock/bleed
 
 # Config Explanation:
 
+Config file: `profiles/Zenarchist/ZenZombieConfig.json`
+
 ```
 {
     "ConfigVersion": "1",
