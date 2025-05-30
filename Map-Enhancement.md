@@ -15,7 +15,7 @@ This mod adds a few extra immersive and quality of life features to the vanilla 
 
 This map adds features to existing vanilla map, so all vanilla map config still applies (eg. anything you tweak in cfggameplay.json will apply to this mod).
 
-A JSON config file will be automatically generated in server_profiles/Zenarchist/ZenMapConfig.json
+A JSON config file will be automatically generated in `server_profiles/Zenarchist/ZenMapConfig.json`
 
 `TakeMapToHandsOnHotkey:`
 Enable/disable when player presses M the character takes map into hands & opens it
