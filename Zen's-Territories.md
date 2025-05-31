@@ -12,13 +12,15 @@ Territories mainly prevent other players from building or performing certain act
 
 They are also a way for server admins to moderate how many base items/cargo items are stored within a territory radius. The flag controls how many basebuilding items a player can deploy, and how much loot they can hoard to reduce server lag near big bases.
 
+To prevent certain actions within a territory, turn DebugOn in the config and load up a test server - any actions you perform will display their classname in the action GUI (where your cursor is).
+
 # Config Explanation:
 
 Config file: `profiles/Zenarchist/ZenTerritoriesConfig.json`
 
 ```
 {
-    "DebugOn": 0, // Enable/disable debug messages for admins
+    "DebugOn": 0, // Enable/disable debug messages for admins and also debug action/recipe names for the action blacklists
     "CanCutFlagWhileAttachedToPole": 0, // Disables the ability to cut flags into armbands/rags off a pole directly
     "AllowRaisingFlagWithoutTerritory": 0, // Disables ability to raise a flag if it hasn't been turned into a territory yet
     "TeleportPlayerOutOfTerritoryDistance": 60, // Teleports any players who login within X meters of a territory they don't belong to
