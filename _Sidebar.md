@@ -50,6 +50,7 @@ Mods which add gear to the game:
 * [Car Workbench](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Car-Workbench)
 * [Chess Board](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Chess)
 * [Concussion Grenade](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Concussion-Grenade)
+* [Double Armbands](https://github.com/ZenarchistCode/ZenModPack/wiki/Double-Armbands)
 * [Flint](https://github.com/ZenarchistCode/ZenModPack/wiki/Flint)
 * [Ladders](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Ladders)
 * [Music](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Music-Mod)
