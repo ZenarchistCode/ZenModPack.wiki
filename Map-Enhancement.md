@@ -17,6 +17,8 @@ This map adds features to existing vanilla map, so all vanilla map config still 
 
 A JSON config file will be automatically generated in `server_profiles/Zenarchist/ZenMapConfig.json`
 
+You can use this website to easily generate colour integers for the config: https://argb-int-calculator.netlify.app/
+
 `TakeMapToHandsOnHotkey:`
 Enable/disable when player presses M the character takes map into hands & opens it
 
