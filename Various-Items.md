@@ -23,3 +23,25 @@ This is a re-skinned protector case which can carry a full NBC suit as attached 
 
 Classname:
 `Zen_NBCCase`
+
+# Re-skinned Vanilla Items
+
+```
+Zen_TradingFlag
+Armband_ZenTrader
+Zen_Mich2001Helmet_Black
+Zen_Mich2001Helmet_Camo
+Zen_Mich2001Helmet_DarkCamo
+Zen_Mich2001Helmet_Zenarchist
+Zen_TacticalShirt_Zenarchist
+Zen_TacticalShirt_Black_Australia
+Zen_TacticalShirt_Olive_Australia
+Zen_TacticalShirt_Tan_Australia
+Zen_BaseballCap_Camo
+Zen_BaseballCap_DarkCamo
+Zen_BaseballCap_Zenarchist
+MilitaryBoots_BlackPunk
+Zen_Shirt_HunterCat
+Zen_Shirt_PharaohCat
+Zen_Shirt_BothCat
+```
