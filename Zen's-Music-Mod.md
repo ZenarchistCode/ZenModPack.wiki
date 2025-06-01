@@ -110,4 +110,4 @@ If you are using the standalone version of my music mod these features do not wo
 
 # Master Config
 
-To disable this mod set `"ZenMusic": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+To disable this mod set `"ZenMusic": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
