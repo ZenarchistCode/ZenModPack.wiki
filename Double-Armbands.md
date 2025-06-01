@@ -1,6 +1,6 @@
 # What Is This?
 
-This mod allows players to combine armbands to craft a double-armband. It requires using 2 armbands on each other to make.
+This mod allows players to combine armbands to craft a double-armband. When a double-armband is worn it is displayed on both arms. It requires using 2 armbands on each other to make.
 
 To split the armbands back into individual armbands, use a knife on them.
 
