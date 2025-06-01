@@ -43,6 +43,7 @@ Mods which affect game mechanics:
 Mods which add gear to the game:
 
 * [Artillery Strikes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Artillery-Strikes)
+* [Backwards Caps](https://github.com/ZenarchistCode/ZenModPack/wiki/Backwards-Caps)
 * [Bunny Easter Mask](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Bunny-Mask)
 * [Camo Net Ghillie](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camo-Net-Ghillie)
 * [Camo Net Shelter](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camo-Net-Shelter)
