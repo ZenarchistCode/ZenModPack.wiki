@@ -8,15 +8,6 @@ Classnames:
 `Zen_CommunityBarrel`
 `Zen_CommunityBarrel_Holes`
 
-# Quiver
-
-This item is an unimplemented vanilla item that I just added as an attachment slot to belts, added bolt attachment slots to, and stringtabled for translations. It's still a bit janky but perhaps better than nothing for those who love to use crossbows.
-
-You can store up to 40 bolts in this quiver. It requires being spawned into the world like any other item using `types.xml`
-
-Classname:
-`ZenQuiver`
-
 # Journal
 
 This re-skinned Bible book journal is purely for conveniently carrying notes, pens, compass and map.
@@ -25,6 +16,15 @@ To disable it, just don't add the `types.xml` entry.
 
 Classname:
 `ZenJournal`
+
+# Quiver
+
+This item is an unimplemented vanilla item that I just added as an attachment slot to belts, added bolt attachment slots to, and stringtabled for translations. It's still a bit janky but perhaps better than nothing for those who love to use crossbows.
+
+You can store up to 40 bolts in this quiver. It requires being spawned into the world like any other item using `types.xml`
+
+Classname:
+`ZenQuiver`
 
 # NBC Case
 
