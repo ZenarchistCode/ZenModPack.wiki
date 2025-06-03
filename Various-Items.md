@@ -8,6 +8,24 @@ Classnames:
 `Zen_CommunityBarrel`
 `Zen_CommunityBarrel_Holes`
 
+# Cannabis
+
+I implemented a basic cannabis growing system based on unused vanilla files. My cannabis cannot be eaten, it's purely a cosmetic item mainly designed to be a rare item players can find and grow to sell at the trader if you run traders.
+
+Make sure to merge my cannabis `types.xml` entries and spawn the seeds or packets in the world if you want to enable growing.
+
+Classnames:
+`Zen_Cannabis`
+`Zen_CannabisSeeds`
+`Zen_CannabisSeedsPack`
+
+# Dextroamphetamine
+
+These are a new medicine item. They're just a re-skinned vitamin bottle, but when this item is consumed the player regenerates stamina 2x as fast for 10 minutes per tablet.
+
+Classname:
+`Zen_DexBottle`
+
 # Journal
 
 This re-skinned Bible book journal is purely for conveniently carrying notes, pens, compass and map.
