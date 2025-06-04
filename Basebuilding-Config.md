@@ -66,10 +66,11 @@ Config file: `profiles/Zenarchist/ZenBasebuildingConfig.json`
         }
     ],
     "Whitelist": [ // Items which CAN be placed in no-build zones
-		"ZenNote",
-		"ZenSleepingBag_Base",
-		"Zen_ChessBoard"
-	]
+	"ZenNote",
+        "ZenSleepingBag_Base",
+        "Zen_ChessBoard",
+        "Zen_Boombox"
+    ]
 }
 ```
 
