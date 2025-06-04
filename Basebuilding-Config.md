@@ -64,7 +64,12 @@ Config file: `profiles/Zenarchist/ZenBasebuildingConfig.json`
             "MinimumDistance": 25.0,
             "IgnoreHeight": 1
         }
-    ]
+    ],
+    "Whitelist": [ // Items which CAN be placed in no-build zones
+		"ZenNote",
+		"ZenSleepingBag_Base",
+		"Zen_ChessBoard"
+	]
 }
 ```
 
