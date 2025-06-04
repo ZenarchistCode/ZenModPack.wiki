@@ -4,7 +4,7 @@ This mod adds a simple server info GUI panel to the game.
 
 The mod will automatically create a folder full of config files in `profiles/Zenarchist/ServerGUI`
 
-This mod currently depends on my ModPack as a dependency due to its requirement for the Discord API - if you know what you're doing, you can strip out the Discord API code from my Raid Alarm/Discord config and use that instead of my whole modpack.
+This mod currently depends on my ModPack as a dependency due to its requirement for the Discord API.
 
 # JSON Config
 
