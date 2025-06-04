@@ -1,0 +1,5 @@
+4th June 2025:
+- Re-released server alongside 1.28 update.
+- New server is very vanilla-focused in terms of setup, loot config, zombies & animal spawns etc.
+- I have limited time to maintain everything so I've stripped the complexity right back.
+- We do still have quests and a basic market, and we also run MapLink now to join the 3 vanilla maps.
