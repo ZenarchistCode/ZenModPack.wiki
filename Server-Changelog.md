@@ -1,14 +1,19 @@
 5th June 2025:
-- Fixed debug message spam when cooking on a stick
-- Fixed build-anywhere not working and a few unintended config issues
-- Changed combination lock colours based on how many pins they have
-- Added Expansion Groups & Book so that group quests can be done
-- Groups do not show any HUD info or markers or any of that crap
+* 
+* Fixed debug message spam when cooking on a stick
+* Fixed build-anywhere not working and a few unintended config issues
+* Changed combination lock colours based on how many pins they have
+* Added Expansion Groups & Book so that group quests can be done
+*> Groups do not show any HUD info or markers or any of that crap
+* Moved daily breaching charge spawns (1 per server per day):
+*> Chernarus: Contaminated Zones
+*> Livonia: Contaminated Zones
+*> Sakhal: Underground Bunker
 
 4th June 2025:
-- Re-released server alongside 1.28 update.
-- New server is very vanilla-focused in terms of setup, loot config, zombies & animal spawns etc.
-- I have limited time to maintain everything so I've stripped the complexity right back.
-- We do still have quests and a basic market, all my custom mods, and we also run MapLink now to join the 3 vanilla maps.
-- Press ? in-game to view the server guide and to send a message to admins if there's a bug or player to report.
-- We do now run a strict no-compensation policy to keep with vanilla's spirit and to keep my own sanity in check. You die, you die. Get back to your gear or get comfortable starting fresh - it's the funnest part of the game anyway.
+* Re-released server alongside 1.28 update.
+* New server is very vanilla-focused in terms of setup, loot config, zombies & animal spawns etc.
+* I have limited time to maintain everything so I've stripped the complexity right back.
+* We do still have quests and a basic market, all my custom mods, and we also run MapLink now to join the 3 vanilla maps.
+* Press ? in-game to view the server guide and to send a message to admins if there's a bug or player to report.
+* We do now run a strict no-compensation policy to keep with vanilla's spirit and to keep my own sanity in check. You die, you die. Get back to your gear or get comfortable starting fresh - it's the funnest part of the game anyway.
