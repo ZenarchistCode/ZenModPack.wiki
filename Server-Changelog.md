@@ -9,6 +9,8 @@
 * Livonia: Contaminated Zones
 * Sakhal: Underground Bunker
 
+***
+
 4th June 2025:
 * Re-released server alongside 1.28 update.
 * New server is very vanilla-focused in terms of setup, loot config, zombies & animal spawns etc.
