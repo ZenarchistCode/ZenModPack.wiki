@@ -72,3 +72,7 @@ Zen_Shirt_HunterCat
 Zen_Shirt_PharaohCat
 Zen_Shirt_BothCat
 ```
+
+# ZenKnifeGardens
+
+This mod config enables the ability to dig garden plots inside greenhouses using knives and screwdrivers.
