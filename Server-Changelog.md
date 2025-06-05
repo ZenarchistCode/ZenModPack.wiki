@@ -3,11 +3,11 @@
 * Fixed build-anywhere not working and a few unintended config issues
 * Changed combination lock colours based on how many pins they have
 * Added Expansion Groups & Book so that group quests can be done
-> * Groups do not show any HUD info or markers or any of that crap
+* Groups do not show any HUD info or markers or any of that crap
 * Moved daily breaching charge spawns (1 per server per day):
-> * Chernarus: Contaminated Zones
-> * Livonia: Contaminated Zones
-> * Sakhal: Underground Bunker
+* Chernarus: Contaminated Zones
+* Livonia: Contaminated Zones
+* Sakhal: Underground Bunker
 
 4th June 2025:
 * Re-released server alongside 1.28 update.
