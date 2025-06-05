@@ -75,4 +75,4 @@ Zen_Shirt_BothCat
 
 # ZenKnifeGardens
 
-This mod config enables the ability to dig garden plots inside greenhouses using knives and screwdrivers.
+This mod config in `ZenModPackConfig.json` enables the ability to dig garden plots inside greenhouses using knives and screwdrivers.
