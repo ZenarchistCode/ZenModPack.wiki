@@ -65,7 +65,7 @@ Mods which add gear to the game:
 * [Tire Rack](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Tire-Rack)
 * [Treasure](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treasure-Mod)
 * [Treehouse](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treehouse)
-* [Various Random Items](https://github.com/ZenarchistCode/ZenModPack/wiki/Various-Items)
+* [Various Things](https://github.com/ZenarchistCode/ZenModPack/wiki/Various-Items)
 * [Viking Axe](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Viking-Axe)
 * [Zippo Lighter](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zippo-Lighter)
 
