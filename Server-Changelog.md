@@ -1,4 +1,4 @@
-5th June 2025:
+# 5th June 2025:
 * Fixed debug message spam when cooking on a stick
 * Fixed build-anywhere not working and a few unintended config issues
 * Changed combination lock colours based on how many pins they have
