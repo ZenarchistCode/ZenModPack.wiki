@@ -3,6 +3,8 @@
 * Fixed several minor bugs and tweaked loot config for custom gear
 * Fixed Sanctuary garden despawning (and fireplaces at safe zones too)
 
+***
+
 5th June 2025:
 * Fixed debug message spam when cooking on a stick
 * Fixed build-anywhere not working and a few unintended config issues
