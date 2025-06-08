@@ -2,7 +2,7 @@
 * Fixed Winchester rifles despawning
 * Turned on persistent trees mod (cut trees take 24 hours to respawn)
 * Made nails tradeable on player-to-player marketplace
-* Removed 250 nailbox as it's not compatible with current config
+* Removed 250 nailbox spawns as it's not compatible with current config
 * Added ability to craft vanilla wolf headdress from wolf heads
 * Added a weekly zombie hunting quest to Chernarus and Sakhal
 * Fixed bear hunting quest, now requires regular bear head trophy
