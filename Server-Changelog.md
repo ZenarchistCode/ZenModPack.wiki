@@ -1,8 +1,15 @@
+8th June 2025:
+* Made nails tradeable on player-to-player marketplace
+* Added a weekly zombie hunting quest to Chernarus and Sakhal
+* Fixed bear hunting quest, now requires regular bear head trophy
+* Fixed some types.xml entries for items which should last longer before despawning (eg. animal heads)
+
+***
+
 7th June 2025:
 * Ruined clothing will now drop to the ground
 * Fixed several minor bugs and tweaked loot config for custom gear
 * Fixed Sanctuary garden despawning (and fireplaces at safe zones too)
-* Made nails tradeable on player-to-player marketplace
 
 ***
 
