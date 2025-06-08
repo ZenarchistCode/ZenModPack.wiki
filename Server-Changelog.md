@@ -4,7 +4,6 @@
 * Made nails tradeable on player-to-player marketplace
 * Removed 250 nailbox as it's not compatible with current config
 * Added a weekly zombie hunting quest to Chernarus and Sakhal
-
 * Fixed bear hunting quest, now requires regular bear head trophy
 * Fixed some types.xml entries for items which should last longer before despawning (eg. animal heads)
 
