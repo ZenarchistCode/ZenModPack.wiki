@@ -7,7 +7,7 @@
 * Added a weekly zombie hunting quest to Chernarus and Sakhal
 * Fixed bear hunting quest, now requires regular bear head trophy
 * Fixed some types.xml entries for items which should last longer before despawning (eg. animal heads)
-* Removed transfer time cooldown due to some strange bugs with timer countdown I need to resolve
+* Removed map transfer time cooldown due to some strange bugs with timer countdown I need to resolve
 
 ***
 
