@@ -1,4 +1,5 @@
 8th June 2025:
+* Fixed Winchester rifles despawning
 * Made nails tradeable on player-to-player marketplace
 * Added a weekly zombie hunting quest to Chernarus and Sakhal
 * Fixed bear hunting quest, now requires regular bear head trophy
