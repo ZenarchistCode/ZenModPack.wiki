@@ -2,7 +2,7 @@
 * Ruined clothing will now drop to the ground
 * Fixed several minor bugs and tweaked loot config for custom gear
 * Fixed Sanctuary garden despawning (and fireplaces at safe zones too)
-* Made nails sellable on player-to-player marketplace
+* Made nails tradeable on player-to-player marketplace
 
 ***
 
