@@ -1,6 +1,7 @@
 9th June 2025:
 * Removed damage impacting ability to sleep as it seems unintuitive and possibly bugged ("too buzzed")
 * For reals this time, fixed fireplaces and barrels and garden despawning at Safezones (was an Expansion config issue)
+* It was possible to raise your weapon after MapLink travel into a safe zone which would make the guards... displeased
 
 ***
 
