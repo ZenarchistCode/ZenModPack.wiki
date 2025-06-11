@@ -1,5 +1,5 @@
 11th June 2025:
-* Added a bunch of new clothing items to zeds & airdrops & black market
+* Added a bunch of new clothing items, mainly to zeds & airdrops & black market loot
 * Fixed caves not spawning in properly and a few other minor bugs
 
 ***
