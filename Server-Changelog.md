@@ -2,6 +2,8 @@
 * Added a bunch of new clothing items to zeds & airdrops & black market
 * Fixed caves not spawning in properly and a few other minor bugs
 
+***
+
 9th June 2025:
 * Removed damage impacting ability to sleep as it seems unintuitive and possibly bugged ("too buzzed")
 * For reals this time, fixed fireplaces and barrels and garden despawning at Safezones (was an Expansion config issue)
