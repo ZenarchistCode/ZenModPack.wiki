@@ -1,3 +1,11 @@
+# Fire Sticks
+
+This mod adds the ability to "place" sticks around an outdoor fire to cook with.
+
+https://github.com/ZenarchistCode/ZenFireSticks
+
+To disable this feature set `"ZenFireplaceStick": 0` in `ZenModPackConfig.json`
+
 # Community Barrel
 
 This item is a static object which is persistent and will last forever once placed in-game. It's designed to be placed using admin tools and spawned using the `init.c` method. There are two versions - a fire barrel (_Holes) and a regular barrel.
