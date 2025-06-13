@@ -1,5 +1,5 @@
 13th June 2025:
-* Made cars sellable at trader, but not buyable since they're easy to find right now
+* Made cars sellable at Sanctuary, but not buyable since they're easy to find right now
 * Made it possible to "place" sharp sticks around a fire to cook without needing your hands
 * Picking up very hot items without thick gloves will cause your player to drop it
 * Prevented digging garden plots and worms in safezones
