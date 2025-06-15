@@ -4,6 +4,7 @@
 * Fixed breaching charge not being placeable on RaG double-door gates
 * Combination lock owners can now unlock their locks on gates without remembering the code
 * Increased vanilla weapon durability by 2.5x
+* Am aware we are missing mods & content - I am adding things back in slowly as server performance is my utmost priority.
 
 ***
 
