@@ -1,3 +1,5 @@
+# Changelog For HardcoreDayZ.com Server
+
 15th June 2025:
 * Added expanded HQ building mod (adds new rooms to HQ building - also fixes Hans Yellow King quest)
 * Fixed a bunch of minor bugs & tweaked some loot economy stuff (eg. repair kits now spawn 30-100% full)
