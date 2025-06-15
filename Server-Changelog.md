@@ -1,3 +1,12 @@
+15th June 2025:
+* Added expanded HQ building mod (adds new rooms to HQ building - also fixes Hans Yellow King quest)
+* Fixed a bunch of minor bugs & tweaked some loot economy stuff (eg. repair kits now spawn 30-100% full)
+* Fixed breaching charge not being placeable on RaG double-door gates
+* Combination lock owners can now unlock their locks on gates without remembering the code
+* Increased vanilla weapon durability by 2.5x
+
+***
+
 13th June 2025:
 * Made cars sellable at Sanctuary, but not buyable since they're easy to find right now
 * Made it possible to "place" sharp sticks around a fire to cook without needing your hands
