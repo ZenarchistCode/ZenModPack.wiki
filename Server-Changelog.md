@@ -1,5 +1,12 @@
 # Changelog For HardcoreDayZ.com Server
 
+21st June 2025:
+* Prevented ability to light fires in safe zones
+* Added custom castles back to Livonia
+* Doubled wearable GPS device battery life
+
+***
+
 15th June 2025:
 * Added expanded HQ building mod (adds new rooms to HQ building - also fixes Hans Yellow King quest)
 * Fixed a bunch of minor bugs & tweaked some loot economy stuff (eg. repair kits now spawn 30-100% full)
