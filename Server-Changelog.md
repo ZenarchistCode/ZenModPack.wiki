@@ -1,5 +1,15 @@
 # Changelog For HardcoreDayZ.com Server
 
+24th June 2025:
+* Added CookZ mod - find a cookbook in-game to see a list of recipes
+* Fixed sleeping bags not lasting under territory flag
+* Increased territory basebuilding object limit by +20 to 120
+* Made glasses repairable with electronic repair kit like scopes
+* Made all repair kits and bandages combinable (but not splittable)
+* Made fires last a lot longer with firewood
+
+***
+
 21st June 2025:
 * Prevented ability to light fires in safe zones
 * Added custom castles back to Livonia
