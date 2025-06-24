@@ -7,6 +7,7 @@
 * Made glasses repairable with electronic repair kit like scopes
 * Made all repair kits and bandages combinable (but not splittable)
 * Made fires last a lot longer with firewood
+* Reduced weight of nails to be realistic
 
 ***
 
