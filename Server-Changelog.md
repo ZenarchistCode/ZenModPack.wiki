@@ -1,5 +1,14 @@
 # Changelog For HardcoreDayZ.com Server
 
+25th June 2025:
+* Removed packaging textures from CookZ to be a bit more immersive
+* Added Ambient Animals mod back in
+* Added some boomlay craftable items back in
+** Craft a workbench using 10 planks on 99 nails
+** Available recipes are listed on the workbench
+
+***
+
 24th June 2025:
 * Added CookZ mod - find a cookbook in-game to see a list of recipes
 * Fixed sleeping bags not lasting under territory flag
