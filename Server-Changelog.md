@@ -2,6 +2,7 @@
 
 25th June 2025:
 * Removed packaging textures from CookZ to be a bit more immersive
+* Made cars buyable at traders on all maps (expensive!)
 * Added Ambient Animals mod back in
 * Added some boomlay craftable items back in
   * Craft a workbench using 10 planks on 99 nails
