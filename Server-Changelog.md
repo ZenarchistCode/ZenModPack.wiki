@@ -4,8 +4,8 @@
 * Removed packaging textures from CookZ to be a bit more immersive
 * Added Ambient Animals mod back in
 * Added some boomlay craftable items back in
-** Craft a workbench using 10 planks on 99 nails
-** Available recipes are listed on the workbench
+* * Craft a workbench using 10 planks on 99 nails
+* * Available recipes are listed on the workbench
 
 ***
 
