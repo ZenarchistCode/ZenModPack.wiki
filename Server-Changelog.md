@@ -1,5 +1,12 @@
 # Changelog For HardcoreDayZ.com Server
 
+27th June 2025:
+* Added a black market to Tisy on Chernarus
+  * Requires completion of a quest from Altar to access
+  * Vehicle trader at Altar now requires a quest to access
+
+***
+
 25th June 2025:
 * Removed packaging textures from CookZ to be a bit more immersive
 * Made cars buyable at traders on all maps (expensive!)
