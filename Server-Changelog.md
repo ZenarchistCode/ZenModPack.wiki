@@ -1,7 +1,9 @@
 # Changelog For HardcoreDayZ.com Server
 
 27th June 2025:
-* Added DayZ Dog mod (no wearable items yet until I develop maplink compatibility)
+* Added DayZ Dog mod 
+  * You can travel maps with them
+  * But I won't add wearable dog gear til I add maplink compatibility
 * Added a black market trader to Tisy bunker on Chernarus
   * Requires completion of a quest from Altar FOB quest board to access
   * Vehicle trader at Altar FOB now requires a quest from Tisy to access
