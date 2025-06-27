@@ -1,7 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 27th June 2025:
-* Added a black market trader to Tisy on Chernarus
+* Added a black market trader to Tisy bunker on Chernarus
   * Requires completion of a quest from Altar to access
   * Vehicle trader at Altar now requires a quest to access
 
