@@ -2,8 +2,8 @@
 
 27th June 2025:
 * Added a black market trader to Tisy bunker on Chernarus
-  * Requires completion of a quest from Altar to access
-  * Vehicle trader at Altar now requires a quest to access
+  * Requires completion of a quest from Altar FOB to access
+  * Vehicle trader at Altar FOB now requires a quest to access
 
 ***
 
