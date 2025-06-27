@@ -1,7 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 27th June 2025:
-* Added DayZ Dog mod. You can travel maps with them
+* Added DayZ Dog mod. You can travel between maps with them
 * Added a black market trader to Tisy bunker on Chernarus
   * Requires completion of a quest from Altar FOB quest board to access
   * Vehicle trader at Altar FOB now requires a quest from Tisy to access
