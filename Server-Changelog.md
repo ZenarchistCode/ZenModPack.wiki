@@ -1,5 +1,12 @@
 # Changelog For HardcoreDayZ.com Server
 
+28th June 2025:
+* Fixed basebuilding config not syncing to client (base object limit is now 150)
+* Fixed vanilla map colours being unreadable
+* Re-enabled some more Livonia quests
+
+***
+
 27th June 2025:
 * Added DayZ Dog mod. You can travel between maps with them
 * Added a black market trader to Tisy bunker on Chernarus
