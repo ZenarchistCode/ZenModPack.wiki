@@ -1,6 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 29th June 2025:
+* Added basic radio A.I. missions - big loot, big danger
 * Added crocodiles back in - be careful fishing near swamps!
 * Fixed combination lock interaction on Territory Flags
 * Fixed weed growing too fast and several other minor bugs
