@@ -4,7 +4,7 @@
 * Fixed combination lock interaction on Territory Flags
 * Fixed weed growing too fast and several other minor bugs
 * Think I fixed weapon engraving server -> client sync issue? (Report any issues)
-* Got Terje's new [skills](https://steamcommunity.com/sharedfiles/filedetails/?id=3359678303) & [meds](https://steamcommunity.com/sharedfiles/filedetails/?id=3359677479) mod working with MapLink (for next wipe possibly)
+* Got Terje's new Syberia 2.0 [skills](https://steamcommunity.com/sharedfiles/filedetails/?id=3359678303) & [meds](https://steamcommunity.com/sharedfiles/filedetails/?id=3359677479) mod working with MapLink (for next wipe possibly)
 
 ***
 
