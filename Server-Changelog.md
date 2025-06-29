@@ -1,6 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 29th June 2025:
+* Added crocodiles back in - be careful fishing near swamps!
 * Fixed combination lock interaction on Territory Flags
 * Fixed weed growing too fast and several other minor bugs
 * Think I fixed weapon engraving server -> client sync issue? (Report any issues)
