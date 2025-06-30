@@ -2,6 +2,7 @@
 
 30th June 2025:
 * Removed vanilla dynamic toxic zones until Bohemia [fix their shit](https://feedback.bistudio.com/T192492)
+* Several minor bugfixes, and improvements to new AI radio missions
 
 ***
 
