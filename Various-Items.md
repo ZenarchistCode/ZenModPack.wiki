@@ -84,3 +84,7 @@ Zen_Shirt_BothCat
 # ZenKnifeGardens
 
 This mod config in `ZenModPackConfig.json` enables the ability to dig garden plots inside greenhouses using knives and screwdrivers.
+
+# ZenCarsCutDownTrees
+
+If this is enabled in `ZenModPackConfig.json` then cars hitting trees at a high speed will cause them to fall down as if cut by an axe.
