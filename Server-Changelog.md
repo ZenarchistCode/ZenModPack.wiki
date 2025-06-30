@@ -1,5 +1,10 @@
 # Changelog For HardcoreDayZ.com Server
 
+30th June 2025:
+* Removed vanilla dynamic toxic zones until Bohemia fix their shit
+
+***
+
 29th June 2025:
 * Added basic radio A.I. missions - big loot, big danger
 * Added crocodiles back in - be careful fishing near swamps!
