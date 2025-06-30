@@ -6,7 +6,8 @@
 * [Utilities / Logger](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Utilities)
 * [Discord API](https://github.com/ZenarchistCode/ZenModPack/wiki/DiscordAPI)
 * [Known Bugs & Issues](https://github.com/ZenarchistCode/ZenModPack/wiki/Known-Issues)
-* [Changelog](https://github.com/ZenarchistCode/ZenModPack/wiki/Changelog)
+* [My Server Changelog](https://github.com/ZenarchistCode/ZenModPack/wiki/Server-Changelog)
+* [Modpack Changelog](https://github.com/ZenarchistCode/ZenModPack/wiki/Changelog)
 ***
 
 # Game Mechanics
