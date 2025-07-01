@@ -2,7 +2,7 @@
 
 1st July 2025:
 * Added old server's player faction gear and config back in 
-* Added ETA to airdrop notifications
+* Added ETA to airdrop notifications (minutes til arrival)
 * Fixed swiss knife becoming ruined after MapLink travel
 
 ***
