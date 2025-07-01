@@ -1,5 +1,12 @@
 # Changelog For HardcoreDayZ.com Server
 
+1st July 2025:
+* Added old server's player faction gear and config back in 
+* Added ETA to airdrop notifications
+* Fixed swiss knife becoming ruined after MapLink travel
+
+***
+
 30th June 2025:
 * Removed vanilla dynamic toxic zones until Bohemia [fix their shit](https://feedback.bistudio.com/T192492)
 * Several minor bugfixes, and improvements to new AI radio missions
