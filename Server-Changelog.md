@@ -4,6 +4,8 @@
 * Added old server's player faction gear and config back in 
 * Added ETA to airdrop notifications (minutes til arrival)
 * Fixed swiss knife becoming ruined after MapLink travel
+* Fixed Humvees despawning when bought at trader
+* Fixed territory whitelist for landmines/traps/etc
 
 ***
 
