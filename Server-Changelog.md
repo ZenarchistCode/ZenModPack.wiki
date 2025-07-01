@@ -6,6 +6,8 @@
 * Fixed swiss knife becoming ruined after MapLink travel
 * Fixed Humvees despawning when bought at trader
 * Fixed territory whitelist for landmines/traps/etc
+* Fixed JPC and MTV body armour being unrepairable
+* Fixed fridge kits not being deployable
 
 ***
 
