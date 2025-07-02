@@ -4,8 +4,8 @@
 * Fixed read treasure photos losing their stash ID after maplink travel
 * Fixed notes losing their data after maplink travel
 * Fixed two human skulls spawning sometimes when cutting up dead players/AI
-* Added unique AI soundsets for enemy AI and some enemy AI missions to distinguish them
 * Reduced Expansion party invite radius to 5m to reduce utilization as meta-game abuse
+* Added unique AI soundsets for enemy AI and some enemy AI missions to distinguish them
 
 ***
 
