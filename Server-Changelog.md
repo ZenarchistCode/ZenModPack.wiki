@@ -1,5 +1,15 @@
 # Changelog For HardcoreDayZ.com Server
 
+4th July 2025:
+* Added distinctive sounds to all AI missions to distinguish them as AI events
+* Added [dynamic helicopter crashes](https://steamcommunity.com/sharedfiles/filedetails/?id=3382463948)
+  * The crashes will spawn in regular vanilla locations
+  * Main difference is the helis actually fly to their crash sites
+  * You can shoot them down early, but it'll take several hits
+* Fixed vanilla smoke grenades weighing a metric ton
+
+***
+
 2nd July 2025:
 * Fixed treasure photos losing their stash description after maplink travel
 * Fixed notes losing their data after maplink travel
