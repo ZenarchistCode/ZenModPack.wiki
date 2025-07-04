@@ -6,6 +6,7 @@
   * The crashes will spawn in regular vanilla locations
   * Main difference is the helis actually fly to their crash sites
   * You can shoot them down early, but it'll take several hits
+  * Vanilla heli loot spawns on, them as well as a bunch of new stuff
 * Fixed vanilla bug that makes smoke grenades weigh a metric ton
 
 ***
