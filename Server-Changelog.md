@@ -1,5 +1,12 @@
 # Changelog For HardcoreDayZ.com Server
 
+5th July 2025:
+* Fixed several minor bugs
+* Added a new quest to Sebastian
+* Added fight club to Sanctuary: check it out if you wanna gamble
+
+***
+
 4th July 2025:
 * Added distinctive sounds to all AI missions to distinguish them as AI events
 * Added [dynamic helicopter crashes](https://steamcommunity.com/sharedfiles/filedetails/?id=3382463948)
