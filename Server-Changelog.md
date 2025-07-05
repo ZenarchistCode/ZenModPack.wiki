@@ -1,9 +1,9 @@
 # Changelog For HardcoreDayZ.com Server
 
 5th July 2025:
-* Fixed several minor bugs
-* Added a new quest to Sebastian
+* Fixed several minor bugs, fixed swiss knife + zippo + NO! server messages
 * Added fight club to Sanctuary: check it out if you wanna gamble
+* Added a new quest to Sebastian
 
 ***
 
