@@ -1,5 +1,18 @@
 # Changelog For HardcoreDayZ.com Server
 
+7th July 2025:
+* Reworked painting system to be much easier for me to config items
+  * Items which can be painted will say so in their description tooltip
+* Fixed fridges despawning and not preventing food decay
+  * Only works if a truck battery with energy is attached
+  * The battery will drain over time so check it now and then
+  * Items cooled by fridge will say "This item is in a working fridge" in description
+* Fixed being unable to craft faction flags and therefore gear
+* Fixed yellow king helmet quest (made it invincible so shooting him in head doesn't break it)
+* Fixed several other minor bugs you guys have reported, thanks.
+
+***
+
 5th July 2025:
 * Fixed several minor bugs, fixed swiss knife + zippo + NO! server messages
 * Added A.I. fight club to Sanctuary: check it out if you wanna gamble
