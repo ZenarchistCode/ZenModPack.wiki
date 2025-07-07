@@ -6,7 +6,7 @@
 * Fixed fridges despawning and not preventing food decay
   * Only works if a truck battery with energy is attached
   * The battery will drain over time so check it now and then
-  * Items cooled by fridge will say "This item is in a working fridge" in description
+  * Items cooled by fridge will say "This item is in a working fridge" in tooltip
 * Fixed being unable to craft faction flags and therefore gear
 * Fixed yellow king helmet quest (made it invincible so shooting him in head doesn't break it)
 * Fixed several other minor bugs you guys have reported, thanks.
