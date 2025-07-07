@@ -7,7 +7,7 @@
   * Only works if a truck battery with energy is attached
   * The battery will drain over time so check it now and then
   * Items preserved by fridge will say "This item is in a working fridge" in tooltip
-* Fixed being unable to craft faction flags and therefore gear
+* Fixed being unable to craft player faction flags and therefore faction armbands & gear
 * Fixed yellow king quest helmet (made it invincible so shooting him in head doesn't ruin it)
 * Fixed several other minor bugs you guys have reported, thanks.
 
