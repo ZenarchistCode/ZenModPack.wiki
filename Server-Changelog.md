@@ -2,7 +2,7 @@
 
 5th July 2025:
 * Fixed several minor bugs, fixed swiss knife + zippo + NO! server messages
-* Added fight club to Sanctuary: check it out if you wanna gamble
+* Added A.I. fight club to Sanctuary: check it out if you wanna gamble
 * Added a new quest to Sebastian
 
 ***
