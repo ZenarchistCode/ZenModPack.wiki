@@ -3,6 +3,7 @@
 7th July 2025:
 * Reworked painting system to be much easier for me to config items
   * Items which can be painted will say so in their description tooltip
+  * Config won't update until after next server restart midnight 7th July
 * Fixed fridges despawning and not preventing food decay
   * Only works if a truck battery with energy is attached
   * The battery will drain over time so check it now and then
