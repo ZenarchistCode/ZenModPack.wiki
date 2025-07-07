@@ -10,6 +10,7 @@
 * Fixed being unable to craft player faction flags and therefore faction armbands & gear
 * Fixed yellow king quest helmet (made it invincible so shooting him in head doesn't ruin it)
 * Fixed several other minor bugs you guys have reported, thanks.
+* Aware of issue with dog attachments - will figure out how to fix Hunterz mod when I get time.
 
 ***
 
