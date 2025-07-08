@@ -30,8 +30,8 @@ You can also override its default wander range if you need to:
 ```
 void SetZenZombieWanderRange(float radius = 0, vector homePos = vector.Zero, float minimumReturnDistance = 0) {}
 
-// radius = Distance from "homePos" it's allowed to wander
-// homePos = The vector location it considers its base/home return point
+// radius = Distance from "homePos" it's allowed to wander (0 = use JSON config MaxWanderRange)
+// homePos = The vector location it considers its base/home return point (vector.Zero = use current position)
 // minimumReturnDistance = vector.Distance(homePos, GetPosition()) < this value before it's considered within range of "home"
 ```
 
