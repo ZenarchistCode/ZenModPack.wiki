@@ -4,7 +4,7 @@
 * I think I fixed the radio static being stuck on after mission notifications
 * Added the ability to perform "lazy" continuous actions for those like me with RSI
   * Hold down the Lazy Action keybind (Left CTRL by default) when starting an action
-  * Action will continue until you press any other key
+  * Any continuous action you start will continue until you press any other key
   * Remap this key under keybinds -> ZEN -> Lazy Action
 
 ***
