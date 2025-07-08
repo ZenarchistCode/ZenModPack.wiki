@@ -88,3 +88,7 @@ This mod config in `ZenModPackConfig.json` enables the ability to dig garden plo
 # ZenCarsCutDownTrees
 
 If this is enabled in `ZenModPackConfig.json` then cars hitting trees at a high speed will cause them to fall down as if cut by an axe.
+
+# ZenLazyActions
+
+If this is enabled in `ZenModPackConfig.json` then the player can hold down a key (CTRL by default - Lazy Action Activate in ZEN keybinds) to perform any continuous action without needing to hold down the mouse or F key any longer. Pressing any other key will end the action.
