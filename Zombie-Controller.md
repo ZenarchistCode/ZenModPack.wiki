@@ -18,7 +18,7 @@ Here is an example of how to tell a zombie to walk to a location (ideally this l
 void ZenStartMoveToTarget(vector pos, float minDist = 1, bool overridePreviousCommand = false) {}
 
 ZombieBase zed = SomeKindOfZombie();
-zed.ZenStartMoveToTarget("123 0 123"); // Will move to within 1 meter of 123,0,123 (surface Y automatically calculated)
+zed.ZenStartMoveToTarget("123 0 123"); // Will walk to within 1 meter of 123,0,123 (surface Y automatically calculated)
 ```
 
 Enabling the parameter `overridePreviousCommand=true` will force the zombie to cancel any currently active command (ie. attacking, jumping etc) - not recommended, leave it off in most cases.
