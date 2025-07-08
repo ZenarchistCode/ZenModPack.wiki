@@ -4,7 +4,7 @@ This mod allows scripted control over zombie movements.
 
 Its main purpose is to prevent script-spawned zombies from wandering off on adventures.
 
-For example, when an airdrop or SurvivorMission or DynamicHelicopterCrash mod spawns zombies into the game, they have no boundary limit, so if a player is patient (or the zombies are spawned before a player even comes close) then the zombies can wander off over time sometimes hundreds of meters away, leaving the target location unbothered by zeds (so the player can loot the airdrop/mission/heli/etc without a challenge).
+For example, when an airdrop or SurvivorMission or DynamicHelicopterCrash mod spawns zombies into the game, they have no boundary limit, so if a player is patient (or the zombies are spawned before a player even comes close) then the zombies can wander off over time sometimes hundreds of meters away, leaving the target location unbothered by zeds so the player can loot the airdrop/mission/heli/etc without a challenge.
 
 This mod forces any zombie which is NOT spawned by the Central Loot Economy (ie. vanilla XML files) to have a 20 meter radius where they will return "home" to their spawn point if they wander beyond this distance.
 
