@@ -23,7 +23,7 @@ zed.ZenStartMoveToTarget("123 0 123"); // Will walk to within 1 meter of 123,0,1
 
 Enabling the parameter `overridePreviousCommand=true` will force the zombie to cancel any currently active animation (ie. attacking, jumping etc) - not recommended, leave it off in most cases.
 
-The parameter `minDist` is the minimum distance to the target before the zombie is no longer controlled by this movement code and allowed to return to its vanilla behaviour.
+The parameter `minDist` is the minimum distance to the target before the zombie is no longer controlled by this movement code and allowed to return to its vanilla behaviour. If not specified then the zombie needs to be within 1 meter of the given position before it's given back to vanilla control.
 
 You can also override its default wander range if you need to:
 
