@@ -80,6 +80,7 @@ Mods which run purely server-side:
 * [Shelter Cargo](https://github.com/ZenarchistCode/ZenModPack/wiki/Shelter-Cargo)
 * [Static Barbed Wire](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Static-Barbed-Wire)
 * [Treesplosions](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treesplosions)
+* [Zombie Controller](https://github.com/ZenarchistCode/ZenModPack/wiki/Zombie-Controller)
 * [Zombie Loot Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Zombie-Config)
 
 # Persistent Mods
