@@ -1,5 +1,11 @@
 # Changelog For HardcoreDayZ.com Server
 
+9th July 2025:
+* Added mag obfuscation mod back in - count your rounds or use tracer markers!
+* Made Rice & Powdered Milk combinable for use with CookZ mod (but not splittable)
+
+***
+
 8th July 2025:
 * I think I fixed the radio static being stuck on after mission notifications
 * Added the ability to perform "lazy" continuous actions for those like me with RSI
