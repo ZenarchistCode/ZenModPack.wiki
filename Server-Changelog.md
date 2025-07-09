@@ -1,7 +1,8 @@
 # Changelog For HardcoreDayZ.com Server
 
 9th July 2025:
-* Added mag obfuscation mod back in - count your rounds or use tracer markers!
+* Added mag obfuscation mod back in
+  * Count your rounds, or use tracer markers to know when you're running dry!
 * Made Rice & Powdered Milk combinable for use with CookZ mod (but not splittable)
 
 ***
