@@ -1,7 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 10th July 2025:
-* Spacecat fixed Sakhal loot issue (thanks mate, legend as always)
+* Spacecat fixed Sakhal loot issue while I was away (thanks mate, legend as always)
 * Made all suppressors (including bottle suppressor) paintable with spraycans
 * No-build 50m zones will automatically be created around quest & trader areas
 * Brought back highscores (quest points + time alive/other vanilla stats for now)
