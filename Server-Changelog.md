@@ -1,5 +1,17 @@
 # Changelog For HardcoreDayZ.com Server
 
+10th July 2025:
+* Spacecat fixed Sakhal loot issue for us (thanks mate)
+* Made all suppressors (including bottle suppressor) paintable with spraycans
+* No-build 50m zones will automatically be created around quest & trader areas
+* Brought back highscores (quest points + time alive/other vanilla stats for now)
+  * Highscore stats are only updated when you logout
+  * Highscore stats are only linked to your last played server
+  * The stats do transfer between servers but won't update on all 3
+  * You can view highscores on quest boards
+
+***
+
 9th July 2025:
 * Added mag obfuscation mod back in
   * Count your rounds, or use tracer markers to know when you're running dry!
