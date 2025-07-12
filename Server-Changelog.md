@@ -11,7 +11,7 @@
 ***
 
 11th July 2025:
-* Fixed several minor bugs (eg. pen textures, highscores not display kills properly etc)
+* Fixed several minor bugs (eg. pen textures, highscores not displaying human kills properly etc)
 
 ***
 
