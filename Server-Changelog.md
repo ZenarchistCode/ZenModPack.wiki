@@ -1,9 +1,12 @@
 # Changelog For HardcoreDayZ.com Server
 
 12th July 2025:
+* Updated Expansion book crafting recipe list to include workbench
 * Added ability to attach belt pouches to all 3 belt slots
 * Added treasure photo dig count to highscores
-* Fixed several minor bugs not worth detailing
+* Crafting planks now inherits avg health from the items used
+* Fixed pens not being able to attach to journal pouch
+* Fixed MapLink Chat displaying the same message multiple times (I think)
 
 ***
 
