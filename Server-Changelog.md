@@ -1,5 +1,12 @@
 # Changelog For HardcoreDayZ.com Server
 
+12th July 2025:
+* Added ability to attach belt pouches to knife sheath slot
+* Added treasure photo dig count to highscores
+* Fixed several minor bugs not worth detailing
+
+***
+
 11th July 2025:
 * Fixed several minor bugs (eg. pen textures, highscores not display kills properly etc)
 
