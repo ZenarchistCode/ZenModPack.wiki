@@ -7,6 +7,7 @@
 * Crafting planks now inherits avg health from the items used
 * Fixed pens not being able to attach to journal pouch
 * Fixed MapLink Chat displaying the same message from other servers multiple times (I think)
+* Increased the time between reading a photo + stash despawning from 2 weeks to 1 month
 
 ***
 
