@@ -6,7 +6,7 @@
 * Added treasure photo dig count to highscores
 * Crafting planks now inherits avg health from the items used
 * Fixed pens not being able to attach to journal pouch
-* Fixed MapLink Chat displaying the same message multiple times (I think)
+* Fixed MapLink Chat displaying the same message from other servers multiple times (I think)
 
 ***
 
