@@ -1,6 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 13th July 2025:
+* Aware of Sarka issue & working on it (cargo is not visible)
 * Fixed some of Hunterz mod animals having invalid skinning config
 * Fixed logbag causing slow animation when no logs are attached
 * Fixed female deer giving male antler deer head when skinned
