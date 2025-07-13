@@ -1,6 +1,11 @@
 # Changelog For HardcoreDayZ.com Server
 
 13th July 2025:
+* Fixed logbag causing slow animation when no logs are attached
+* Fixed female deer giving male antler deer head when skinned
+* Fixed weed plants growing too fast
+* Added car attachments + actions in cars
+* Added SpaceCat's reskinned vanilla cars
 * Added tasers to world spawns + markets - will only uncon a player causing no damage
 * Weed plants will now take 48 hours to spoil after grown (still 4 hours to grow)
 
