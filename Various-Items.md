@@ -27,6 +27,20 @@ Classnames:
 `Zen_CannabisSeeds`
 `Zen_CannabisSeedsPack`
 
+There is a JSON config file to allow control over grow/spoil speeds etc - here is an explanation:
+
+```
+{
+    "CONFIG_VERSION": "1",
+    "CannabisGardenPlotLifetime": 604800,    // 1 week	| For how long in seconds the garden plot the cannabis is planted in lasts
+    "DeleteUnwateredPlantSecs": 14400,       // 4 hours	| For how long in seconds can an unwatered plant exist before it disappears
+    "SpoiledRemoveSecs": 3600,               // 1 hour	| For how long in seconds a spoiled plant will exist
+    "FullMaturitySecs": 14400,               // 4 hours	| How much time needs plant to be full grown in seconds
+    "SpoilAfterFullMaturitySecs": 14400,     // 4 hours	| How long in seconds it takes for plant to be spoiled after it is full grown
+    "InfestationChancePerStage": 0.2         // 20% chance / 6 stages = 0.03% chance per growth stage to become infested
+}
+```
+
 # Dextroamphetamine
 
 These are a new medicine item. They're just a re-skinned vitamin bottle, but when this item is consumed the player regenerates stamina 2x as fast for 10 minutes per tablet.
