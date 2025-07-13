@@ -1,5 +1,11 @@
 # Changelog For HardcoreDayZ.com Server
 
+13th July 2025:
+* Added tasers to world spawns + markets - will only uncon a player causing no damage
+* Weed plants will now take 48 hours to spoil after grown (still 4 hours to grow)
+
+***
+
 12th July 2025:
 * Updated Expansion book crafting recipe list to include workbench
 * Added ability to attach belt pouches to all 3 belt slots
