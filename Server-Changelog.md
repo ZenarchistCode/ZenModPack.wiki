@@ -6,7 +6,7 @@
 * Fixed logbag causing slow animation when no logs are attached
 * Fixed female deer giving male antler deer head when skinned
 * Fixed weed plants growing too fast
-* Added SpaceCat's reskinned vanilla cars
+* Added SpaceCat's reskinned vanilla cars for variety
 * Added car attachments + allowed some actions in cars
 * Added ability to attach pouches to both plate carrier slots
 * Added tasers to world spawns + markets - will only uncon a player causing no damage
