@@ -1,11 +1,14 @@
 # Changelog For HardcoreDayZ.com Server
 
 13th July 2025:
+* Fixed not being able to view Sarka cargo
+* Fixed some of Hunerz mod animals having invalid skinning config
 * Fixed logbag causing slow animation when no logs are attached
 * Fixed female deer giving male antler deer head when skinned
 * Fixed weed plants growing too fast
 * Added car attachments + actions in cars
 * Added SpaceCat's reskinned vanilla cars
+* Added ability to attach pouches to both plate carrier slots
 * Added tasers to world spawns + markets - will only uncon a player causing no damage
 * Weed plants will now take 48 hours to spoil after grown (still 4 hours to grow)
 
