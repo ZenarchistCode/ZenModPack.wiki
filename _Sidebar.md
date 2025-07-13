@@ -5,6 +5,7 @@
 * [Master Mod Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config)
 * [Utilities / Logger](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Utilities)
 * [Discord API](https://github.com/ZenarchistCode/ZenModPack/wiki/DiscordAPI)
+* [Various Info](https://github.com/ZenarchistCode/ZenModPack/wiki/Various-Items)
 * [Known Bugs & Issues](https://github.com/ZenarchistCode/ZenModPack/wiki/Known-Issues)
 * [My Server Changelog](https://github.com/ZenarchistCode/ZenModPack/wiki/Server-Changelog)
 * [Modpack Changelog](https://github.com/ZenarchistCode/ZenModPack/wiki/Changelog)
@@ -66,7 +67,6 @@ Mods which add gear to the game:
 * [Tire Rack](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Tire-Rack)
 * [Treasure](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treasure-Mod)
 * [Treehouse](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treehouse)
-* [Various Things](https://github.com/ZenarchistCode/ZenModPack/wiki/Various-Items)
 * [Viking Axe](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Viking-Axe)
 * [Zippo Lighter](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zippo-Lighter)
 
