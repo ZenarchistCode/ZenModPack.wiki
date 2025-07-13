@@ -27,7 +27,7 @@ Classnames:
 `Zen_CannabisSeeds`
 `Zen_CannabisSeedsPack`
 
-There is a JSON config file to allow control over grow/spoil speeds etc - here is an explanation:
+There is a JSON config file in `profiles/Zenarchist/ZenCannabisConfig.json` to allow control over grow/spoil speeds etc - here is an explanation:
 
 ```
 {
@@ -37,7 +37,7 @@ There is a JSON config file to allow control over grow/spoil speeds etc - here i
     "SpoiledRemoveSecs": 3600,               // 1 hour	| For how long in seconds a spoiled plant will exist
     "FullMaturitySecs": 14400,               // 4 hours	| How much time needs plant to be full grown in seconds
     "SpoilAfterFullMaturitySecs": 14400,     // 4 hours	| How long in seconds it takes for plant to be spoiled after it is full grown
-    "InfestationChancePerStage": 0.2         // 20% chance / 6 stages = 0.03% chance per growth stage to become infested
+    "InfestationChancePerStage": 0.2         // 20% chance / 6 stages = 0.03% chance per growth stage to become infested (if not sprayed)
 }
 ```
 
