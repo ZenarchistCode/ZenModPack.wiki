@@ -1,5 +1,16 @@
 # Changelog For HardcoreDayZ.com Server
 
+14th July 2025:
+* Fixed Sarka trunk cargo inventory not being visible
+* Fixed not being able to change music cassettes while inside vehicle front seats
+* Added separate hipbag slot for certain smaller bags (hippack, drybag sling etc)
+* Added car attachments (cassette, glovebox, bags etc) to trucks
+* Added the ability to attach a Compass to the dashboard of cars
+* Added the ability to open maps while in the passenger seat
+* Removed ability to put items in hands in trucks as it breaks the game somehow
+
+***
+
 13th July 2025:
 * Aware of Sarka issue & working on it (cargo is not visible)
 * Fixed some of Hunterz mod animals having invalid skinning config
