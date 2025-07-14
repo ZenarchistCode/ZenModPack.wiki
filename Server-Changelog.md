@@ -2,7 +2,7 @@
 
 14th July 2025:
 * Fixed Sarka trunk cargo inventory not being visible
-* Fixed not being able to change music cassettes while inside vehicle
+* Fixed not being able to change music cassettes while inside vehicles
 * Added separate hipbag slot for certain smaller bags (hippack, drybag sling etc)
 * Added car attachments (cassette, glovebox, bags etc) to trucks
 * Added the ability to attach a Compass to the dashboard of cars
