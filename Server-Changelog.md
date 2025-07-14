@@ -7,7 +7,7 @@
 * Added car attachments (cassette, glovebox, bags etc) to trucks
 * Added the ability to attach a Compass to the dashboard of cars
 * Added the ability to open maps while in the passenger seat
-* Removed ability to put items in hands in trucks as it breaks the game for some reason
+* Removed ability to put items in hands in trucks as passenger as it breaks the game
 
 ***
 
