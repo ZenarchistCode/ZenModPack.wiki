@@ -5,7 +5,7 @@
 * Fixed not being able to change music cassettes while inside vehicles
 * Added separate hipbag slot for certain smaller bags (hippack, drybag sling etc)
 * Added car attachments (cassette, glovebox, bags etc) to trucks
-* Added the ability for passengers to open maps while in a vehicle
+* Added the ability for passengers to open the map while in a vehicle
 * Added the ability to attach a Compass to the dashboard of vehicles
 * Removed ability to put items in hands in trucks as passenger as it crashes the game
 
