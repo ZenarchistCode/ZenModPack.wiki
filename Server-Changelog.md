@@ -2,6 +2,7 @@
 
 15th July 2025:
 * Fixed duffel bags not being wearable on backpack slot
+* Fixed an issue which made Expansion airdrop plane invisible
 * Added better blood trails to wounded animals + players for tracking
 * Changed "pimp my ride" glowstick car attachment to only accept glowsticks
 
