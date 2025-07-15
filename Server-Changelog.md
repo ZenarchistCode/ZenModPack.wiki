@@ -1,5 +1,12 @@
 # Changelog For HardcoreDayZ.com Server
 
+15th July 2025:
+* Fixed duffel bags not being wearable on backpack slot
+* Added better blood trails to wounded animals + players for tracking
+* Changed "pimp my ride" glowstick car attachment to only accept glowsticks
+
+***
+
 14th July 2025:
 * Fixed Sarka trunk cargo inventory not being visible
 * Fixed not being able to change music cassettes while inside vehicles
