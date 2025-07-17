@@ -1,7 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 17th July 2025:
-* Added leather tanning rack back in and increased sell price of leather
+* Added leather tanning rack back in
 * Added repairable wells back in
 
 ***
