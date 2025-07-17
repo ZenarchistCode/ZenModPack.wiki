@@ -1,5 +1,11 @@
 # Changelog For HardcoreDayZ.com Server
 
+17th July 2025:
+* Added leather tanning rack back in and increased sell price of leather
+* Added repairable wells back in
+
+***
+
 15th July 2025:
 * Fixed duffel bags not being wearable on backpack slot
 * Fixed an issue which made Expansion airdrop plane invisible
