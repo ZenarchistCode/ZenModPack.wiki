@@ -15,6 +15,7 @@
 * Entering/exiting Sarka with an item in hands can bug character
 * Server is extra laggy lately for overseas players
 * Dog inventory is bugged as fuck
+* A few more minor bug reports, thanks!
 
 ***
 
