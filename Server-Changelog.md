@@ -4,17 +4,17 @@
 * Increased charcoal & sulfur spawns by +30%
 * Watch GPS now displays the current in-game time on its description tooltip 
 * Fixed not being able to place breaching charges on RaG large double-gates
-* Fixed cannabis growing too fast (again... for reals this time I hope)
 * Added hip bag slot to MMG storage lockers & gear stands
 * Added blow torch attachment slot to Boomlay workbench
 * Added music radio to cars and boomboxes
-  * If you "play" music with no cassette, random music will play
+  * If you "play" music with no cassette, random music will play
 
 **Known major issues being worked on:**
 * Items are able to be removed from bags attached to cars in safezones
 * Entering/exiting Sarka with an item in hands can bug character
 * Server is extra laggy lately for overseas players
 * Dog inventory is bugged as fuck
+* Cannabis grows too fast
 * A few other minor bug reports, thanks!
 
 ***
