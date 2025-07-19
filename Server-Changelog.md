@@ -1,7 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 19th July 2025:
-* Increased charcoal & sulfur spawns
+* Increased charcoal & sulfur spawns by +30%
 * Watch GPS now displays the current in-game time on its description tooltip 
 * Fixed not being able to place breaching charges on RaG large double-gates
 * Fixed cannabis growing too fast (again... for reals this time I hope)
