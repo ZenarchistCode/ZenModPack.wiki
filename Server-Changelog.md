@@ -10,7 +10,7 @@
 * Added music radio to cars and boomboxes
   * If you "play" music with no cassette, random music will play
 
-**Knnown major issues being worked on:**
+**Known major issues being worked on:**
 * Items are able to be removed from bags attached to cars in safezones
 * Entering/exiting Sarka with an item in hands can bug character
 * Server is extra laggy lately for overseas players
