@@ -1,5 +1,17 @@
 # Changelog For HardcoreDayZ.com Server
 
+19th July 2025:
+* Increased charcoal & sulfur spawns
+* Watch GPS now displays the current in-game time on its description tooltip 
+* Fixed not being able to place breaching charges on RaG large double-gates
+* Fixed cannabis growing too fast (again... for reals this time I hope)
+* Added hip bag slot to MMG storage lockers & gear stands
+* Added blow torch attachment slot to Boomlay workbench
+* Added music radio to cars and boomboxes
+  * If you "play" music with no cassette, random music will play
+
+***
+
 17th July 2025:
 * Added leather tanning rack back in
 * Added repairable wells back in
