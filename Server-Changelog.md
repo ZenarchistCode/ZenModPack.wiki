@@ -10,6 +10,12 @@
 * Added music radio to cars and boomboxes
   * If you "play" music with no cassette, random music will play
 
+**Known issues being worked on:**
+* Interacting with Sarka with item in hands can bug character
+* Dog inventory is bugged as fuck
+* Items are able to be removed from bags attached to cars in safezones
+* Server is extra laggy lately for overseas players
+
 ***
 
 17th July 2025:
