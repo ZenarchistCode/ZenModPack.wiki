@@ -4,16 +4,16 @@
 * Reduced vanilla shoe damage from walking/running by 30%
 * Removed ability to do actions in cars - way too buggy, can't get it to work
 * Removed ability to see cargo of bags attached to cars while attached to car
-* Added ability to "rebuild" those ruined wells with wood over the top of them
-  * [Click here](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Rebuildable-Wells) to see what I mean - they're all over Livonia + Chernarus
-  * They're usually in remote areas great for building an off-grid home!
-  * A rebuilt well despawns in 1 month unless territory flag'ed
 * Fixed car radio continuing to play even after pressing stop music key
 * Fixed a vanilla bug with car attachments GUI and added blowtorch attachment
 * Fixed some dog bugs: note - you need to make dog STAY to access its items
 * Fixed airdrop plane not displaying red light before & green after drop
 * Fixed weed growing too fast and being infinitely harvestable
   * Also added more weed seed spawns to quests/missions/treasure rewards
+* Added ability to "rebuild" those ruined wells with wood over the top of them
+  * [Click here](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Rebuildable-Wells) to see what I mean - they're all over Livonia + Chernarus
+  * They're usually in remote areas great for building an off-grid home!
+  * A rebuilt well despawns in 1 month unless territory flag'ed
 
 19th July 2025:
 * Increased charcoal & sulfur spawns by +30%
