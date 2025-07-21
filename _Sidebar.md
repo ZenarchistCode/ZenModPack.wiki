@@ -32,6 +32,7 @@ Mods which affect game mechanics:
 * [Map Enhancement](https://github.com/ZenarchistCode/ZenModPack/wiki/Map-Enhancement)
 * [Notification Audio](https://github.com/ZenarchistCode/ZenModPack/wiki/NotificationAudio)
 * [Pimp My Ride](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Pimp-My-Ride)
+* [Rebuildable Wells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Rebuildable-Wells)
 * [Repair Pumps](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Pumps)
 * [Repair Wells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Wells)
 * [Server GUI](https://github.com/ZenarchistCode/ZenModPack/wiki/Server-GUI)
