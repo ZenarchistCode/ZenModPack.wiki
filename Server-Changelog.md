@@ -1,7 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 21st July 2025
-* Reduced vanilla shoe damage from walking/running by 30%
+* Reduced vanilla shoe damage from walking/running by -30%
 * Removed ability to do actions in cars - way too buggy, can't get it to work
 * Removed ability to see cargo of bags attached to cars while attached to car
 * Fixed car radio continuing to play even after pressing stop music key
