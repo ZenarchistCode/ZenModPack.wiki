@@ -7,9 +7,9 @@
 * Fixed car radio continuing to play even after pressing stop music key
 * Fixed a vanilla bug with car attachments GUI and added blowtorch attachment
 * Fixed some dog bugs: note - you need to make dog STAY to access its items
-* Fixed airdrop plane not displaying red light before & green after drop
 * Fixed weed growing too fast and being infinitely harvestable
   * Added more weed seed spawns to quests/missions/treasure rewards
+* Added red light to airdrop plane before cargo drops, and green light after
 * Added ability to "rebuild" those ruined wells with wood over the top of them
   * [Click here](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Rebuildable-Wells) to see what I mean - they're all over Livonia + Chernarus
   * They're usually in remote areas, great for building an off-grid home!
