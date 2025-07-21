@@ -13,7 +13,7 @@
 * Added ability to "rebuild" those ruined wells with wood over the top of them
   * [Click here](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Rebuildable-Wells) to see what I mean - they're all over Livonia + Chernarus
   * They're usually in remote areas, great for building an off-grid home!
-  * Rebuilt wells do not currently ever despawn once built
+  * Rebuilt wells do not currently ever despawn once built, but can "break" requiring wrench to fix
 
 19th July 2025:
 * Increased charcoal & sulfur spawns by +30%
