@@ -2,7 +2,7 @@
 
 # What Is This?
 
-This mod adds the ability to rebuild defunct wells.
+This mod adds the ability to rebuild defunct wells. It requires all the attached materials + a sledgehammer to build, and is persistent.
 
 # Master Config
 
