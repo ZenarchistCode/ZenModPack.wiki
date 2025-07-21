@@ -12,7 +12,7 @@
   * Added more weed seed spawns to quests/missions/treasure rewards
 * Added ability to "rebuild" those ruined wells with wood over the top of them
   * [Click here](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Rebuildable-Wells) to see what I mean - they're all over Livonia + Chernarus
-  * They're usually in remote areas great for building an off-grid home!
+  * They're usually in remote areas, great for building an off-grid home!
   * A rebuilt well despawns in 1 month unless territory flag'ed
 
 19th July 2025:
