@@ -1,5 +1,9 @@
 # Changelog For HardcoreDayZ.com Server
 
+22nd July 2025:
+* Fixed some crash error log spams on client-side
+* Fixed maps carrying map markers saved to map between servers
+
 21st July 2025
 * Reduced vanilla shoe damage from walking/running by -30%
 * Removed ability to do actions in cars - way too buggy, can't get it to work
