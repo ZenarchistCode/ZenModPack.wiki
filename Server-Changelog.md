@@ -13,7 +13,7 @@
   * Any item which may give an advantage (eg. camo) must be available for all players to find & wear
   * Monetization rules are below and on our donation page
 
-Colours and patterns can play a big role in DayZ and potentially provide an upper hand in certain situations. Because of this fact, we unfortunately can not approve monetization of special donator personal camouflage patterns or colours that could help donating player to "blend" into surrounding area. We can approve monetization of camouflage textures only under the condition that these clothes with custom textures are available to non-donating player as well. You can create for example a perk where players are able to design camouflage texture which will be available in shops and as a loot for everyone in the same way and without any limitations. Small clothes cosmetic customization such as logo, picture or a text are exceptions and can be customized just for the donating player or a group.
+_Colours and patterns can play a big role in DayZ and potentially provide an upper hand in certain situations. Because of this fact, we unfortunately can not approve monetization of special donator personal camouflage patterns or colours that could help donating player to "blend" into surrounding area. We can approve monetization of camouflage textures only under the condition that these clothes with custom textures are available to non-donating player as well. You can create for example a perk where players are able to design camouflage texture which will be available in shops and as a loot for everyone in the same way and without any limitations. Small clothes cosmetic customization such as logo, picture or a text are exceptions and can be customized just for the donating player or a group._
 
 ***
 
