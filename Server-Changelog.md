@@ -1,7 +1,16 @@
 # Changelog For HardcoreDayZ.com Server
 
+24th July 2025:
+* Made airdrop containers float if they land in the water - use boats!
+* Fixed airdrop plane lights not updating properly in some circumstances
+* Crashing cars at high speed will no longer kill you... but do not recommend
+* Treasure photos now only display description for the first person to read it
+* Improved engraved weapon sync code, added animal kill count to weapon stats
+
+***
+
 22nd July 2025:
-* Fixed some crash error log spams on client-side
+* Fixed some crash error log spams on client-side when dismantling
 * Fixed maps carrying map markers saved to map between servers
 
 21st July 2025
