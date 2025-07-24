@@ -6,7 +6,7 @@
 * Crashing cars at high speed will no longer kill you... but do not recommend
 * Treasure photos now only display description for the first person to read it
 * Improved engraved weapon sync code, added animal kill count to weapon stats
-* Finally received monetization approval from Bohemia. In exchange for donating $20+:
+* We received monetization approval from Bohemia. In exchange for donating $20+:
   * We can add your group's logo to reskinned vanilla items (eg. clothes, armbands, flags)
   * Items with your logo on it can be exclusive to you and your friends
   * We can also add custom camo etc to your items, however...
