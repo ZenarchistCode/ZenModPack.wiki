@@ -6,6 +6,14 @@
 * Crashing cars at high speed will no longer kill you... but do not recommend
 * Treasure photos now only display description for the first person to read it
 * Improved engraved weapon sync code, added animal kill count to weapon stats
+* Finally received monetization approval from Bohemia. In exchange for donating $20+:
+  * We can add your group's logo to reskinned vanilla items (eg. clothes, armbands, flags)
+  * Items with your logo on it can be exclusive to you and your friends
+  * We can also add custom camo etc to your items, however...
+  * Any item which may give an advantage (eg. camo) must be available for all players to find & wear
+  * Monetization rules are below and on our donation page
+
+Colours and patterns can play a big role in DayZ and potentially provide an upper hand in certain situations. Because of this fact, we unfortunately can not approve monetization of special donator personal camouflage patterns or colours that could help donating player to "blend" into surrounding area. We can approve monetization of camouflage textures only under the condition that these clothes with custom textures are available to non-donating player as well. You can create for example a perk where players are able to design camouflage texture which will be available in shops and as a loot for everyone in the same way and without any limitations. Small clothes cosmetic customization such as logo, picture or a text are exceptions and can be customized just for the donating player or a group.
 
 ***
 
