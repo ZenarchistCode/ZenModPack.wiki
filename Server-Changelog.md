@@ -7,7 +7,7 @@
 ***
 
 24th July 2025:
-* Made airdrop containers float if they land in the water - use boats!
+* Made airdrop containers float if they land in the water - use boats (or swim)!
 * Fixed airdrop plane lights not updating properly in some circumstances
 * Crashing cars at high speed will no longer kill you... but do not recommend
 * Treasure photos now only display description for the first person to read it
