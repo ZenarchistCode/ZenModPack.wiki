@@ -27,6 +27,8 @@ _Colours and patterns can play a big role in DayZ and potentially provide an upp
 * Fixed some crash error log spams on client-side when dismantling
 * Fixed maps carrying map markers saved to map between servers
 
+***
+
 21st July 2025
 * Reduced vanilla shoe damage from walking/running by -30%
 * Removed ability to do actions in cars - way too buggy, can't get it to work
@@ -41,6 +43,8 @@ _Colours and patterns can play a big role in DayZ and potentially provide an upp
   * [Click here](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Rebuildable-Wells) to see what I mean - they're all over Livonia + Chernarus
   * They're usually in remote areas, great for building an off-grid home!
   * Rebuilt wells do not currently ever despawn once built, but can "break" requiring wrench to fix
+
+***
 
 19th July 2025:
 * Increased charcoal & sulfur spawns by +30%
