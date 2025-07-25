@@ -1,5 +1,11 @@
 # Changelog For HardcoreDayZ.com Server
 
+25th July 2025:
+* Fixed some admin tool issues and a few other minor bugs
+* Fixed territory flag attachment slot not being visible to territory members
+
+***
+
 24th July 2025:
 * Made airdrop containers float if they land in the water - use boats!
 * Fixed airdrop plane lights not updating properly in some circumstances
