@@ -1,6 +1,8 @@
 # Changelog For HardcoreDayZ.com Server
 
 27th July 2025:
+* Fixed some issues with zombies breaking open doors
+* Added some custom code to improve inactive vehicle physics impact on server performance
 * Added the ability to [remove ground clutter objects](https://steamcommunity.com/sharedfiles/filedetails/?id=3528925483) (tree trunks, stones, etc)
   * Use a shovel to remove rocks & bushes
   * Use an axe to remove tree trunks/fallen trees
