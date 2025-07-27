@@ -1,5 +1,14 @@
 # Changelog For HardcoreDayZ.com Server
 
+27th July 2025:
+* Added the ability to [remove ground clutter objects](https://steamcommunity.com/sharedfiles/filedetails/?id=3528925483) (tree trunks, stones, etc)
+  * Use a shovel to remove rocks & bushes
+  * Use an axe to remove tree trunks/fallen trees
+  * Use a farming hoe to remove tall grass
+  * Particularly useful for clearing your vehicle driveway!
+
+***
+
 25th July 2025:
 * Fixed some admin tool issues and a few other minor bugs
 * Fixed territory flag attachment slot not being visible to territory members
