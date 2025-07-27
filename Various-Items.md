@@ -116,3 +116,11 @@ If this is enabled in `ZenModPackConfig.json` then the player can hold down a ke
 # ZenTaser
 
 Contains 2 taser pistols - `Zen_Taser_Black` and `Zen_Taser_Yellow`. Can only be loaded with `Mag_ZenTaser`. Once fired, the magazine cannot be reloaded and there is no ammo which spawns in-game: only the magazines.
+
+# ZenEfficientVehiclePhysics
+
+This server-side mod is an experimental attempt at improving server performance by disabling physics on all vehicles not near a player. It's disabled by default - if you want to enable it, do so in `ZenModPackConfig.json` - it does not require wiping to turn on/off if there are any issues. It's currently in testing on my live server as of 27th July 2025 - it definitely improves server FPS by about 10-20%, but may have bugs I haven't encountered yet so use at your own risk.
+
+# ZenCarCompass
+
+This mod enables the ability to attach a compass to vanilla vehicles for navigation while driving. To add compatibility with modded vehicles you'll need to add the attachment slot to modded cars via `.cpp` and configure the JSON position offsets in `ZenCarCompassConfig.json`
