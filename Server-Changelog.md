@@ -1,7 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 28th July 2025:
-* Added Livonia industrial cave quest back in
+* Added Livonia industrial cave quest back in (will go live after midnight restart)
 * Added treasure photos to journal pouch paper attachment slots
 * Fixed player skulls showing skinner's name instead of skinned player name
 * Shovels, sledgehammer and pliers can now be repaired with blowtorch
