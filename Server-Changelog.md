@@ -1,5 +1,10 @@
 # Changelog For HardcoreDayZ.com Server
 
+28th July 2025:
+* Added Livonia industrial cave quest back in
+
+***
+
 27th July 2025:
 * Fixed some issues with zombies breaking open doors
 * Added the ability to [remove ground clutter objects](https://steamcommunity.com/sharedfiles/filedetails/?id=3528925483) (tree trunks, stones, etc)
