@@ -1,5 +1,11 @@
 # Changelog For HardcoreDayZ.com Server
 
+29th July 2025:
+* Fixed Livonia industrial area cave entrance
+* Canteens are now repairable with epoxy
+
+***
+
 28th July 2025:
 * Added Livonia industrial cave quest back in (will go live after midnight restart)
 * Added treasure photos to journal pouch paper attachment slots
