@@ -4,7 +4,7 @@
 
 # What Is This?
 
-This mod adds the ability to rebuild defunct wells. It requires all the attached materials + a sledgehammer to build, and is persistent.
+This mod adds the ability to rebuild defunct wells. It requires all the attached materials + a sledgehammer or pickaxe to build, and is persistent.
 
 The wells are the ones screenshotted above, usually found in remote areas, great for building an off-grid home!
 
