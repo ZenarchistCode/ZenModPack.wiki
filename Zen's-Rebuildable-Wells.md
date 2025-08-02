@@ -10,7 +10,7 @@ The wells are the ones screenshotted above, usually found in remote areas, great
 
 The server config allows admins to specify how long the wells last for once rebuilt.
 
-This mod uses the same method as my firewood piles + chicken coops mods - when the server starts up, it may lag as it scans the entire map for the target static well object locations (misc_well.p3d) - it then spawns an invisible proxy object over the well with the required material attachments for building.
+This mod uses the same method as my firewood piles + chicken coops mods - when the server starts up for the first time after installation, it may lag for a couple of minutes as it scans the entire map for the target static well object locations (misc_well.p3d) - it then spawns an invisible proxy object over the well with the required material attachments for building. This process only happens once (unless forced by JSON config).
 
 There are 3 steps to the mod's functionality, it's complicated to explain in plain English but it's not really that complex:
 
