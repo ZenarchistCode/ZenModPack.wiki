@@ -41,14 +41,7 @@ Here's an example using the lifetime config of a vanilla Fence (which means a ne
 ```
 {
     "ConfigVersion": "1", // Don't touch
-    "DefunctWellType": "misc_well.p3d", // This is the well's p3d filename - don't touch unless you want to use a different well type
-    "RebuildableWellType": "Zen_RebuildableWell", // This is the proxy well which spawns on top of the DefunctWellType
-    "BuiltWellType": "Zen_RebuiltWell_Spawn", // This is an invisible entity which "spawns" the static well ontop of it once built, and is persistent
-    "BuiltWellOffset": [ // This is the spawn offset of the static well spawn
-        0.0,
-        0.8999999761581421,
-        0.0
-    ],
+    "DamageTool": 100, // Absolute damage to deal to tool (Sledge = 300hp, pickaxe = 250hp)
     "RespawnRebuildableWells": 0, // Turn this on to respawn fresh rebuildable wells (best done AFTER running server with DeleteRebuildableWells: 1
     "DeleteRebuildableWells": 0 // Deletes all built wells (clears all Zen_RebuiltWell_Spawn objects)
 }
