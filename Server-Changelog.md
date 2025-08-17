@@ -2,7 +2,7 @@
 
 17th August 2025:
 * NVGs can now be turned on/off while driving
-* Binoculars can now attach to backpack slots
+* Binoculars can now attach to backpack tool slot
 * Added tent bags for carrying tents on back (lootable backpack)
 
 ***
