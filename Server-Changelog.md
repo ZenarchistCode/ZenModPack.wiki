@@ -1,5 +1,12 @@
 # Changelog For HardcoreDayZ.com Server
 
+17th August 2025:
+* NVGs can now be turned on/off while driving
+* Binoculars can now attach to backpack slots
+* Added tent bags for carrying tents on back (lootable backpack)
+
+***
+
 29th July 2025:
 * Fixed Livonia industrial area cave entrance
 * Canteens are now repairable with epoxy
