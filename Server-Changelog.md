@@ -16,6 +16,8 @@
 * Added cassettes to belt journal pouch slots
 * Made wrenches & screwdriver repairable with blowtorch
 * Significantly reduced battery usage of boombox/Walkman
+* Added a new bear hunting quest to Chernarus+Livonia quest boards
+* Added extra vehicle attachment slots to Expansion cars (eg. music etc)
 
 ***
 
