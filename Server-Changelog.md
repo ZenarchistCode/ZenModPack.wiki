@@ -9,7 +9,7 @@
     * VEHICLES:
     	* Vehicles: You can now buy some new Expansion vehicles at trader
     	* CarCover: You can now cover vehicles with camo nets
-    	* Garage: you can now store & retrieve a car at the car trader (great for MapLink!)
+    	* Garage: you can now store & retrieve 1 car per player at the car trader (great for MapLink!)
     * Weapons: There are a handful of new weapons to find
     * Territory: You can now use Expansion territories (work the same as before - you'll need to create a new territory on your existing flag to continue building)
     * Basebuilding: Everything else stays the same for now (RaG + Combo locks)
