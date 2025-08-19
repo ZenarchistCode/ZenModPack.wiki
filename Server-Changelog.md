@@ -14,10 +14,10 @@
     * Territory: You can now use Expansion territories (work the same as before - you'll need to create a new territory on your existing flag to continue building)
     * Basebuilding: Everything else stays the same for now (RaG + Combo locks)
 * Added cassettes to belt journal pouch slots
-* Made wrenches & screwdriver repairable with blowtorch
-* Significantly reduced battery usage of boombox/Walkman
 * Added a new bear hunting quest to Chernarus+Livonia quest boards
 * Added extra vehicle attachment slots to Expansion cars (eg. music etc)
+* Made wrenches & screwdriver repairable with blowtorch
+* Significantly reduced battery usage of boombox/Walkman
 
 ***
 
