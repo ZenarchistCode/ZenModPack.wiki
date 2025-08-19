@@ -3,7 +3,7 @@
 19th August 2025:
 * Temporarily merged MMG Storage mod with our server modpack til author fixes it (it was deleted from steam workshop for some reason)
 * Added Expansion Bundle mod
-  * Contains all the mods we were already using in one big modpack
+  * Contains all the mods we were already using in one big convenient modpack
   * Adds a bunch of new mods, some we don't use at all
   * BUT.. some important additions/changes are included:
     * VEHICLES:
