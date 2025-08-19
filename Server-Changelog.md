@@ -7,12 +7,12 @@
   * Adds a bunch of new mods, some we don't use at all
   * BUT.. some important additions/changes are included:
     * VEHICLES:
-    	* Vehicles: You can now buy Landrovers
+    	* Vehicles: You can now buy some new Expansion vehicles at trader
     	* CarCover: You can now cover vehicles with camo nets
-    	* Garage: you can now store cars at the car trader (great for MapLink)
+    	* Garage: you can now store cars at the car trader (great for MapLink!)
     * Weapons: There are a handful of new weapons to find
     * Territory: You can now use Expansion territories (work the same as before - you'll need to create a new territory on your existing flag to continue building)
-    * CodeLocks: Will make a return gradually
+    * Basebuilding: Everything else stays the same for now (RaG + Combo locks)
 * Added cassettes to belt journal pouch slots
 * Made wrenches & screwdriver repairable with blowtorch
 * Significantly reduced battery usage of boombox/Walkman
