@@ -11,7 +11,7 @@
     	* CarCover: You can now cover vehicles with camo nets
     	* Garage: you can now store & retrieve 1 car per player at the car trader (great for MapLink!)
     * Weapons: There are a handful of new weapons to find
-    * Territory: You can now use Expansion territories (you'll need to create a new territory on your existing flag to continue building)
+    * Territory: You can now use Expansion territories (you'll need to create a new territory on your existing flag)
     * Basebuilding: Everything else stays the same for now (RaG + Combo locks)
 * Added cassettes to belt journal pouch slots
 * Added a new bear hunting quest to Chernarus+Livonia quest boards
