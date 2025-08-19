@@ -1,7 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 19th August 2025:
-* Temporarily merged MMG Storage mod with our server modpack til author fixes it
+* Temporarily merged MMG Storage mod with our server modpack til author fixes it (it was deleted from steam workshop for some reason)
 * Added Expansion Bundle mod
   * Contains all the mods we were already using in one big modpack
   * Adds a bunch of new mods, some we don't use at all
