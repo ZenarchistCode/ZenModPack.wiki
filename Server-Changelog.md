@@ -1,7 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 20th August 2025:
-* Fixed not being able to create Expansion territories
+* Fixed not being able to create Expansion territories - invite radius is 10 meters
 
 ***
 
