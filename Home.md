@@ -35,4 +35,4 @@ If you do decide to add or remove this mod mid-wipe, make sure to backup your se
 - Credit to the DayZ modding community as a whole - learned everything I know from studying other people's open-source mods and Discord discussions.
 
 
-# This wiki is a work-in-progress
+# This wiki is a constant work-in-progress: check regularly if needed
