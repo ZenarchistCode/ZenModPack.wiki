@@ -4,7 +4,9 @@
 
 This is a mod pack containing 50+ of Zenarchist's stable and up-to-date mods.
 
-[Click here](https://github.com/ZenarchistCode/ZenModPack/archive/refs/heads/main.zip) to download the source code for this modpack.
+[Click here](https://github.com/ZenarchistCode/ZenModPack/archive/refs/heads/main.zip) to download the source code for this modpack. Note: the source code might not always be up-to-date as I have begun the process of de-merging all of the individual mods since this vanilla bug has finally been fixed which was the entire reason I created this merged modpack in the first place: https://feedback.bistudio.com/T176938 
+
+So the mods included are now individual .pbo files instead of one giant .pbo file, making it easier to add/remove the ones you want to use.
 
 These mods either don't affect game mechanics in a major way (ie. ZenVirus is not included), or if the mod _does_ affect game mechanics then it comes with a server-side config to turn them on or off as desired in `%server_profile/Zenarchist/Utilities/ZenModPack.json`
 
