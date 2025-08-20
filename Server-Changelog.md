@@ -1,5 +1,10 @@
 # Changelog For HardcoreDayZ.com Server
 
+20th August 2025:
+* Fixed not being able to create Expansion territories
+
+***
+
 19th August 2025:
 * Temporarily merged MMG Storage mod with our server modpack til author fixes it (it was deleted from steam workshop for some reason)
 * Added Expansion Bundle mod
