@@ -65,13 +65,13 @@ I included a bunch of text options for multi-language support - just replace the
 {
     "CONFIG_VERSION": "1", // Don't touch
     "AdminUIDs": [ // Admin UIDs in here
-        "4s_12UDE-PKYemc7adlZyKGVSrwzIMW0T32Q69CerkE="
+        "4s_12UDE-PKYemc7alZyKGVSrwzIMW0T32Q69CerkE="
     ],
     "AdminWebhooks": [ // Admin discord channel webhooks go here (multiple allowed)
-        "https://discord.com/api/webhooks/1263661792194728040/AEWqPnfHW8h8sIJuFBKsjW1mtOHFANXtWQVh3oquwcevG0aO2CyowmP4IQuKLqOFHJno"
+        "https://discord.com/api/webhooks/1263661792194728040/AEWqPnfHW8h8sIJuFBKsjW1mtHFANXtWQVh3oquwcevG0aO2CyowmP4IQuKLqOFHJno"
     ],
     "KillFeedWebhooks": [ // Kill feed webhooks go here (multiple allowed)
-        "https://discord.com/api/webhooks/1263661792194728040/AEWqPnfHW8h8sIJuFBKsjW1mtOHFANXtWQVh3oquwcevG0aO2CyowmP4IQuKLqOFHJno"
+        "https://discord.com/api/webhooks/1263661792194728040/AEWqPnfHW8h8sIJuFBKsjW1mtOHFNXtWQVh3oquwcevG0aO2CyowmP4IQuKLqOFHJno"
     ],
     "ServerName": "HardcoreDayZ", // Your server name
     "PingAdminCommand": "admin", // The command to ping an admin in-game (type "!admin" in chat)
@@ -92,10 +92,12 @@ I included a bunch of text options for multi-language support - just replace the
     "TriggerAdminRaidAlert": 1, // Trigger a message to admin discord whenever a raid is detected
     "MapURL": "https://www.izurvive.com/livoniaSat/", // The Map url for your world (includes link to position in discord messages)
     "RaidAlarmRequiresTerritory": 1, // Setting up raid alarms requires a territory? 0/1
+    "RaidStationInvincible": 1, // Raid stations are invulnerable? 0/1
     "RaidRadarDishInvincible": 0, // Radar dishes are invulnerable? 0/1
     "RaidRadarDishCheckRoofTimerMinutes": 30, // How often to check for a roof above the radar dish (set to 0 to only check on restarts, set to -1 to disable)
     "RaidDetectionDistance": 150, // How far from the raid station can a raid be detected
     "RaidAlarmResetInMinutes": 5.0, // How long it takes for a raid alarm sound effect to expire
+    "RaidAlarmBatteryUsagePerSec": 1.0, // Station has max battery capacity of 604800, so 1 = ~1 week of energy from full
     "RaidPlaySound": 1, // Turn on/off raid sound (0/1)
     "RaidDiscordAlertRequiresRadar": 1, // If set to 0, then raid alarms are sent to player discord without a radar dish attached
     "RaidDiscordAlertCooldownSecs": 1, // This is the minimum time in seconds between player discord alerts (prevents spamming on/off etc)
@@ -121,7 +123,7 @@ I included a bunch of text options for multi-language support - just replace the
         "personalradio": 1
     },
     "PlayerWatchlist": { // A watchlist of player IDs to be notified in admin discord when they log in to your server
-        "4s_12UDE-PKYemc7adlZyKGVSrwzIMW0T32Q69CerkE=": "Example reason they're on watchlist - potential cheater, accused by multiple players etc"
+        "4s_12UDE-PKYemc7adlZyKGVSrwzIMW0T3Q69CerkE=": "Example reason they're on watchlist - potential cheater, accused by multiple players etc"
     }
 }
 ```
