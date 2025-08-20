@@ -35,4 +35,4 @@ If you do decide to add or remove this mod mid-wipe, make sure to backup your se
 - Credit to the DayZ modding community as a whole - learned everything I know from studying other people's open-source mods and Discord discussions.
 
 
-# This wiki is a constant work-in-progress: check regularly if needed
+# This wiki is a constant work-in-progress: check regularly if needed. To contact me you can https://buymeacoffee.com/zenarchist - I get an insane amount of messages so it's the best way for me to filter out the noise and focus on people who are willing to support my work with a coffee first.
