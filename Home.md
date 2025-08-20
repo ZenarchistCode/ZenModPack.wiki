@@ -1,5 +1,7 @@
 ![zenarchist](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/8fd7024a-c2eb-4ef4-8996-17f1a0e9c3f1)
 
+# This wiki is a constant work-in-progress: check regularly if needed. To contact me you can send me a message on here to get in touch: https://buymeacoffee.com/zenarchist - I get an insane amount of messages so it's the best way for me to filter out the noise and focus on people who are willing to support my work with a coffee first.
+
 # ZenModPack - What is this?
 
 This is a mod pack containing 50+ of Zenarchist's stable and up-to-date mods.
@@ -33,6 +35,3 @@ If you do decide to add or remove this mod mid-wipe, make sure to backup your se
 - Credit to [Expansion team](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007) and [Syberia Project](https://steamcommunity.com/sharedfiles/filedetails/?id=2569522069) team and [Daemonforge](https://github.com/DaemonForge) - I learned a lot from studying their code.
 - Credit to any 3D model authors - check individual mods for specific credit and links to their work/licenses.
 - Credit to the DayZ modding community as a whole - learned everything I know from studying other people's open-source mods and Discord discussions.
-
-
-# This wiki is a constant work-in-progress: check regularly if needed. To contact me you can https://buymeacoffee.com/zenarchist - I get an insane amount of messages so it's the best way for me to filter out the noise and focus on people who are willing to support my work with a coffee first.
