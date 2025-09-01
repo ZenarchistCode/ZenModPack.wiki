@@ -6,7 +6,7 @@
   * This allows me to be more organized, and for you guys to see which bugs I'm aware of
 * Fixed custom code for Expansion territories not moving non-members out of territory on login
 * Preparing for next wipe after 1.29 releases to official (several weeks away): 
-  * We'll probably remove the Sakhal server to save costs due to lack of funding
+  * We'll probably remove the Sakhal server to save money and just run Chern/Liv
   * We'll move to code lock + BasebuildingPlus for building
   * We'll (maybe) add [Terje medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=3359677479) mod
   * We will not be running Terje Skills yet due lack of time to config everything if we also add the medicine mod
