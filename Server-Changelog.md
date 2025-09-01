@@ -5,7 +5,7 @@
   * If you've reported any bugs recently which have not been fixed yet, please re-report it
   * This allows me to be way more organized, and for everyone to see which bugs I'm aware of & working on
 * Fixed custom code for Expansion territories not moving non-members out of territory on login
-* Removed MMG Base Storage from server repack as mod author seems to have got it un-DMCA'd
+* Removed [MMG Base Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3210162677) from server repack as mod author seems to have got it un-DMCA'd
 * Preparing for next wipe after 1.29 releases to official (several weeks away): 
   * We'll probably remove the Sakhal server to save money and just run Chern/Liv
   * We'll move to code lock + BasebuildingPlus for building
