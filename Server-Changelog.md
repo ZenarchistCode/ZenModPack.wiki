@@ -1,7 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 1st September 2025:
-* Changed how bug tracking works - please report any bugs on our new bug tracker system
+* Changed how bug tracking works - please report any bugs on our [new bug tracker system](https://github.com/ZenarchistCode/ZenModPack/issues/5)
   * If you've reported any bugs recently which have not been fixed yet, please re-report it
   * This allows me to be more organized, and for you guys to see which bugs I'm aware of
 * Fixed custom code for Expansion territories not moving non-members out of territory on login
