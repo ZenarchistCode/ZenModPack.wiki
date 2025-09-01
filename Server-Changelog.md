@@ -8,7 +8,7 @@
 * Preparing for next wipe after 1.29 releases to official (several weeks away): 
   * We'll move to code lock + BasebuildingPlus for building
   * We'll (maybe) add [Terje medicine](https://steamcommunity.com/sharedfiles/filedetails/?id=3359677479) mod.
-  * We will not be running Terje Skills yet due to lack of time to config everything
+  * We will not be running Terje Skills yet due lack of time to config everything if we also add the medicine mod
   * We'll probably remove the Sakhal server to save costs due to lack of funding
 
 ***
