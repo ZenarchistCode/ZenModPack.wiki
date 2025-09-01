@@ -3,7 +3,7 @@
 1st September 2025:
 * Changed how bug tracking works - please report any bugs on our [new bug tracker system](https://github.com/ZenarchistCode/ZenModPack/issues/5)
   * If you've reported any bugs recently which have not been fixed yet, please re-report it
-  * This allows me to be way more organized, and for everyone to see which bugs I'm aware of
+  * This allows me to be way more organized, and for everyone to see which bugs I'm aware of & working on
 * Fixed custom code for Expansion territories not moving non-members out of territory on login
 * Preparing for next wipe after 1.29 releases to official (several weeks away): 
   * We'll probably remove the Sakhal server to save money and just run Chern/Liv
