@@ -9,6 +9,7 @@
 * [Known Bugs & Issues](https://github.com/ZenarchistCode/ZenModPack/wiki/Known-Issues)
 * [My Server Changelog](https://github.com/ZenarchistCode/ZenModPack/wiki/Server-Changelog)
 * [Modpack Changelog](https://github.com/ZenarchistCode/ZenModPack)
+* [Bug Reports](https://github.com/ZenarchistCode/ZenModPack/issues)
 ***
 
 # Game Mechanics
