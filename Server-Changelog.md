@@ -2,7 +2,7 @@
 
 6th September 2025:
 * Fixed mag obfuscation mod not applying immediately upon login
-* Fixed stamina issues - especially Epinephrine not working
+* Fixed some stamina issues - especially Epinephrine not working
 
 ***
 
