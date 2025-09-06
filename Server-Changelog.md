@@ -1,5 +1,11 @@
 # Changelog For HardcoreDayZ.com Server
 
+6th September 2025:
+* Fixed mag obfuscation mod not applying immediately upon login
+* Fixed stamina issues - especially Epinephrine not working
+
+***
+
 1st September 2025:
 * Changed how bug tracking works - please report any bugs on our [new bug tracker system](https://github.com/ZenarchistCode/ZenModPack/issues/5)
   * If you've reported any bugs recently which have not been fixed yet, please re-report it
