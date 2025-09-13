@@ -4,7 +4,7 @@
 * Fixed HUD disappearing after certain GUI windows popped up
 * Fixed Sakhal server being unresponsive
 * Fixed Sakhal trader not having Expansion vehicle parts and some cars spawning without wheels
-* Fixed Chernarus trader vehicle spawn location so large vehicles can be bought
+* Moved Chernarus trader vehicle spawn location slightly so large vehicles are not blocked by clutter
 
 ***
 
