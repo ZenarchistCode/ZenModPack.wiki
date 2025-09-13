@@ -1,5 +1,11 @@
 # Changelog For HardcoreDayZ.com Server
 
+13th September 2025:
+* Fixed HUD disappearing after certain GUI windows popped up
+* Fixed Sakhal server being unresponsive
+
+***
+
 6th September 2025:
 * Fixed mag obfuscation mod not applying immediately upon login
 * Fixed some stamina issues - especially Epinephrine not working
