@@ -4,6 +4,8 @@
 * Fixed 40mm explosives (grenade launcher) not dealing damage on impact
 * Prep for next wipe is coming along nicely - got some cool new toys to play with when 1.29 drops!
 
+***
+
 13th September 2025:
 * Fixed HUD disappearing after certain GUI windows popped up
 * Fixed Sakhal server being unresponsive
