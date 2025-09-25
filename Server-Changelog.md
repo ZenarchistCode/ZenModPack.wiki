@@ -1,5 +1,14 @@
 # Changelog For HardcoreDayZ.com Server
 
+25th September 2025:
+* Added my new ZenSkills mod which adds skill perks to the game MMORPG style
+  * These perks are designed to NOT influence PVP in any significant way
+  * This mod should be compatible with MapLink (let me know if there are sync issues)
+  * More info can be found in-game by pressing the U key by default
+  * EXP rate is set to 10x for testing purposes - please give feedback in the [new bug tracker system](https://github.com/ZenarchistCode/ZenModPack/issues/5)
+
+***
+
 21st September 2025:
 * Fixed 40mm explosives (grenade launcher) not dealing damage on impact
 * Prep for next wipe is coming along nicely - got some cool new toys to play with when 1.29 drops!
