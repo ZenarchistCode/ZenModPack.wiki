@@ -6,6 +6,7 @@
   * This mod should be compatible with MapLink (let me know if there are sync issues)
   * More info can be found in-game by pressing the U key by default
   * EXP rate is set to 10x for testing purposes - please give feedback in the [new bug tracker system](https://github.com/ZenarchistCode/ZenModPack/issues/5)
+  * Will add more EXP-granting actions and balancing when 1.29 drops
 
 ***
 
