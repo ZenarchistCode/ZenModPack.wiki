@@ -1,6 +1,6 @@
 # HardcoreDayZ.com
 
-This wiki is for my DayZ server. It is by no means anywhere near a complete guide on the features and content of the server - there's too many to list here, many you'll have to discover in-game.
+This wiki is for my DayZ server. It is by no means anywhere near a complete guide on the features and content of the server - there's too many to list here, many you'll need to discover in-game.
 
 But for anything which is confusing or important to know - you'll find it here.
 
