@@ -1,6 +1,7 @@
 # My Server (HardcoreDayZ.com)
 * [Server Wiki Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/HardcoreDayZ.com-Wiki)
 * [Server Changelog](https://github.com/ZenarchistCode/ZenModPack/wiki/Server-Changelog)
+* [Server Bug Reports](https://github.com/ZenarchistCode/ZenModPack/issues)
 
 # General Information
 * [General Setup Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/General-Setup)
@@ -11,7 +12,7 @@
 * [Various Info](https://github.com/ZenarchistCode/ZenModPack/wiki/Various-Items)
 * [Known Bugs & Issues](https://github.com/ZenarchistCode/ZenModPack/wiki/Known-Issues)
 * [Modpack Changelog](https://github.com/ZenarchistCode/ZenModPack)
-* [Bug Reports](https://github.com/ZenarchistCode/ZenModPack/issues)
+* [Mod Bug Reports](https://github.com/ZenarchistCode/ZenModPack/issues)
 ***
 
 # Game Mechanics
