@@ -1,4 +1,5 @@
 # My Server (HardcoreDayZ.com)
+* [Server Wiki Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/HardcoreDayZ.com-Wiki)
 * [Server Changelog](https://github.com/ZenarchistCode/ZenModPack/wiki/Server-Changelog)
 
 # General Information
