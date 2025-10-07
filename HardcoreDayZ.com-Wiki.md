@@ -31,3 +31,13 @@ We run BBP for basebuilding. You can find a recipe guide by clicking here:
 I run a huge amount of custom mods (50+) on this server, ranging from subtle quality-of-life mods to major overhauls like a new sleeping stat. To see the full list of mods and their various guides, check the main wiki page on my GitHub (these guides are for server owners but contain all the info you'd ever need to know as a player too): 
 
 [Zenarchist's Mod Wiki](https://github.com/ZenarchistCode/ZenModPack/wiki)
+
+# Raiding
+
+We use the Breaching Charge mod here for raiding, which is a very robust raid mod. It doesn't deal damage ballistically like vanilla explosives do, which is prone to all kinds of bugs especially with modded basebuilding objects due to bad hitbox config etc - the breaching charge mod scans all nearby objects based on their distance from the charge and applies damage to objects within the radius. 
+
+This makes it far, far more reliable for raiding as it nullifies any advantage of abusing bugs to double-stack doors etc, and it also tells you which specific object you're targeting when placing it which helps when multiple gates/doors are in close proximity.
+
+Here is a list of BBP tiers and the explosives required to raid on our server:
+
+TODO
