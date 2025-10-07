@@ -8,6 +8,12 @@ Check the changelog regularly if you want to stay up-to-date with the latest fea
 
 [Changelog](https://github.com/ZenarchistCode/ZenModPack/wiki/Server-Changelog)
 
+# Bug Reports
+
+If you encounter any bugs in-game, please report them here if they have not yet already been reported:
+
+[Bug Reports](https://github.com/ZenarchistCode/ZenModPack/issues)
+
 # Terje Medicine
 
 We run the Terje Medicine mod which adds an advanced immersive medical system to the game. It's quite advanced - Terje has his own wiki guide which you can find here (I recommend bookmarking this if you play on our servers regularly): 
