@@ -1,5 +1,7 @@
-# General Information
+# My Server (HardcoreDayZ.com)
+* [Server Changelog](https://github.com/ZenarchistCode/ZenModPack/wiki/Server-Changelog)
 
+# General Information
 * [General Setup Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/General-Setup)
 * [JSON & XML Config](https://github.com/ZenarchistCode/ZenModPack/wiki/XMLs-and-JSON-Examples)
 * [Master Mod Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config)
@@ -7,7 +9,6 @@
 * [Discord API / Raid Alarm](https://github.com/ZenarchistCode/ZenModPack/wiki/DiscordAPI)
 * [Various Info](https://github.com/ZenarchistCode/ZenModPack/wiki/Various-Items)
 * [Known Bugs & Issues](https://github.com/ZenarchistCode/ZenModPack/wiki/Known-Issues)
-* [My Server Changelog](https://github.com/ZenarchistCode/ZenModPack/wiki/Server-Changelog)
 * [Modpack Changelog](https://github.com/ZenarchistCode/ZenModPack)
 * [Bug Reports](https://github.com/ZenarchistCode/ZenModPack/issues)
 ***
