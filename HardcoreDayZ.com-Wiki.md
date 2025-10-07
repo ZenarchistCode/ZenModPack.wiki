@@ -5,6 +5,7 @@ This wiki is for my DayZ server. It is by no means anywhere near a complete guid
 But for anything which may be confusing or important to know - you'll find it here.
 
 Check the changelog regularly if you want to stay up-to-date with the latest feature changes and bugfixes: 
+
 [Changelog](https://github.com/ZenarchistCode/ZenModPack/wiki/Server-Changelog)
 
 # Terje Medicine
