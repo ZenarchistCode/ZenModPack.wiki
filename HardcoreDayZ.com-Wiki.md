@@ -4,6 +4,16 @@ This wiki is for my DayZ server. It is by no means anywhere near a complete guid
 
 But for anything which is confusing or important to know - you'll find it here.
 
+Check the changelog regularly if you want to stay up-to-date with the latest feature changes and bugfixes: [Changelog](https://github.com/ZenarchistCode/ZenModPack/wiki/Server-Changelog).
+
 # Terje Medicine
 
 We run the Terje Medicine mod which adds an advanced immersive medical system to the game. It's quite advanced - Terje has his own wiki guide which you can find here (I recommend bookmarking this if you play on our servers regularly): [Terje Medicine Wiki](https://github.com/TerjeBruoygard/TerjeModsScripting/blob/master/Wiki/en/Medicine/README.md)
+
+# Basebuilding Plus
+
+We run BBP for basebuilding. You can find a recipe guide by clicking here: [BBP Recipe Guide](https://basebuildingplus.fandom.com/wiki/Building_Recipes)
+
+# Custom Mods
+
+I run a huge amount of custom mods (50+) on this server, ranging from subtle quality-of-life mods to major overhauls like a new sleeping stat. To see the full list of mods and their various guides, check the main wiki page on my GitHub (these guides are for server owners but contain all the info you'd ever need to know as a player too): [Zenarchist's Mod Wiki](https://github.com/ZenarchistCode/ZenModPack/wiki)
