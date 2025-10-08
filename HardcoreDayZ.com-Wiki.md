@@ -32,6 +32,10 @@ We run BBP for basebuilding. You can find a recipe guide by clicking here:
 
 [BBP Recipe Guide](https://basebuildingplus.fandom.com/wiki/Building_Recipes)
 
+Cement mixers for crafting tier 3 resources can be found in various places. On Chernarus they can be found beneath the large yellow cranes and at every repair workshop on the map, and on Livonia they can be found at every construction site on the map:
+
+<img width="1160" height="225" alt="cement-mixers" src="https://github.com/user-attachments/assets/9627fc5b-e5ab-4593-b093-a2a3a0315dac" />
+
 # Raiding
 
 We use the [Breaching Charge](https://steamcommunity.com/sharedfiles/filedetails/?id=1827241477) mod here for raiding, which is a very robust raid mod. 
