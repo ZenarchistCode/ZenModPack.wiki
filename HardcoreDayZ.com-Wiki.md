@@ -38,7 +38,7 @@ We use the [Breaching Charge](https://steamcommunity.com/sharedfiles/filedetails
 
 It doesn't deal damage ballistically like vanilla explosives do, which is prone to all kinds of bugs especially with modded basebuilding objects due to bad hitbox config and inconsistent penetration etc.
 
-The Breaching Charge mod scans all nearby objects based on their distance from the charge and applies damage to objects within the radius. 
+When a Breaching Charge explodes it scans all nearby objects based on their distance from the charge and applies damage to objects within the radius (including players - so keep your distance!) 
 
 This makes it far more reliable for raiding as it nullifies any advantage of abusing bugs to double-stack doors etc, and it also tells you which specific object you're targeting when placing it which helps when multiple gates/doors are in close proximity.
 
