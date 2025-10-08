@@ -34,9 +34,11 @@ We run BBP for basebuilding. You can find a recipe guide by clicking here:
 
 # Raiding
 
-We use the Breaching Charge mod here for raiding, which is a very robust raid mod. 
+We use the [Breaching Charge](https://steamcommunity.com/sharedfiles/filedetails/?id=1827241477) mod here for raiding, which is a very robust raid mod. 
 
-It doesn't deal damage ballistically like vanilla explosives do, which is prone to all kinds of bugs especially with modded basebuilding objects due to bad hitbox config and inconsistent penetration etc - the breaching charge mod scans all nearby objects based on their distance from the charge and applies damage to objects within the radius. 
+It doesn't deal damage ballistically like vanilla explosives do, which is prone to all kinds of bugs especially with modded basebuilding objects due to bad hitbox config and inconsistent penetration etc.
+
+The Breaching Charge mod scans all nearby objects based on their distance from the charge and applies damage to objects within the radius. 
 
 This makes it far more reliable for raiding as it nullifies any advantage of abusing bugs to double-stack doors etc, and it also tells you which specific object you're targeting when placing it which helps when multiple gates/doors are in close proximity.
 
