@@ -16,7 +16,7 @@ If you encounter any bugs in-game, please report them here if they have not yet 
 
 # Custom Mods
 
-I run a huge amount of custom mods (50+) on this server, ranging from subtle quality-of-life mods to major overhauls like a new sleeping stat. To see the full list of mods and their various guides, check the main wiki page on my GitHub (these guides are for server owners but contain all the info you'd ever need to know as a player too): 
+I run a huge amount of custom mods (50+) on this server, ranging from subtle quality-of-life mods to major overhauls like a new sleeping stat. To see the full list of mods and their various guides, check the main wiki page on my GitHub (these guides are technically for server admins but they contain all the info you'd ever need to know as a player too): 
 
 [Zenarchist's Mod Wiki](https://github.com/ZenarchistCode/ZenModPack/wiki)
 
