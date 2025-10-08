@@ -55,6 +55,6 @@ _*A half-built metal gate only has 1 health._
 **BBP Tier 2:** 2 health  
 **BBP Tier 3:** 4 health  
 
-A tier 3 BBP entrance takes 4 health damage to destroy. If a gate has mixed tiers (eg. a double-gate with a tier 1 door and a tier 2 door), then that will _usually_ boost the health by 1 hitpoint (eg. a tier 1 & 2 mixed gate has 2 health instead of just 1, and two tier 2 doors have 4 health because two tier 2 gates = 2 + 2 health).
+If a gate has mixed tiers (eg. a double-gate with a tier 1 door and a tier 2 door), then that will _usually_ boost the health by 1 hitpoint (eg. a tier 1 & 2 mixed gate has 2 health instead of just 1, and two tier 2 doors have 4 health because two tier 2 gates = 2 + 2 health).
 
-The health of each tier is balanced based on the total resources required to build it.
+The health of each tier is balanced based on the total resources required to build it. You can mix and match explosives, and you can plant multiple explosives simultaneously (they won't destroy each other).
