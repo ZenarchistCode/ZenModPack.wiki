@@ -48,12 +48,12 @@ Doors/gates/hatches have "health" points based on their construction reinforceme
 The config for the different tiers is quite complex to set up, so here is a brief guide listing health points and explaining any edge-case situations:
 
 **Vanilla Wood:** 1 health  
-**Vanilla Metal:** 2 health
-_*A half-built metal gate only has 1 health._
+**Vanilla Metal:** 2 health  
+_*A half-built metal gate only has 1 health._  
 
-**BBP Tier 1:** 1 health
-**BBP Tier 2:** 2 health
-**BBP Tier 3:** 4 health
+**BBP Tier 1:** 1 health  
+**BBP Tier 2:** 2 health  
+**BBP Tier 3:** 4 health  
 
 A tier 3 BBP entrance takes 4 health damage to destroy. If a gate has mixed tiers (eg. a double-gate with a tier 1 door and a tier 2 door), then that will _usually_ boost the health by 1 hitpoint (eg. a tier 1 & 2 mixed gate has 2 health instead of just 1, and two tier 2 doors have 4 health because two tier 2 gates = 2 + 2 health).
 
