@@ -36,8 +36,25 @@ I run a huge amount of custom mods (50+) on this server, ranging from subtle qua
 
 We use the Breaching Charge mod here for raiding, which is a very robust raid mod. It doesn't deal damage ballistically like vanilla explosives do, which is prone to all kinds of bugs especially with modded basebuilding objects due to bad hitbox config etc - the breaching charge mod scans all nearby objects based on their distance from the charge and applies damage to objects within the radius. 
 
-This makes it far, far more reliable for raiding as it nullifies any advantage of abusing bugs to double-stack doors etc, and it also tells you which specific object you're targeting when placing it which helps when multiple gates/doors are in close proximity.
+This makes it far more reliable for raiding as it nullifies any advantage of abusing bugs to double-stack doors etc, and it also tells you which specific object you're targeting when placing it which helps when multiple gates/doors are in close proximity.
 
-Here is a list of BBP tiers and the explosives required to raid on our server:
+On our server you can only raid gates, doors and hatches (entrances).
 
-TODO
+Doors/gates/hatches have "health" points based on their construction reinforcement tier, and breaching charges deal different damage based on their type.
+
+**Homemade Breaching Charge:** 1 damage dealt
+**Heavy Breaching Charge:** 2 damage dealt
+
+The config for the different tiers is quite complex to set up, so here is a brief guide listing health points and explaining any edge-case situations:
+
+**Vanilla Wood:** 1 health
+**Vanilla Metal:** 2 health
+_*A half-built metal gate only has 1 health._
+
+**BBP Tier 1:** 1 health
+**BBP Tier 2:** 2 health
+**BBP Tier 3:** 4 health
+
+A tier 3 BBP entrance takes 4 health damage to destroy. If a gate has mixed tiers (eg. a double-gate with a tier 1 door and a tier 2 door), then that will _usually_ boost the health by 1 hitpoint (eg. a tier 1 & 2 mixed gate has 2 health instead of just 1, and two tier 2 doors have 4 health because two tier 2 gates = 2 + 2 health).
+
+The health of each tier is balanced based on the total resources required to build it.
