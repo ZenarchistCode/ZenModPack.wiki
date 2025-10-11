@@ -1,5 +1,13 @@
 # Changelog For HardcoreDayZ.com Server
 
+11th October 2025:
+* I got impatient with Bohemia's delays for pushing 1.29 to stable, so we've wiped early
+  * There is currently no indication that community servers will need to wipe when 1.29 releases
+  * If I'm wrong about that - my apologies. If that happens, due to the new mods we're running, treat it as a test phase!
+* Added Terje's advanced medicine mod - works very similar to the old Syberia medical mod: wiki guide
+* Added the ability to check and begin weekly quests from raid alarm station (but not hand them in)
+* Re-enabled dynamic gas zones since vanilla fixed them in 1.29 - gunpowder has a chance to spawn there now too!
+
 25th September 2025:
 * Added my new ZenSkills mod which adds skill perks to the game MMORPG style
   * These perks are designed to NOT influence PVP in any significant way
