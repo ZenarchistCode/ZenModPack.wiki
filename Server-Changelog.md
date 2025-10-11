@@ -9,7 +9,7 @@
 * Added Terje's advanced medicine mod - works very similar to the old Syberia medical mod: wiki guide
 * Added some custom mods we used to run back in the Syberia days back in (eg. rolling joints + cigarettes)
 * Added the ability to check and begin weekly quests from raid alarm station (but not hand them in)
-* Re-enabled dynamic gas zones since vanilla fixed them in 1.29 - gunpowder has a chance to spawn there now too!
+* Re-enabled dynamic gas zones since vanilla fixed them in 1.29 - gunpowder has a chance to spawn in there now too!
 * Due to the new mods and config changes, I expect bugs and balancing issues - please report them on our [bug report page](https://github.com/ZenarchistCode/ZenModPack/issues)
 
 ***
