@@ -1,5 +1,11 @@
 # Changelog For HardcoreDayZ.com Server
 
+12th October 2025:
+* Increased winter temperature slightly
+* Fixed several minor bugs/config issues
+
+***
+
 11th October 2025:
 * I got impatient with Bohemia's delays for pushing 1.29 to stable, so we've wiped early
   * Server pop has been so low, I figure why wait another 2-3 weeks to wipe
