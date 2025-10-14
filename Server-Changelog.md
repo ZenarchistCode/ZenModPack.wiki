@@ -3,7 +3,7 @@
 14th October 2025:
 * Fixed MapLink config to show Chernarus/Livonia properly since Sakhal was removed
   * Also made it so if the game crashes while transferring maps, you can login directly to the server you were transferring to - just relaunch your game but connect to the server you tried to transfer to
-* Nerfed a bunch of item collisions (car doors/wheels/fireplaces can now be driven through without damage)
+* Nerfed a bunch of item collisions (car doors/wheels/fireplaces can now be driven through without incurring damage)
 * Zombies can now damage car tires as well as car parts when you run over them at speed
 
 ***
