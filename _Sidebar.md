@@ -15,8 +15,8 @@
 * [Mod Bug Reports](https://github.com/ZenarchistCode/ZenModPack/issues)
 ***
 
-# Game Mechanics & Client
-Mods which affect game mechanics/client:
+# Game Mechanics
+Mods which affect game mechanics:
 * [Anti-Combat Log](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Anti%E2%80%90Combat-Logout)
 * [Auto-Run](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-AutoRun)
 * [Basebuilding Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Basebuilding-Config)
@@ -26,6 +26,7 @@ Mods which affect game mechanics/client:
 * [Cause of Death](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Cause-of-Death)
 * [Chicken Coops](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Chicken-Coops)
 * [Crafting Sounds](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Crafting-Sounds)
+* [Custom Hints](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenHints)
 * [Ear Plugs](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Ear-Plugs)
 * [Fire Fuel](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Fire-Fuel)
 * [Firewood Piles](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Firewood-Piles)
