@@ -12,8 +12,6 @@ Don't forget to add a comma after the } when adding a new hint, but not on the f
 
 After installation, run the server and the JSON config file will be automatically created in your `server_profiles_folder/Zenarchist/ZenHints.json`
 
-```
-
 # Master Config
 
 To disable this mod set `"ZenHints": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
