@@ -1,0 +1,19 @@
+# What Is This?
+
+This mod adds a simple server-side JSON config file for allowing admins to add new game hints to the loading screens, or to replace the vanilla ones altogether.
+
+Because the server must sync the hint config to the client, the hints will not apply until a player logs in to your server at least once, and any updates you make to the config won't apply until after their next login.
+
+To add new hints simply copy what's in the default file, change the text, and then change the value of "CfgVersion" to a number or a date or any other value than the default value to force a resync to all players.
+
+To merge the hints with vanilla's, leave "ReplaceVanillaInsteadOfMerge" set to 0. To force your hints to replace vanilla's hints altogether, set it to 1.
+
+Don't forget to add a comma after the } when adding a new hint, but not on the final }. Use this website to verify your JSON file structure is correct when modifying the file: [https://jsonlint.com/](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fjsonlint.com%2F)
+
+After installation, run the server and the JSON config file will be automatically created in your `server_profiles_folder/Zenarchist/ZenHints.json`
+
+```
+
+# Master Config
+
+To disable this mod set `"ZenHints": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
