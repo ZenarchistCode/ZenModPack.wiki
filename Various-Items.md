@@ -124,7 +124,3 @@ This server-side mod is an experimental attempt at improving server performance 
 # ZenCarCompass
 
 This mod enables the ability to attach a compass to vanilla vehicles for navigation while driving. To add compatibility with modded vehicles you'll need to add the attachment slot to modded cars via `.cpp` and configure the JSON position offsets in `ZenCarCompassConfig.json`
-
-# Lazy Actions
-
-This mod adds the ability to perform continuous actions without holding the mouse button if the player holds CTRL down before beginning the action. Turn it off in `ZenModPackConfig.json` by setting `ZenLazyActions` to 0.
