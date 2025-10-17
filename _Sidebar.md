@@ -16,7 +16,7 @@
 ***
 
 # Game Mechanics & Client
-Mods which affect game mechanics:
+Mods which affect game mechanics/client:
 * [Anti-Combat Log](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Anti%E2%80%90Combat-Logout)
 * [Auto-Run](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-AutoRun)
 * [Basebuilding Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Basebuilding-Config)
