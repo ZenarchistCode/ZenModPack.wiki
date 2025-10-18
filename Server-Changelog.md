@@ -5,6 +5,7 @@
 * Added a blacklist to car garage to prevent storing highly valuable items where they are safe from raids etc
   * Current blacklist: Nails, Money, Raid Materials and Code Locks
 * Moved back-end server management to new Architect management system
+* Fixed MapLink with new server management config port numbers - non-nerd = you can switch maps again
 
 ***
 
