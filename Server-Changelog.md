@@ -6,7 +6,6 @@
   * Current blacklist: Nails, Money, Raid Materials and Code Locks
 * Moved back-end server management to new [Architect](https://help.cftools.com/en/architect) management system
 * Fixed MapLink with new server management config port numbers - non-nerd = you can switch maps again
-  * Might not work til next restart? If so then sorry, will have to wait til tomorrow (as of 9:30PM AEST)
 
 ***
 
