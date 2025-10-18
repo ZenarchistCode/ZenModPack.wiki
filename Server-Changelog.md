@@ -1,7 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 18th October 2025:
-* Increased Sepsis and ZVirus cure spawns at medical locations
+* Increased Sepsis and ZVirus cure spawns at medical locations, and reduced Sepsis death speed significantly
 * Added a blacklist to car garage to prevent storing highly valuable items where they are safe from raids etc
   * Current blacklist: Nails, Money, Raid Materials and Code Locks
 * Moved back-end server management to new Architect management system
