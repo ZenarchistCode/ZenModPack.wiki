@@ -4,7 +4,7 @@
 * Increased Sepsis and ZVirus cure spawns at medical locations, and reduced death speed for these by 75%
 * Added a blacklist to car garage to prevent storing highly valuable items where they are safe from raids etc
   * Current blacklist: Nails, Money, Raid Materials and Code Locks
-* Moved back-end server management to new Architect management system
+* Moved back-end server management to new [Architect](https://help.cftools.com/en/architect) management system
 * Fixed MapLink with new server management config port numbers - non-nerd = you can switch maps again
   * Might not work til next restart? If so then sorry, will have to wait til tomorrow (as of 9:30PM AEST)
 
