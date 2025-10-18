@@ -1,5 +1,13 @@
 # Changelog For HardcoreDayZ.com Server
 
+18th October 2025:
+* Increased Sepsis and ZVirus cure spawns at medical locations
+* Added a blacklist to car garage to prevent storing highly valuable items where they are safe from raids etc
+  * Current blacklist: Nails, Money, Raid Materials and Code Locks
+* Moved back-end server management to new Architect management system
+
+***
+
 14th October 2025:
 * Fixed MapLink config to show Chernarus/Livonia properly since Sakhal was removed
   * Also made it so if the game crashes while transferring maps, you can login directly to the server you were transferring to - just relaunch your game but connect to the server you tried to transfer to
