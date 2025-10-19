@@ -1,6 +1,9 @@
 # Changelog For HardcoreDayZ.com Server
 
 19th October 2025:
+* Fixed BBP items despawning on Livonia
+  * Sorry about that guys - increased nails & blueprint spawns 2x for a few days to compensate
+* Added a new F action on basebuilding items to display what resources they need to be built
 * Rolled back Terje changes to speed of death for Spesis/ZVirus temporarily due to HP regen bug
 * Added a huge amount of Expansion flags and armbands to market trader (eg. country flags)
 * Safezone guards will now no longer aggro to vehicles or take damage from being run over
