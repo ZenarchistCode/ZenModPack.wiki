@@ -124,3 +124,7 @@ This server-side mod is an experimental attempt at improving server performance 
 # ZenCarCompass
 
 This mod enables the ability to attach a compass to vanilla vehicles for navigation while driving. To add compatibility with modded vehicles you'll need to add the attachment slot to modded cars via `.cpp` and configure the JSON position offsets in `ZenCarCompassConfig.json`
+
+# ZenBuildingDescription
+
+This mod adds the ability to press F on certain basebuilding objects to view their potential build options and required materials.
