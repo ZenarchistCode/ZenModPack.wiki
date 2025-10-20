@@ -3,6 +3,7 @@
 20th October 2025:
 * Health regen is not bugged, you just need to take meds to speed up recovery
   * That being said, non-medicated recovery speeds were very slow - I 2x'ed them
+  * Reinstated 50% reduction in late-stage damaged caused by Sepsis & ZVirus
 * Added in-game chat hints every ~30 minutes
   * To turn them off go to game settings and toggle Game Messages off
 
