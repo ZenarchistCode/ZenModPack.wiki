@@ -1,5 +1,12 @@
 # Changelog For HardcoreDayZ.com Server
 
+22nd October 2025:
+* Fixed wind tunnel phasing sound (99% sure - please open a bug report ticket if it persists)
+* Fixed Sakhal photos still spawning in for quest rewards and zombies
+* Fixed several under-the-hood things to improve server & client stability
+
+***
+
 20th October 2025:
 * Health regen is not bugged, you just need to take Terje's meds to speed up recovery
   * That being said, non-medicated recovery speeds were very slow - I 2x'ed them
