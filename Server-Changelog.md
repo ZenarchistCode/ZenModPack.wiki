@@ -3,6 +3,7 @@
 23rd October 2025:
 * Updated Late Winter mod's weather code to *hopefully* bring some fog back (overdid the reduction in fog last update)
 * Fixed painting config - should be able to paint all the gear/clothes we could before the wipe
+* Fixed not being able to raise territory flags on Chernarus (won't apply til next server restart)
 * Patched a bunch of BaseBuildingPlus mod's shitty code to reduce game crash potential
 * Turned on Halloween quest a week early to give players a chance to hunt down the rare mummies
   * Mummies can spawn literally anywhere on the map so keep an eye out! They're easier to spot at night
