@@ -9,7 +9,7 @@
   * Mummies can spawn literally anywhere on the map so keep an eye out! They're easier to spot at night
 * I'm aware that radar dishes are not spawning on radio towers for calling in airdrops with the chip items
   * I have a fix ready - won't push it tonight to avoid gamer disruption: will push the update in the morning
-  * Also aware of an issue maplink switching after being ingame for ~30 mins or more: will also fix tomorrow
+  * Also aware of not being able to maplink after being ingame for ~30 mins or more: will also fix tomorrow
 
 ***
 
