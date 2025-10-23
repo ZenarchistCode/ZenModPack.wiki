@@ -5,6 +5,7 @@
 * Fixed painting config - should be able to paint all the gear/clothes we could before the wipe
 * Patched a bunch of BaseBuildingPlus mod's shitty code to reduce crash potential
 * Turned on Halloween quest a week early to give players a chance to hunt down the rare mummies
+  * Mummies can spawn literally anywhere on the map so keep an eye out! They're easier to spot at night
 
 ***
 
