@@ -1,5 +1,12 @@
 # Changelog For HardcoreDayZ.com Server
 
+23rd October 2025:
+* Updated weather code to bring some fog back (overdid the reduction in fog last update)
+* Fixed painting config - should be able to paint all the gear/clothes we could before the wipe
+* Patched a bunch of bad BaseBuildingPlus mod's shitty code to reduce crash potential
+
+***
+
 22nd October 2025:
 * Fixed wind tunnel phasing sound (99% sure - please open a bug report ticket if it persists)
 * Fixed Sakhal photos still spawning in for quest rewards and zombies
