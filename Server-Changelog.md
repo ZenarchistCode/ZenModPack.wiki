@@ -6,6 +6,8 @@
 * Patched a bunch of BaseBuildingPlus mod's shitty code to reduce game crash potential
 * Turned on Halloween quest a week early to give players a chance to hunt down the rare mummies
   * Mummies can spawn literally anywhere on the map so keep an eye out! They're easier to spot at night
+* I'm aware that radar dishes are not spawning on radio towers for calling in airdrops with the chip items
+  * I have a fix ready - won't push it tonight to avoid gamer disruption: will push the update in the morning
 
 ***
 
