@@ -3,7 +3,7 @@
 23rd October 2025:
 * Updated weather code to *hopefully* bring some fog back (overdid the reduction in fog last update)
 * Fixed painting config - should be able to paint all the gear/clothes we could before the wipe
-* Patched a bunch of bad BaseBuildingPlus mod's shitty code to reduce crash potential
+* Patched a bunch of BaseBuildingPlus mod's shitty code to reduce crash potential
 
 ***
 
