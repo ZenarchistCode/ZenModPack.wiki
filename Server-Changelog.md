@@ -1,5 +1,27 @@
 # Changelog For HardcoreDayZ.com Server
 
+27th October 2025:
+* Fixed AI missions being in debug quickmode on Livonia
+* Fixed AI generic voices not working since last Expansion Bundle update
+* Fixed BBP barbed wire being unmountable and stacked in twos
+* Nerfed PVP-related Terje medicine wounds slightly
+  * Reduced blood loss to wounds by 20%
+  * Reduced chance to fall uncon to pain by 50%
+  * Sped up surgery action by 20%
+  * Added ebb & flow "ease in/out" to pain screen blur
+* Removed ability to store cars at black market traders
+* Sleep level will now affect how quickly you recover stamina
+  * Yellow = 80% recovery speed
+  * Red = 60% recovery speed
+  * Red flashing = 40% recovery speed
+* Added burlap rifle wrap + burlap & plant matter grass wrap
+* Added hunting EXP for tanning leather in drying rack
+* Added more Expansion Book information (crafting, raid, basebuilding info etc)
+* Replaced car cover & camo net ghillie texture to suit winter maps
+* Hand drill kit now has a 60% chance to fail (and cut you if not wearing gloves)
+
+***
+
 23rd October 2025:
 * Updated Late Winter mod's weather code to *hopefully* bring some fog back (overdid the reduction in fog last update)
 * Fixed painting config - should be able to paint all the gear/clothes we could before the wipe
