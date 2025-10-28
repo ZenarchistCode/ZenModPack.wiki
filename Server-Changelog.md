@@ -1,7 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 28th October 2025:
-* Added the option to select which server to respawn on when dead >>>> turn this on in settings!
+* Added the option to select which server to respawn on when dead
 * Fixed skill EXP not being awarded for certain actions
 * Added boombox to backpack tool slot
 * Removed ability to cut flags into rags while attached to pole
