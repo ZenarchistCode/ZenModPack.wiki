@@ -5,7 +5,6 @@
 
 ***
 # My Mods
-***
 
 # General Information
 * [General Setup Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/General-Setup)
