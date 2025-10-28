@@ -1,5 +1,14 @@
 # Changelog For HardcoreDayZ.com Server
 
+28th October 2025:
+* Added the option to select which server to respawn on when dead >>>> turn this on in settings!
+* Fixed skill EXP not being awarded for certain actions
+* Added boombox to backpack tool slot
+* Removed ability to cut flags into rags while attached to pole
+* Flags can now only be taken off the pole if you're a territory member
+
+***
+
 27th October 2025:
 * Fixed AI missions being in debug quickmode on Livonia
 * Fixed AI generic voices not working since last Expansion Bundle update
