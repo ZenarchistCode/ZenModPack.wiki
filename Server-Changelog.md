@@ -1,5 +1,26 @@
 # Changelog For HardcoreDayZ.com Server
 
+29th October 2025:
+* Switched to summer season
+* Added a buyable item to traders which reveals map locations of BBP cement mixers
+* Fixed not being able to access inventory while sleeping
+* Fixed BBP's barbed wire code - can now mount barbed wire on BBP and vanilla
+* Fixed dozens of modded clothing gear which did not provide proper Terje protection
+  * Added a tooltip to all items which provide protection
+  * If you notice an item which does NOT have the appropriate protection raise a ticket
+  * Eg. All armoured vests should have "Bullet Protection" and "Melee Protection" of some level
+* Changed survival skill perk "Tier 3, Perk 2"
+  * Used to be a chance to spawn knowing your blood type
+  * Now it is the chance for the hand drill kit to succeed in lighting fires
+* Fixed !changes and !bug chat commands not working to open web browser on the client PC
+  * It was opening the browser on the server - wondered why the fuck I always had so many tabs open!
+* Integrated our custom cut tree persistence with ground-cleaning mod
+  * Cut-down trees will now disappear entirely on server restarts til they respawn
+* Made journal pouch paper slots accept almost ANY item which is 1x1 or 1x2 in size
+* Tweaked Terje's bullet wound settings to be a little more forgiving
+
+***
+
 28th October 2025:
 * Added the option to select which server to respawn on when dead
 * Fixed skill EXP not being awarded for certain actions
