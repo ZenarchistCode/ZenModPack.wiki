@@ -13,7 +13,7 @@
   * Used to be a chance to spawn knowing your blood type
   * Now it is the chance for the hand drill kit to succeed in lighting fires without failing & cutting you
 * Fixed !changes and !bug chat commands not working to open web browser on the client PC
-  * It was opening the browser on the server - wondered why the fuck I always had so many tabs open!
+  * It was opening the browser on the server - wondered why the fuck I always had so many GitHub tabs open lol
 * Integrated our custom cut tree persistence with ground-cleaning mod
   * Cut-down trees will now disappear entirely on server restarts til they respawn
 * Made journal pouch paper slots accept almost ANY item which is 1x1 or 1x2 in size
