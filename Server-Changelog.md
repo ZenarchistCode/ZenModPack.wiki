@@ -5,7 +5,7 @@
 * Added a buyable item to tool trader which reveals map locations of BBP cement mixers
 * Fixed not being able to access and interact with player inventory while sleeping
 * Fixed BBP's barbed wire code - can now mount barbed wire on BBP and vanilla
-* Fixed dozens of modded clothing gear which did not provide proper Terje protection
+* Fixed dozens of modded clothing gear which did not provide proper Terje Medicine protection for wounds
   * Added a tooltip to all items which provide protection
   * If you notice an item which does NOT have the appropriate protection raise a ticket
   * Eg. All armoured vests should have "Bullet Protection" and "Melee Protection" of some level
