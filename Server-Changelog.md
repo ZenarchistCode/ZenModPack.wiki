@@ -9,7 +9,7 @@
   * Added a tooltip to all items which provide protection (Melee and Bullet Protection %)
   * If you notice an item which does NOT have the appropriate protection [please open a support ticket](https://github.com/ZenarchistCode/ZenModPack/issues)
   * Eg. All armoured vests should have "Bullet Protection" and "Melee Protection" of some level
-* Changed survival skill perk "Tier 3, Perk 2"
+* Changed Survival skill perk "Tier 3, Perk 2":
   * Used to be a chance to spawn knowing your blood type
   * Now it is the chance for the hand drill kit to succeed in lighting fires
 * Fixed !changes and !bug chat commands not working to open web browser on the client PC
