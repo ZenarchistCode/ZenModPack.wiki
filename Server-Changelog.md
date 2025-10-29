@@ -11,7 +11,7 @@
   * Eg. All armoured vests should have "Bullet Protection" and "Melee Protection" of some level
 * Changed Survival skill perk "Tier 3, Perk 2":
   * Used to be a chance to spawn knowing your blood type
-  * Now it is the chance for the hand drill kit to succeed in lighting fires
+  * Now it is the chance for the hand drill kit to succeed in lighting fires without failing & cutting you
 * Fixed !changes and !bug chat commands not working to open web browser on the client PC
   * It was opening the browser on the server - wondered why the fuck I always had so many tabs open!
 * Integrated our custom cut tree persistence with ground-cleaning mod
