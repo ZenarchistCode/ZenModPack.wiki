@@ -2,7 +2,7 @@
 
 29th October 2025:
 * Switched to summer season
-* Added a buyable item to traders which reveals map locations of BBP cement mixers
+* Added a buyable item to tool trader which reveals map locations of BBP cement mixers
 * Fixed not being able to access inventory while sleeping
 * Fixed BBP's barbed wire code - can now mount barbed wire on BBP and vanilla
 * Fixed dozens of modded clothing gear which did not provide proper Terje protection
