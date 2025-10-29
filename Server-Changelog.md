@@ -17,7 +17,7 @@
 * Integrated our custom cut tree persistence with ground-cleaning mod
   * Cut-down trees will now disappear entirely on server restarts til they respawn
 * Made journal pouch paper slots accept almost ANY item which is 1x1 or 1x2 in size
-* Tweaked Terje's bullet wound settings to be a little more forgiving
+* Tweaked Terje's bullet wound settings and effects to be a little more forgiving/give more time to treat
 
 ***
 
