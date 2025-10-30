@@ -13,6 +13,7 @@
   * If a player takes or moves the item before you get there, it won't update the marker
 * Added loot spawns to red radio towers (Altar + Olsha hill on Chernarus)
 * Added bastard motorbike to car traders (cheap runaround vehicle perfect for brave solos & duos!)
+* Increased mummy zombie spawns to 30 per map for Halloween quest
 
 ***
 
