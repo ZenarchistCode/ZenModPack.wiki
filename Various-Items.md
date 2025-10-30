@@ -128,3 +128,7 @@ This mod enables the ability to attach a compass to vanilla vehicles for navigat
 # ZenBuildingDescription
 
 This mod adds the ability to press F on certain basebuilding objects to view their potential build options and required materials.
+
+# ZenAutoConvertStash
+
+Enabling this will make any underground stashes auto-convert their type based on the dig type for the surface terrain. This is for servers which might change from snow maps to grassy maps mid-wipe: any stashes created on a snow map will stay as snow stashes on a grass map and vice versa. Enabling this setting will force the stashes to switch to the correct model type when they do not match the surface type.
