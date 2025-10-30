@@ -3,6 +3,7 @@
 30th October 2025:
 * Fixed inventory issues caused by ZenSleep emote code
 * Fixed rain (I hope - won't know until the next storm rolls in)
+* Fixed roofless UAZ not having extra item attachment slots
 * Fixed Sanctuary/Altar eternal fireplace losing heat/flame sometimes
 * Fixed animal kills not awarding EXP sometimes (game engine bug workaround)
 * Fixed alcohol not having any Terje medical effects (now gives painkiller + antidepressant)
@@ -15,6 +16,13 @@
 * Added loot spawns to red radio towers (Altar + Olsha hill on Chernarus)
 * Added bastard motorbike to car traders (cheap runaround vehicle perfect for brave solos & duos!)
 * Increased mummy zombie spawns to 30 per map for Halloween quest - happy hunting!
+* Added the option to use main chat for map link texting
+  * Turn it on/off in the GPS Watch chat interface (press P)
+  * Still requires a working Watch GPS to transmit & receive
+* Forced extreme dark night config for Halloween
+  * Usually dark nights are determined by overcast level at nightfall
+  * For next couple of nights we'll leave it extra dark to be extra scary
+  * On the plus side: makes finding the pumpkin zombies a bit easier!
 
 ***
 
