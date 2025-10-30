@@ -16,7 +16,7 @@
 * Added loot spawns to red radio towers (Altar + Olsha hill on Chernarus)
 * Added bastard motorbike to car traders (cheap runaround vehicle perfect for brave solos & duos!)
 * Increased mummy zombie spawns to 30 per map for Halloween quest - happy hunting!
-* Added the option to use main chat for map link texting
+* Added the option to use main chat for map link texting (the in-game normal chat)
   * Turn it on/off in the GPS Watch chat interface (press P)
   * Still requires a working Watch GPS to transmit & receive
 * Forced extreme dark night config for Halloween
