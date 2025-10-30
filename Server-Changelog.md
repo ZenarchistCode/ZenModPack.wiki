@@ -8,7 +8,7 @@
 * Fixed alcohol not having any Terje medical effects (now gives painkiller + antidepressant)
 * Buried stashes will now convert their pile texture on season change to suit
 * Added a new item to the game similar to photos, called "Random Tip"
-  * This item can be "read" like a photo
+  * This item can be "read" like a photo. They can be found on zombies, airdrops etc
   * It will add a map marker on your map to a random valuable item
   * Only items on ground with > 60 minutes left on their despawn lifetime are eligible
   * If a player takes or moves the item before you get there, it won't update the marker, so be quick!
