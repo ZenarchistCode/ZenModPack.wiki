@@ -4,7 +4,7 @@
 * Fixed inventory issues caused by ZenSleep emote code
 * Fixed Sanctuary/Altar eternal fireplace losing heat/flame sometimes
 * Fixed animal kills not awarding EXP sometimes (game engine bug workaround)
-* Fixed alcohol not having any Terje medical effects (now gives painkiller + antidepressant)
+* Fixed alcohol not having any Terje medical effects (now gives painkiller)
 * Buried stashes will now convert their pile texture on season change to suit
 * Added a new item to the game similar to photos, called "Random Tip"
   * This item can be "read" like a photo
