@@ -10,7 +10,7 @@
   * This item can be "read" like a photo
   * It will add a map marker on your map to a random valuable item
   * Only items on ground with > 60 minutes left on their despawn lifetime are eligible
-  * If a player takes or moves the item before you get there, it won't update the marker
+  * If a player takes or moves the item before you get there, it won't update the marker, so be quick!
 * Added loot spawns to red radio towers (Altar + Olsha hill on Chernarus)
 * Added bastard motorbike to car traders (cheap runaround vehicle perfect for brave solos & duos!)
 * Increased mummy zombie spawns to 30 per map for Halloween quest - happy hunting!
