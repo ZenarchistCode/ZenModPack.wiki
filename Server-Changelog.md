@@ -2,6 +2,7 @@
 
 30th October 2025:
 * Fixed inventory issues caused by ZenSleep emote code
+* Fixed rain (I hope - won't know until the next storm rolls in)
 * Fixed Sanctuary/Altar eternal fireplace losing heat/flame sometimes
 * Fixed animal kills not awarding EXP sometimes (game engine bug workaround)
 * Fixed alcohol not having any Terje medical effects (now gives painkiller + antidepressant)
