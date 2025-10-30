@@ -1,5 +1,21 @@
 # Changelog For HardcoreDayZ.com Server
 
+30th October 2025:
+* Fixed inventory issues caused by ZenSleep emote code
+* Fixed Sanctuary/Altar eternal fireplace losing heat/flame sometimes
+* Fixed animal kills not awarding EXP sometimes (game engine bug workaround)
+* Fixed alcohol not having any Terje medical effects (now gives painkiller + antidepressant)
+* Buried stashes will now convert their pile texture on season change to suit
+* Added a new item to the game similar to photos, called "Random Tip"
+  * This item can be "read" like a photo
+  * It will add a map marker on your map to a random valuable item
+  * Only items on ground with > 60 minutes left on their despawn lifetime are eligible
+  * If a player takes or moves the item before you get there, it won't update the marker
+* Added loot spawns to red radio towers (Altar + Olsha hill on Chernarus)
+* Added bastard motorbike to car traders (cheap runaround vehicle perfect for brave solos & duos!)
+
+***
+
 29th October 2025:
 * Switched to summer season
 * Added a buyable item to tool trader which reveals map locations of BBP cement mixers
