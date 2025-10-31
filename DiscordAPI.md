@@ -111,6 +111,10 @@ I included a bunch of text options for multi-language support - just replace the
     "RaidAlarmBatteryWarning": "Battery Charge", // This gets sent to player discord
     "BaseDamageTriggersRaidAlert": 1, // Enable/disable BasebuildingBase object damage triggering raid alarm
     "BaseDismantleTriggersRaidAlert": 1, // Enable/disable non-territory members dismantling BasebuildingBase objects triggering raid alarm
+    "ItemDamageTriggersRaidAlert": 1, // Enable/disable to detect ItemBase damage as well as BasebuildingBase damage (mod compatibility etc)
+    "ItemsDamagedDetect": [ // Any item type here which gets damaged/destroyed will trigger alarm (exact type match or IsKindOf inheritance)
+        "BaseBuilding" // RA Basebuilding
+    ],
     "ItemsDeployedTriggerRaidAlert": [ // If any of these items are deployed it will trigger the raid alarm (MUST match classname or base type, case doesn't matter)
         "HDSN_BreachingChargeBase",
         "expansionsatchel",
