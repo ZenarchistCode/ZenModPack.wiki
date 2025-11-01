@@ -1,5 +1,11 @@
 # Changelog For HardcoreDayZ.com Server
 
+1st November 2025:
+* Fixed modded coloured barrels despawning when turned into fire barrels
+* Added new Grand Prix quest - race other players to win $3k+ - check quest board
+
+***
+
 30th October 2025:
 * Fixed inventory issues caused by ZenSleep emote code
 * Fixed rain (I hope - won't know until the next storm rolls in)
