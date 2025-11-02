@@ -4,6 +4,8 @@
 * Fixed modded coloured barrels despawning when turned into fire barrels
 * Added new Grand Prix quest - race other players to win $3k+ - check quest board
 * Reduced breaching charge blast radius from 2.5 metres to 1 metre
+* Fixed skinning small animals awarding crafting EXP instead of hunting EXP
+* Turned off Halloween stuff and made dark nights dependent on 60%+ overcast at nightfall again
 
 ***
 
