@@ -6,6 +6,12 @@
 * Reduced breaching charge blast radius from 2.5 metres to 1 metre
 * Fixed skinning small animals awarding crafting EXP instead of hunting EXP
 * Turned off Halloween stuff and made dark nights dependent on 60%+ overcast at nightfall again
+* Enabled Terje's medical coma feature (experimental)
+  * If you get extremely close to death, you might go into a coma state
+  * This gives other players a short window of time to revive you (about 5 minutes)
+  * You will need urgent medical treatment immediately
+  * If no one is around to help you, you can force-respawn earlier by hitting Escape -> respawn
+  * There is a 1 hour cooldown for this feature - if it happens again within that window, you're dead.
 
 ***
 
