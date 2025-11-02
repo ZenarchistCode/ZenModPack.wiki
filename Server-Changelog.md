@@ -1,6 +1,6 @@
 # Changelog For HardcoreDayZ.com Server
 
-1st November 2025:
+2nd November 2025:
 * Fixed modded coloured barrels despawning when turned into fire barrels
 * Added new Grand Prix quest - race other players to win $3k+ - check quest board
 * Reduced breaching charge blast radius from 2.5 metres to 1 metre
