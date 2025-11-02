@@ -10,6 +10,7 @@
   * If you get extremely close to death, you might go into a coma state
   * This gives other players a short window of time to revive you (about 5 minutes)
   * You will need urgent medical treatment immediately
+  * CPR will revive players, but Adrenaline injections or Defibrillator will give the patient a better chance
   * If no one is around to help you, you can force-respawn earlier by hitting Escape -> respawn
   * There is a 1 hour cooldown for this feature - if it happens again within that window, you're dead.
 
