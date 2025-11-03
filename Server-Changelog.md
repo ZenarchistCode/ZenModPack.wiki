@@ -3,6 +3,7 @@
 3rd November 2025:
 * Moved Chernarus black market trader to Skalisty island
 * Added bonus skill EXP to some quest rewards
+* Nerfed bottle suppressor massively - only 1 shot now
 * Minor bugfixes
 
 ***
