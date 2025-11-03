@@ -1,5 +1,12 @@
 # Changelog For HardcoreDayZ.com Server
 
+3rd November 2025:
+* Moved Chernarus black market trader to Skalisty island
+* Added bonus skill EXP to some quest rewards
+* Minor bugfixes
+
+***
+
 2nd November 2025:
 * Fixed modded coloured barrels despawning when turned into fire barrels
 * Added new Grand Prix quest - race other players to win $3k+ - check quest board
