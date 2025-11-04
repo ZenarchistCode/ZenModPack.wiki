@@ -1,8 +1,8 @@
 # Changelog For HardcoreDayZ.com Server
 
 4th November 2025:
-* Fixed cannabis plants not deleting themselves when harvested on Chernarus server
 * Fixed sleeping bag having a weird texture underneath it
+* Fixed cannabis plants not deleting themselves when harvested on Chernarus server
 * Nerfed Terje medical's injury animation for sicknesses to be a little less harsh
 * CookZ food now gives level 1 antidepressant effect equal to its quantity to make it more worthwhile
   * The idea being that fancy food during an apocalypse is a mood-lifter
