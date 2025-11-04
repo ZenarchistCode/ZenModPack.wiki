@@ -5,6 +5,7 @@
 * Nerfed Terje medical's injury animation for sicknesses to be a little less harsh
 * CookZ food now gives level 1 antidepressant effect equal to its quantity to make it more worthwhile
   * Generally, the more ingredients required for the recipe, the longer the effect lasts
+  * These food items already give significantly more nutrients than vanilla food
 
 ***
 
