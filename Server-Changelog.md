@@ -1,5 +1,13 @@
 # Changelog For HardcoreDayZ.com Server
 
+4th November 2025:
+* Fixed sleeping bag having a weird texture underneath it
+* Nerfed Terje medical's injury animation for sicknesses to be a little less harsh
+* CookZ food now gives level 1 antidepressant effect equal to its quantity
+  * Generally, the more ingredients required for the recipe, the longer the effect lasts
+
+***
+
 3rd November 2025:
 * Moved Chernarus black market trader to Skalisty island
 * Nerfed bottle suppressor - only lasts for 1 shot now
