@@ -1,5 +1,18 @@
 # Changelog For HardcoreDayZ.com Server
 
+6th November 2025:
+* Replaced repacked itz_groundcleaning mod with my own custom mod which is more robust
+  * The itz mod did not consistently sync removed objects outside the network bubble
+  * This caused all kinds of jankiness where objects didn't exist on server, but still did on client
+  * My new mod allows you to remove rocks, trees, bushes etc for long periods of time
+  * Should sync to all clients always - so clearing an area for your base or car is much better now!
+  * There may be a slight delay when you login sometimes before all the objects load in and disappear
+* Added "day time" and "night time" to the Watch GPS tooltip description
+  * Helps you know how rested you'll get if you sleep at the current time
+* Worms now have a chance to spawn on rotted apples and pears - great for bait as a freshy!
+
+***
+
 4th November 2025:
 * Fixed sleeping bag having a weird texture underneath it
 * Fixed cannabis plants not deleting themselves when harvested on Chernarus server
