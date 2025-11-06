@@ -10,6 +10,7 @@
 * Added "day time" and "night time" to the Watch GPS tooltip description
   * Helps you know how rested you'll get if you sleep at the current time
 * Worms now have a chance to spawn on rotted apples and pears - great for bait as a freshy!
+* Fixed broken arm splint spawning on players (unfinished dev code I forgot to remove from modpack)
 
 ***
 
