@@ -98,3 +98,7 @@ Mods which require a server wipe to enable/disable:
 * [Combination Locks](https://github.com/ZenarchistCode/ZenModPack/wiki/Combination-Locks-Overhaul)
 * [Sleeping Mod](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Sleeping-Mod)
 * [Weapon Engraving](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Weapon-Engraving)
+
+# Mods Not In Modpack
+My standalone mods not included in ZenModPack
+* [Skill Tree Mod](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Skills)
