@@ -1,545 +1,582 @@
-![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/8f38d121-6ef3-4c2d-871f-4d63c4fe5426)
+<img width="500" height="500" alt="skills" src="https://github.com/user-attachments/assets/d598556f-82dd-478a-bf58-f1bfe84c7baa" />
 
 # What Is This?
 
-My treasure photo mod is inspired by [Hunterz' Treasure mod](https://steamcommunity.com/workshop/filedetails/?id=1982919196), but his mod lacked features I needed, so I made my own version of that same idea.
+This mod adds a simple skill perk tree to the game.
 
-All of my code is original though so if you read this Hunterz, thanks for the amazing idea and inspiration but don't worry - I did not steal any of your code.
+It's inspired by Terje's Syberia and Skills mods. The main difference with my mod is I wanted a lightweight skills mod which doesn't influence PVP as much.
 
-The main difference with my mod is that it's much easier to add new photos (using hidden selection textures and keeping all the position config directly inside the *.cpp file) and when a player reads the photo, it does not immediately spawn the stash.
+If you want a proper full-on MMO style experience, check out Terje's mods - if you just want a reason for players to invest in their characters over the long-term and feel a sense of progression without changing core gameplay much, check my mod out.
 
-Instead of spawning the stash immediately, the player is added to a Trigger stored in JSON format. Every time the server restarts, a trigger for each stash location is spawned, and when a player enters the area of the stash and they are on the 'treasure hunter' list (ie. they have read the photo associated with that location), the buried stash is then spawned. 
+The skill perks in my mod are mainly basic survival perks - such as getting an extra log from trees, having a longer lasting heat buff, being able to track animals etc.
 
-This prevents the problem of players learning the stash locations and farming them regardless of whether they were the ones who found the photo or not. 
+The perk rewards are fully customizable in the JSON config.
 
-In other words: only people who have found and read the photo's treasure message can actually spawn the stash when they go to dig it up. by default their position on the 'treasure hunter' list lasts 2 weeks before they can no longer activate the treasure stash spawn, but you can change that in the `%profiles/Zenarchist/ZenTreasure.json` config (more info below under the ZenTreasure.json heading).
+It comes fully translated with stringtables but I used ChatGPT so they might be bad - feel free to repack and modify the text for non-English servers.
 
-# How To Add New Photos
+I did my best to ensure the code is robust and _should_ be compatible with most mods out there, but no guarantees can be made due to the complexities of multiple mods overriding core vanilla functions.
 
-All photos MUST be contained within `ZenTreasure.pbo`
+It's definitely compatible with Expansion and Terje's Medicine mod as I run those on my server currently.
 
-You will need to modify my ZenTreasure.pbo file and re-pack it to add new photos. This is because the TreasurePhoto item uses a script to set its textures automatically based on the photo number. The file path looks like this: `SetObjectTexture(0, "ZenTreasure/data/photos/photo" + photoNumber + ".paa");`
+# Installation Instructions
 
-So for example, the photo texture for `ZenTreasure_Photo01` would be placed in `ZenTreasure/data/photos/photo01.paa` and the mod will automatically assign that texture to the photo item without needing to mess with hidden selection textures etc anywhere else, it's all automatic.
+Install this mod like any other mod - copy it into your server folder and add it to your mods list. Make sure to copy the .bikey into your server keys if you're not using a server management tool like OmegaManager which does that automatically.
 
-I designed this mod so that it would be super, super fast to add new photos - just set a stash position, write a short text description, set a preset loot config type, and take a screenshot in-game and convert the image to `photo##.paa` or `photo##_winter.paa` for the actual photo texture. It only takes a couple minutes to add a new treasure photo.
+This mod must be run on both client and server.
 
-On my server I swap between summer and winter each month, so I included 2 different versions of the same photo for each season in my mod config.
+I don't think a wipe is technically required to run this mod, but it is recommended as it does affect persistent storage of some minor items like fruit and predator meat for example. It stores all player data in a separate database so it should not cause any major issues if you don't wipe - but if you choose not to wipe, make sure to have a backup of your storage folder just in case it does corrupt something important as an unexpected side-effect.
 
-If you only use one season, then you can just set the `photo##.paa` texture up and ignore the `_winter.paa` version.
+There is an optional types.xml file in the mod folder for adding some basic items related to skills (EXP boost injector, skill books etc).
 
-My server uses a custom `#ifdef WINTER` to tell if it's winter or summer so that I can just add/remove the winter define PBO whenever I swap between snow and 'vanilla'/summer, and this define triggers winter-specific code to be enabled/disabled based on the season.
+_NOTE: This mod is not included in my ZenModPack as I figure this is a niche mod not many servers will use. So if you use my modpack, you'll need to add this mod separately._
 
-This means that if you don't use the "#ifdef WINTER" on your own server and you aren't fussed about swapping seasons or having the photo change between a winter and summer version, then the mod will always use the default `photo01.paa`, `photo02.paa` etc texture for each photo.
+# JSON Files
 
-Basically, when I swap between summer and winter, all photo textures will swap to the corresponding season without needing to spawn new photo items in or have a winter version of each item - but most of you won't need to worry about that unless you want to mimic my server's seasonal style.
+There are a few JSON config files included in this mod. They can be found in `profiles/Zenarchist/Skills`
 
-I've included a Git repository for an example treasure config - [click here](https://github.com/ZenarchistCode/ZenModPackExamples/tree/ZenTreasureExample) to see it.
+ZenSkillsConfig.json:
+Handles broad mod config such as skill perk rewards and EXP boost injector effect timer and multiplier etc.
 
-That means you can define new photos very quickly - here are some config examples (make sure to read the next section to learn how to set up loot config):
+ZenSkillsEXP.json:
+Handles EXP rewards for actions in-game. The mod comes with a long list of pre-configured action rewards. For 99% of actions the reward is for the action name or recipe name.
 
-```
-    //! LIVONIA PHOTO CONFIG:
-    class ZenTreasure_Photo01 : ZenTreasure_PhotoBase
-    {
-        scope = 2;
-        descriptionShort = "description #1";
-        treasure_stash_x = 11579; // Karlin power plant
-        treasure_stash_z = 6940;
-	mapName = "enoch";
-    }
-    class ZenTreasure_Photo02 : ZenTreasure_PhotoBase
-    {
-        scope = 2;
-        descriptionShort = "description #2";
-        treasure_stash_x = 10935; // Sitnik train cross intersection
-        treasure_stash_z = 9490;
-	mapName = "enoch";
-    }
-    class ZenTreasure_Photo03 : ZenTreasure_PhotoBase
-    {
-        scope = 2;
-        descriptionShort = "description #3";
-        treasure_stash_x = 8891; // Wrzcczczc
-        treasure_stash_z = 4464;
-	mapName = "enoch";
-    }
-```
+ZenSkillsHighscoresDB.json:
+Handles the highscores (optional - can be turned off in ZenSkillsConfig.json)
 
-Just make sure your photo number is unique and the mod will take care of the rest.
+Analytics Folder:
+Contains some basic analytics on how EXP for each skill is being rewarded on average across server sessions, gives admins an idea of which skills might need nerfing/buffing in terms of EXP rewards to keep progression balanced across all skills.
 
-"mapName" is optional, and really only necessary if you're running a map hive mod like Daemonforge's MapLink mod where players can move between maps. Leave this mapName parameter out of the config entirely when adding new photos if you aren't using the hive mod, and then the mod will treat all photos as valid and ignore the map name altogether.
+PlayerDB Folder:
+Contains the player database. Don't touch this unless you need to override a player's skills for whatever reason.
 
-You can use the keyword `TREASURETYPE` to specify what type of stash it is, based on the `ZenTreasureConfig.json`'s `Description` for the `TreasureTypes`.
+Full JSON guides are provided below.
 
-Here's an example:
+# Repack
 
-`descriptionShort = "If you're reading this, then I'm dead. I buried some TREASURETYPE supplies under a pile of tires near the power plant east of Karlin. There's an old caravan right next to the pile of tires. Take care survivor. I hope you have better luck than I did.";`
+You can repack this mod if you like, and do anything else you want with it for that matter. Just keep in mind my future updates won't be applied so make sure to check back for new versions if you notice any bugs.
 
-In that example, the keyword `TREASURETYPE` would be replaced with `valuable` (aka generic), `hunting`, `basebuilding`, `military` etc depending on which stash 'type' was chosen.
+# Learn Modding
 
-These entries MUST be placed inside `ZenTreasure.pbo's config.cpp` file in order to be handled appropriately by the scripting side of this mod, so some knowledge and experience of how to repack mods will be required to add new photos. If you're not experienced, find someone to help you in the [DayZ Modder's discord](https://discord.com/invite/NEX27Gx).
+Want to learn how to make your own mods? Check out my guides on YouTube: https://www.youtube.com/@Zenarchist
 
-# ZenTreasureConfig.json
+# Bug Reports
 
-Inside your `%server_profile/Zenarchist` folder will be a config file called `ZenTreasure.json`. This is where you set up your loot config.
+Report any bugs on my GitHub bug tracker: [[text](https://github.com/ZenarchistCode/ZenModPack/issues)](https://github.com/ZenarchistCode/ZenModPack/issues)
 
-Here's a description of each setting:
+# Buy Me A Coffee
 
-`DebugZenMapCompatibility`: If enabled, then the map markers will show up in-game on the vanilla map. This will show markers for ALL spawn points of all treasure photos added to your modpack, so don't leave this enabled on your live server - this is just for debugging and seeing where all your photo spawn points are. Requires my ZenMap mod to work: https://steamcommunity.com/sharedfiles/filedetails/?id=3483440991
+All my mods are free and open source, but it takes an enormous amount of time to put some of these mods together. If I've helped you out, please consider helping me buy my next coffee! I don't expect it, but I very much appreciate it.
 
-`DebugTeleportToPhoto`: If enabled, when you read a photo it will automatically teleport you to the stash location (used for setting up new photos - don't leave this enabled on your live server!!)
+https://buymeacoffee.com/zenarchist
 
-`DebugAlwaysSpawnStashID`: Again for debug/making new stashes. This will force the stash type to be the specified index from `TreasureTypes` array list further down the file. For example, setting it to zero will force any photo you read to spawn the first loot config type in the list, 1 will be the second config, and so on.
+Enjoy
 
-`TreasurePersistenceSecs`: This sets how long the buried stash lasts once spawned. Remember, stashes are only spawned when a player enters the trigger near the spawn location. So by default this is set to 3600 secs (1 hour) - if the player leaves and doesn't dig up the stash then it will be cleaned up by the loot economy within an hour.
+# ZenSkillsConfig.json Guide:
 
-`IsWinterMap`: This is an alternative to my `#ifdef WINTER` system. If you don't want to use that system, but you want to swap between summer/winter, just remember to set this to `1` to force the mod to load the `photo##_winter.paa` version of your treasure photos.
-
-`SpawnPhotosOnZombiesChance`: This is a % chance for a random photo to spawn on zombies as loot. It's a value between 0 and 1. So for example, 0.01 would mean a 1% chance of a random photo spawning on ANY zombie in-game. Just a convenient way to spawn all photo types on zombies without screwing with `cfgspawnabletypes.xml`, if you don't want to use this feature just set this value to 0.
-
-`PhotoSpawnStartNumber`: Starting photo number to spawn on this server. Leave as 0 to pick from all possible photos in the config.
-
-`PhotoSpawnStopNumber`: Ending photo number to spawn on this server. (Mod picks a random number between these two and spawns ZenTreasure_Photo#). Leave as 0 to pick from all possible photos in the config.
-
-`PredefinedTypes`: This is a list of predefined loot types - for example, gun configs that include attachments etc. The `ConfigName` is what you put into your loot config to include this predefined loot type. Here's a detailed explanation:
-
-```
-    "PredefinedTypes": [
-        {
-            "ConfigName": "Predef_SVD", // Config name for placing this into loot types later
-            "Item": {
-                "ClassName": "SVD", // Item classname
-                "MinQuantity": 1, // Minimum quantity
-                "MaxQuantity": 1, // Max quantity
-                "MinHealth": 10, // Minimum health (max hp is 100%)
-                "SpawnChance": 1.0, // Chance to spawn if this is selected
-                "Attachments": [
-                    "Mag_SVD_10Rnd", // Magazine attachment
-                    "PSO11Optic|h=0.01|c=0.5", // Optic attachment, h=0.01 is minimum health, c=0.5 is chance 50%
-                    "Battery9V",
-                    "AmmoBox_762x54Tracer_20Rnd|c=0.9", // c=0.9 = 90% chance to spawn this attachment
-                    "AmmoBox_762x54Tracer_20Rnd|c=0.9"
-                ]
+```{
+    "CONFIG_VERSION": "1",
+    "ServerConfig": {
+        "DebugJumpEXP": 500, // How much EXP to randomly reward a player when they jump in-game in debug mode
+        "AutoSaveTimerSecs": 900, // Timer for saving player DB (player-specific and triggered upon login to stagger file writes)
+        "BaseHandDrillKitSuccess": 0.4000000059604645, // Base chance to succeed with hand drill fire kit if no hand drill kit perks active
+        "EnableAnalytics": 1, // Turns on/off the analytics dumps
+        "EnableDatabaseCache": 1, // Don't touch this - this is for internal testing. Won't break anything but recommended to leave on unless your server has 100+ players coming and going in a session and you run into RAM problems
+        "I_AM_USING_MAPLINK": 0 // Turn this on if you're using ZenMapLink - compatibility PBOs are included in ZenMapLink's folder
+    },
+    "SharedConfig": {
+        "DebugMode": 0, // Turn on/off debug mode: LEAVE OFF ON YOUR LIVE SERVER! This will allow any player to gain EXP etc and print tons of logs
+        "ShowExpHudOnLeft": 0, // By default the EXP perks and gained progress bar display on the right of screen - set this to 1 to move it to left
+        "AllowHighscores": 1, // Enable/disable highscores feature
+        "AllowResetPerks": 1, // Enable/disable allowing players to reset their perks from within the Skill GUI (if disabled, they either can never reset them, or they need a Perk Reset Injector)
+        "EXP_InjectorBoostMulti": 2.0, // EXP boost from the EXP boost injector
+        "EXP_InjectorBoostTime": 1800.0, // How long the boost lasts in seconds (injectors stack - so if you spawn a lot of them, maybe make this number lower)
+        "PercentOfExpLostOnDeath": 0.05000000074505806 // How much % of all EXP is lost when player respawns
+    },
+    "SkillDefs": { // List of the default skill configs
+        "survival": {
+            "DisplayName": "#STR_ZenSkills_Name_Survival",
+            "Description": "#STR_ZenSkills_Desc_Survival",
+            "StartingEXP": 0, // EXP on a fresh character
+            "EXP_Per_Perk": 1000, // EXP required to unlock each perk
+            "EXP_Perk_Modifier": 0.009999999776482582, // How much EXP gain is reduced per perk unlocked (to slow progression at higher levels)
+            "EXP_Refund_Modifier": 0.5, // How much EXP is refunded when reset from within the skill GUI (0-1 - 0.5 = 50%)
+            "MaxAllowedPerks": 20, // Max allowed perks unlocked in any given skill at any given time (20 means the player will have 10 perks they can never unlock and must choose wisely)
+            "Perks": {
+                "4_1": { // 4_1 means "top row, first perk". 4_2 means "top row, second perk" and so on.
+                    "DisplayName": "#STR_ZenSkills_Perk_Survival_Name9",
+                    "Description": "#STR_ZenSkills_Perk_Survival_Desc9",
+                    "RewardSymbol": "%", // Reward symbol in the text on GUI
+                    "MinPerksRequiredFromPrevTier": 1, // Minimum perks required unlocked on lower tier before this tier unlocks - 1 means the player must have at least 1 level 3 perk unlocked before level 4 will be enabled
+                    "Rewards": [
+                        5.0, // Each unlock tier's reward - every skill perk has 3 tiers. This setting means 5%, 10%, 15% based on tier unlocked.
+                        10.0,
+                        15.0
+                    ]
+                },
+                "4_2": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Survival_Name10",
+                    "Description": "#STR_ZenSkills_Perk_Survival_Desc10",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        5.0,
+                        10.0,
+                        15.0
+                    ]
+                },
+                "3_1": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Survival_Name6",
+                    "Description": "#STR_ZenSkills_Perk_Survival_Desc6",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        20.0,
+                        40.0,
+                        60.0
+                    ]
+                },
+                "3_2": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Survival_Name7",
+                    "Description": "#STR_ZenSkills_Perk_Survival_Desc7",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        60.0,
+                        80.0,
+                        100.0
+                    ]
+                },
+                "3_3": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Survival_Name8",
+                    "Description": "#STR_ZenSkills_Perk_Survival_Desc8",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                },
+                "2_1": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Survival_Name4",
+                    "Description": "#STR_ZenSkills_Perk_Survival_Desc4",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                },
+                "2_2": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Survival_Name5",
+                    "Description": "#STR_ZenSkills_Perk_Survival_Desc5",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        15.0,
+                        20.0
+                    ]
+                },
+                "1_1": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Survival_Name1",
+                    "Description": "#STR_ZenSkills_Perk_Survival_Desc1",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        5.0,
+                        10.0,
+                        15.0
+                    ]
+                },
+                "1_2": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Survival_Name2",
+                    "Description": "#STR_ZenSkills_Perk_Survival_Desc2",
+                    "RewardSymbol": "",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        1.0,
+                        2.0,
+                        3.0
+                    ]
+                },
+                "1_3": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Survival_Name3",
+                    "Description": "#STR_ZenSkills_Perk_Survival_Desc3",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                }
             }
         },
-```
-
-`TreasureTypes`: This is the actual list of treasure types/categories that will be spawned, containing all the different loot. For example you might want a basebuilding stash, a military stash, an ammo stash etc - this is where you set that up. Stashes are randomly selected with no weighting so keep them fairly generic.
-
-The first two stash types `Generic_Small` and `Generic_Large` will spawn their loot completely random based on the loot included in ALL stashes. So it's just a random mashup of all possible loot types.
-
-```     {
-            "ConfigName": "HuntingLoot_Small", // Config name for your reference
-            "Description": "hunting", // Description (is included in photo text)
-            "ContainerType": "ZenTreasure_WoodenCrate", // Container type (can be anything)
-            "Loot": [
-                {
-                    "ClassName": "Predef_SVD", // A predefined loot type from PredefinedTypes
-                    "MinQuantity": 1, // Minimum quantity
-                    "MaxQuantity": 1, // Maximum quantity
-                    "MinHealth": 10, // Minimum health %
-                    "SpawnChance": 0.8999999761581421, // Chance to spawn
-                    "Attachments": []
+        "hunting": {
+            "DisplayName": "#STR_ZenSkills_Name_Hunting",
+            "Description": "#STR_ZenSkills_Desc_Hunting",
+            "StartingEXP": 0,
+            "EXP_Per_Perk": 1000,
+            "EXP_Perk_Modifier": 0.009999999776482582,
+            "EXP_Refund_Modifier": 0.5,
+            "MaxAllowedPerks": 20,
+            "Perks": {
+                "4_1": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Hunting_Name9",
+                    "Description": "#STR_ZenSkills_Perk_Hunting_Desc9",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        20.0,
+                        40.0,
+                        60.0
+                    ]
                 },
-                {
-                    "ClassName": "Ammo_762x54", // Classname of item
-                    "MinQuantity": 10, // Minimum quantity
-                    "MaxQuantity": 20, // Maximum quantity
-                    "MinHealth": 10, // Minimum health %
-                    "SpawnChance": 0.8999999761581421, // Chance to spawn
-                    "Attachments": [] // List of potential attachments
+                "4_2": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Hunting_Name10",
+                    "Description": "#STR_ZenSkills_Perk_Hunting_Desc10",
+                    "RewardSymbol": "m",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        100.0,
+                        200.0,
+                        300.0
+                    ]
+                },
+                "3_1": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Hunting_Name6",
+                    "Description": "#STR_ZenSkills_Perk_Hunting_Desc6",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        20.0,
+                        40.0,
+                        60.0
+                    ]
+                },
+                "3_2": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Hunting_Name7",
+                    "Description": "#STR_ZenSkills_Perk_Hunting_Desc7",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                },
+                "3_3": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Hunting_Name8",
+                    "Description": "#STR_ZenSkills_Perk_Hunting_Desc8",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                },
+                "2_1": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Hunting_Name4",
+                    "Description": "#STR_ZenSkills_Perk_Hunting_Desc4",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                },
+                "2_2": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Hunting_Name5",
+                    "Description": "#STR_ZenSkills_Perk_Hunting_Desc5",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                },
+                "1_1": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Hunting_Name1",
+                    "Description": "#STR_ZenSkills_Perk_Hunting_Desc1",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        5.0,
+                        10.0,
+                        15.0
+                    ]
+                },
+                "1_2": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Hunting_Name2",
+                    "Description": "#STR_ZenSkills_Perk_Hunting_Desc2",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                },
+                "1_3": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Hunting_Name3",
+                    "Description": "#STR_ZenSkills_Perk_Hunting_Desc3",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
                 }
-```
-
-# Master Config
-
-To disable this mod set `"ZenTreasure": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
-
-# Types.xml
-
-`ZenTreasure_DebugShovel`: don't add this to your server types, but if you need to test your treasure photos you can spawn this tool in with admin tools and it will dig stashes up instantly.
-
-Make sure to add each new photo you add to your types.xml - there is a default types config below to get you started.
-
-If you have a lot of photos, I recommend not spawning all of them but instead have a few `ZenTreasure_RandomPhoto` items as SurvivorMissions or airdrop rewards/zombie loot etc. The `ZenTreasure_RandomPhoto` type will automatically turn into a different photo.
-
-Do not add the `ZenTreasure_RandomPhoto` item as a spawn into the types.xml however, because it will continuously respawn since the item `ZenTreasure_RandomPhoto` actually deletes itself the moment it appears and converts into a different photo item, so the game will constantly respawn it if it's included in `types.xml`.
-
-```
- <type name="ZenTreasure_Photo01">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo02">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo03">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo04">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-<type name="ZenTreasure_Photo05">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo06">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo07">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo08">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo09">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo10">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo11">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo12">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo13">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo14">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo15">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo16">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo17">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo18">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo19">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo20">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo21">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo22">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo23">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo24">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-    <type name="ZenTreasure_Photo25">
-        <nominal>1</nominal>
-        <lifetime>7200</lifetime>
-        <restock>0</restock>
-        <min>1</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="0"/>
-        <category name="food"/>
-        <tag name="shelves"/>
-        <usage name="Coast"/>
-        <usage name="Village"/>
-        <usage name="Town"/>
-    </type>
-```
+            }
+        },
+        "gathering": {
+            "DisplayName": "#STR_ZenSkills_Name_Gathering",
+            "Description": "#STR_ZenSkills_Desc_Gathering",
+            "StartingEXP": 0,
+            "EXP_Per_Perk": 1000,
+            "EXP_Perk_Modifier": 0.009999999776482582,
+            "EXP_Refund_Modifier": 0.5,
+            "MaxAllowedPerks": 20,
+            "Perks": {
+                "4_1": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Gathering_Name9",
+                    "Description": "#STR_ZenSkills_Perk_Gathering_Desc9",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        25.0,
+                        50.0,
+                        90.0
+                    ]
+                },
+                "4_2": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Gathering_Name10",
+                    "Description": "#STR_ZenSkills_Perk_Gathering_Desc10",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        20.0,
+                        40.0,
+                        60.0
+                    ]
+                },
+                "3_1": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Gathering_Name6",
+                    "Description": "#STR_ZenSkills_Perk_Gathering_Desc6",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        20.0,
+                        40.0,
+                        60.0
+                    ]
+                },
+                "3_2": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Gathering_Name7",
+                    "Description": "#STR_ZenSkills_Perk_Gathering_Desc7",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                },
+                "3_3": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Gathering_Name8",
+                    "Description": "#STR_ZenSkills_Perk_Gathering_Desc8",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                },
+                "2_1": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Gathering_Name4",
+                    "Description": "#STR_ZenSkills_Perk_Gathering_Desc4",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        20.0,
+                        40.0,
+                        60.0
+                    ]
+                },
+                "2_2": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Gathering_Name5",
+                    "Description": "#STR_ZenSkills_Perk_Gathering_Desc5",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                },
+                "1_1": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Gathering_Name1",
+                    "Description": "#STR_ZenSkills_Perk_Gathering_Desc1",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        5.0,
+                        10.0,
+                        15.0
+                    ]
+                },
+                "1_2": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Gathering_Name2",
+                    "Description": "#STR_ZenSkills_Perk_Gathering_Desc2",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                },
+                "1_3": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Gathering_Name3",
+                    "Description": "#STR_ZenSkills_Perk_Gathering_Desc3",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                }
+            }
+        },
+        "crafting": {
+            "DisplayName": "#STR_ZenSkills_Name_Crafting",
+            "Description": "#STR_ZenSkills_Desc_Crafting",
+            "StartingEXP": 0,
+            "EXP_Per_Perk": 1000,
+            "EXP_Perk_Modifier": 0.009999999776482582,
+            "EXP_Refund_Modifier": 0.5,
+            "MaxAllowedPerks": 20,
+            "Perks": {
+                "4_1": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Crafting_Name9",
+                    "Description": "#STR_ZenSkills_Perk_Crafting_Desc9",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                },
+                "4_2": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Crafting_Name10",
+                    "Description": "#STR_ZenSkills_Perk_Crafting_Desc10",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                },
+                "3_1": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Crafting_Name6",
+                    "Description": "#STR_ZenSkills_Perk_Crafting_Desc6",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        5.0,
+                        10.0,
+                        15.0
+                    ]
+                },
+                "3_2": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Crafting_Name7",
+                    "Description": "#STR_ZenSkills_Perk_Crafting_Desc7",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                },
+                "3_3": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Crafting_Name8",
+                    "Description": "#STR_ZenSkills_Perk_Crafting_Desc8",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                },
+                "2_1": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Crafting_Name4",
+                    "Description": "#STR_ZenSkills_Perk_Crafting_Desc4",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        5.0,
+                        10.0,
+                        15.0
+                    ]
+                },
+                "2_2": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Crafting_Name5",
+                    "Description": "#STR_ZenSkills_Perk_Crafting_Desc5",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                },
+                "1_1": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Crafting_Name1",
+                    "Description": "#STR_ZenSkills_Perk_Crafting_Desc1",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        5.0,
+                        10.0,
+                        15.0
+                    ]
+                },
+                "1_2": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Crafting_Name2",
+                    "Description": "#STR_ZenSkills_Perk_Crafting_Desc2",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                },
+                "1_3": {
+                    "DisplayName": "#STR_ZenSkills_Perk_Crafting_Name3",
+                    "Description": "#STR_ZenSkills_Perk_Crafting_Desc3",
+                    "RewardSymbol": "%",
+                    "MinPerksRequiredFromPrevTier": 1,
+                    "Rewards": [
+                        10.0,
+                        20.0,
+                        30.0
+                    ]
+                }
+            }
+        }
+    },
+    "Analytics_AvgTotalExpGainedPerSession": {} // Don't touch this - for internal use of mod.
+}```
