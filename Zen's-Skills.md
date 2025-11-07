@@ -49,6 +49,9 @@ Contains some basic analytics on how EXP for each skill is being rewarded on ave
 PlayerDB Folder:
 Contains the player database. Don't touch this unless you need to override a player's skills for whatever reason.
 
+Expansion Quests:
+There is optional Expansion Quest reward config if you run Expansion Quests. It will be auto-generated in `profiles/Zenarchist/Skills/ZenSkillsEXP_ExpansionQuests.json` if Expansion Quests mod is detected.
+
 Full JSON guides are provided below.
 
 # Repack
@@ -143,3 +146,17 @@ Enjoy
                     "ApplyNerf": 1, // Enable/disable the nerf impact on this action
                     "ApplyBoosts": 1 // Enable/disable the EXP booster's impact on this action
                 },```
+
+# ZenSkillsEXP_ExpansionQuests
+
+```{
+    "CONFIG_VERSION": "1",
+    "ExpDefs": {
+        "survival": { // Skill key
+            "ExpDefs": {
+                "ExpansionQuest_17": { // Quest ID: Must follow this format (ExpansionQuest_ID)
+                    "EXP": 100, // How much EXP to reward
+                    "AllowModifier": 0, // Not used
+                    "ApplyNerf": 0, // Not used
+                    "ApplyBoosts": 0 // Not used
+                }```
