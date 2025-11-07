@@ -76,6 +76,8 @@ Enjoy
 
 # ZenSkillsConfig.json Guide:
 
+Copy & paste into Notepad++ with line wrap enabled and save as .JSON for better readability.
+
 ```
 {
     "CONFIG_VERSION": "1",
@@ -124,7 +126,9 @@ Enjoy
 }
 ```
 
-# ZenSkillsEXP.json
+# ZenSkillsEXP.json Guide:
+
+Copy & paste into Notepad++ with line wrap enabled and save as .JSON for better readability.
 
 ```
 {
@@ -155,7 +159,9 @@ Enjoy
 }
 ```
 
-# ZenSkillsEXP_ExpansionQuests
+# ZenSkillsEXP_ExpansionQuests.json Guide:
+
+Copy & paste into Notepad++ with line wrap enabled and save as .JSON for better readability.
 
 ```
 {
