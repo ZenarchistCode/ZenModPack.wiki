@@ -148,7 +148,11 @@ Enjoy
                     "AllowModifier": 0, // Some actions can have a boost multiplier to their EXP rewarded - eg. if an action takes longer to perform while this is enabled, the player will gain more EXP, and some special actions are affected too, like hunting EXP for animal kills is boosted based on distance of killshot
                     "ApplyNerf": 1, // Enable/disable the nerf impact on this action
                     "ApplyBoosts": 1 // Enable/disable the EXP booster's impact on this action
-                },
+                }
+			}
+		}
+	}
+}
 ```
 
 # ZenSkillsEXP_ExpansionQuests
