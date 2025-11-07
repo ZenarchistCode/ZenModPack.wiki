@@ -90,7 +90,7 @@ Enjoy
         "AllowResetPerks": 1, // Enable/disable allowing players to reset their perks from within the Skill GUI (if disabled, they either can never reset them, or they need a Perk Reset Injector)
         "EXP_InjectorBoostMulti": 2.0, // EXP boost from the EXP boost injector
         "EXP_InjectorBoostTime": 1800.0, // How long the boost lasts in seconds (injectors stack - so if you spawn a lot of them, maybe make this number lower)
-        "PercentOfExpLostOnDeath": 0.05000000074505806 // How much % of all EXP is lost when player respawns
+        "PercentOfExpLostOnDeath": 0.05000000074505806 // How much % of all EXP is lost when player respawns. Set to 1.0 to wipe all perks and EXP on death
     },
     "SkillDefs": { // List of the default skill configs
         "survival": {
