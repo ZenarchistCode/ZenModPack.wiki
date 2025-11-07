@@ -118,3 +118,28 @@ Enjoy
     },
     "Analytics_AvgTotalExpGainedPerSession": {} // Don't touch this - for internal use of mod.
 }```
+
+# ZenSkillsEXP.json
+
+```{
+    "CONFIG_VERSION": "1",
+    "ExpNerfConfig": {
+        "GlobalExpMultiplier": 1.0, // Global modifier for all EXP gained (eg. 2.0 = 2x EXP gain)
+        "EnableExpNerf": 1, // Enable/disable the repeated action nerf
+        "NerfBubbleMaxActions": 25, // Max number of the SAME action which can be performed before nerf kicks in
+        "NerfBubbleRadiusMeters": 100.0, // Size of the bubble the nerf applies in - player must move 100m+ to reset nerf. Designed to prevent base camping grinding skills
+        "NerfActionResetTimeMs": 600000.0, // Miliseconds before nerf resets without leaving the bubble (eg. this is 1 hour)
+        "NerfPercentPerActionInBubble": 0.009999999776482582, // How much EXP is lost PER action while camping nerf is activated
+        "NerfPercentPerActionRepeat": 0.009999999776482582, // How much EXP is lost PER action while repeating the same action within bubble
+        "NerfMaxForBubbleAction": 0.5, // Maximum % nerf for EXP. 0.5 means 50% is the most you can be nerfed
+        "NerfMaxForRepeatAction": 0.5 // Ditto
+    },
+    "ExpDefs": {
+        "survival": { // Skill key
+            "ExpDefs": {
+                "CraftSalineBagIV": { // Action classname, or Recipe classname.
+                    "EXP": 25, // How much EXP to award for this action/recipe
+                    "AllowModifier": 0, // Some actions can have a boost multiplier to their EXP rewarded - eg. if an action takes longer to perform while this is enabled, the player will gain more EXP, and some special actions are affected too, like hunting EXP for animal kills is boosted based on distance of killshot
+                    "ApplyNerf": 1, // Enable/disable the nerf impact on this action
+                    "ApplyBoosts": 1 // Enable/disable the EXP booster's impact on this action
+                },```
