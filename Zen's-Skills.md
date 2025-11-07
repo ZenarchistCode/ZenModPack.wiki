@@ -175,4 +175,8 @@ Copy & paste into Notepad++ with line wrap enabled and save as .JSON for better 
                     "ApplyNerf": 0, // Not used
                     "ApplyBoosts": 0 // Not used
                 }
+			}
+		}
+	}
+}
 ```
