@@ -132,3 +132,29 @@ This mod adds the ability to press F on certain basebuilding objects to view the
 # ZenAutoConvertStash
 
 Enabling this will make any underground stashes auto-convert their type based on the dig type for the surface terrain. This is for servers which might change from snow maps to grassy maps mid-wipe: any stashes created on a snow map will stay as snow stashes on a grass map and vice versa. Enabling this setting will force the stashes to switch to the correct model type when they do not match the surface type.
+
+# ZenGroundCleaning
+
+This mod allows players to clear rocks, tree stumps and fallen trees for very long periods of time (configurable times set in the JSON file ZenGroundCleaningConfig.JSON). Enable/disable this mod in `ZenModPackConfig.json` by setting `ZenGroundCleaningConfig: 0`
+
+```{
+    "ConfigVersion": "1",
+    "Enabled": 1,
+    "TimeToRespawn": { // Time in seconds before the object affected by the action respawns
+        "ActionZenRemoveStone": 2592000, // This is how long to hide destroyed mineable rocks
+        "ActionZenRemoveFelledTree": 1, // This is how long to hide destroyed chopped trees (they respawn on restarts so it's set to 1 - if you want chopped trees to stay hidden for longer periods of time check out my ZenPersistentTrees mod which does that)
+        "ActionZenRemoveTreeStump": 5184000, // This is how long to hide destroyed tree stumps
+        "ActionZenRemoveBush": 1209600 // How long to hide destroyed bushes
+    },
+    "ToolDamage": {
+        "ActionZenRemoveStone": 50, // Absolute tool HP damage: this list must match the list above.
+        "ActionZenRemoveFelledTree": 20,
+        "ActionZenRemoveTreeStump": 25,
+        "ActionZenRemoveBush": 20
+    },
+    "GenericObjects": { // An example list of objects which can be destroyed with a Sledgehammer (will work with most scripted objects)
+        "bldr_TrailMap_Enoch": 50,
+        "Land_Castle_Stairs": 50
+    },
+    "GenericObjectToolDamage": 100 // How much damage to deal the sledgehammer when you destroy a generic object.
+}```
