@@ -3,8 +3,11 @@
 8th November 2025:
 * Increased Survival and Crafting skills' common actions EXP by 10x (eg. killing zeds, crafting items)
 * Removed air strike grenades/smokes as they can cause server to crash (issue with Dynamic Helis mod)
+* Fixed being able to see wooden crate, sea chest and barrel inventories on locked cars in safezones
 * Fixed being able to inject Terje syringes and use defib in safezones
 * Fixed Boomlay rain collector not filling gasoline canisters in rain
+* Fixed crafting empty food cans on metal plates not giving enough cans
+* Fixed MMG Army Medical box not accepting Terje's medical gear into cargo
 * Added wooden log flip car action
 * Several minor bugfixes
 
