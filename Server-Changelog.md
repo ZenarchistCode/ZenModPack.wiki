@@ -7,7 +7,7 @@
 * Fixed being able to inject Terje syringes and use defib in safezones
 * Fixed Boomlay rain collector not filling gasoline canisters in rain
 * Fixed crafting empty food cans on metal plates not giving enough cans
-* Fixed MMG Army Medical box not accepting Terje's medical gear into cargo
+* Fixed MMG Army Medical box not allowing Terje's medical gear into it
 * Added wooden log flip car action
 
 ***
