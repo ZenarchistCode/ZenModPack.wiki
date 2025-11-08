@@ -1,5 +1,15 @@
 # Changelog For HardcoreDayZ.com Server
 
+8th November 2025:
+* Increased Survival and Crafting skills' common actions EXP by 10x (eg. killing zeds, crafting items)
+* Removed air strike grenades/smokes as they can cause server to crash (issue with Dynamic Helis mod)
+* Fixed being able to inject Terje syringes and use defib in safezones
+* Fixed Boomlay rain collector not filling gasoline canisters in rain
+* Added wooden log flip car action
+* Several minor bugfixes
+
+***
+
 6th November 2025:
 * Replaced repacked itz_groundcleaning mod with my own custom mod which is more robust
   * The itz mod did not consistently sync removed objects outside the network bubble
