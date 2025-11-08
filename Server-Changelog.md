@@ -9,7 +9,6 @@
 * Fixed crafting empty food cans on metal plates not giving enough cans
 * Fixed MMG Army Medical box not accepting Terje's medical gear into cargo
 * Added wooden log flip car action
-* Several minor bugfixes
 
 ***
 
