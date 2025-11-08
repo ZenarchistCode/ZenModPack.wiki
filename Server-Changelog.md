@@ -6,7 +6,7 @@
 * Fixed being able to access wooden crate, sea chest and barrel inventories on locked vehicles in safezones
 * Fixed being able to inject Terje syringes and use defib in safezones
 * Fixed Boomlay rain collector not filling gasoline canisters in rain
-* Fixed crafting empty food cans on metal plates not giving enough cans
+* Fixed crafting empty food cans on sheet metal not giving enough cans
 * Fixed MMG Army Medical box not allowing Terje's medical gear into it
 * Added wooden log flip car action
 
