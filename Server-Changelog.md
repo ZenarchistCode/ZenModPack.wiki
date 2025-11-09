@@ -4,7 +4,7 @@
 * Fixed some map link bugs related to skills mod
 * Helicopter map link terminals got a makeover
 * Livonia shooting range got a makeover
-* Reduced zombie kill Survival EXP slightly (5xp per regular kill, 20xp per stealth)
+* Reduced zombie kill Survival EXP slightly (5xp per regular kill, 20xp per stealth kill)
 * Tweaks to backend Windows server config to improve server performance (seems to have helped a lil on Livonia)
 * Freshies now have a chance to spawn with one random junk/survival item from a list of 10+ items
 * Lowered Livonia server to 30 max pop as server is growing quick and I need to ensure server can handle it
