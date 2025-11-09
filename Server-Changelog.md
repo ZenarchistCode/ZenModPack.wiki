@@ -3,6 +3,7 @@
 9th November 2025:
 * Fixed some map link bugs related to skills mod
 * Helicopter map link terminals got a makeover
+* Tweaks to nerdy dedi backend stuff to improve server performance based on CPU cores
 * Freshies have a chance to spawn with one random junk/survival item from this list:
   * Flint
   * Baked beans
