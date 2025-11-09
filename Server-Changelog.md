@@ -5,6 +5,7 @@
 * Helicopter map link terminals got a makeover
 * Livonia shooting range got a makeover
 * Lowered Livonia server to 30 max pop as server is growing quick and I need to ensure server can handle it
+  * Will monitor server performance and increase as we can - donations are always helpful as it can help me upgrade.
 * Tweaks to backend Windows server config to improve server performance (seems to have helped a lil on Livonia)
 * Freshies now have a chance to spawn with one random junk/survival item from a list of 10+ items
 
