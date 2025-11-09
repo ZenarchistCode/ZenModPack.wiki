@@ -6,16 +6,7 @@
 * Livonia shooting range got a makeover
 * Lowered Livonia server to 40 max pop as server is growing quick and I need to ensure server can handle it
 * Tweaks to backend Windows server config to improve server performance (seems to have helped a lil on Livonia)
-* Freshies have a chance to spawn with one random junk/survival item from this list:
-  * Flint
-  * Baked beans
-  * Map
-  * Fishing hook
-  * Music cassette
-  * Heatpack
-  * Roadflare
-  * Paper
-  * Maybe others I'll add later.
+* Freshies now have a chance to spawn with one random junk/survival item from a list of 10+ items
 
 ***
 
