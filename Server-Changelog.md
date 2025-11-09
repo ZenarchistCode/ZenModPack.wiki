@@ -1,5 +1,11 @@
 # Changelog For HardcoreDayZ.com Server
 
+9th November 2025:
+* Fixed some map link bugs related to skills mod
+* Helicopter map link terminals got a makeover
+
+***
+
 8th November 2025:
 * Increased Survival and Crafting skills' common actions EXP by 10x (eg. killing zeds, crafting items)
 * Removed air strike grenades/smokes as they can cause server to crash (issue with Dynamic Helis mod)
