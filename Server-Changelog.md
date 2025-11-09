@@ -3,6 +3,12 @@
 9th November 2025:
 * Fixed some map link bugs related to skills mod
 * Helicopter map link terminals got a makeover
+* Freshies have a chance to spawn with a random junk/survival item from this list:
+  * Flint
+  * Baked beans
+  * Map
+  * Fishing hook
+  * Music cassette
 
 ***
 
