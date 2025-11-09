@@ -9,6 +9,10 @@
   * Map
   * Fishing hook
   * Music cassette
+  * Heatpack
+  * Roadflare
+  * Paper
+  * Maybe others I'll add later.
 
 ***
 
