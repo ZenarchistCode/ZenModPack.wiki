@@ -2,6 +2,7 @@
 
 9th November 2025:
 * Fixed some map link bugs related to skills mod
+* Fixed some gear not being repairable (eg. screwdrivers)
 * Helicopter map link terminals got a makeover
 * Livonia shooting range got a makeover
 * Reduced zombie kill Survival EXP slightly (5xp per regular kill, 20xp per stealth stab kill)
