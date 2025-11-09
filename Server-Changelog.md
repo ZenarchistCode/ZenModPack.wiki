@@ -4,6 +4,7 @@
 * Fixed some map link bugs related to skills mod
 * Helicopter map link terminals got a makeover
 * Livonia shooting range got a makeover
+* Lowered Livonia server to 40 max pop as server is growing quick and need to ensure server can handle it
 * Tweaks to backend Windows server config to improve server performance (seems to have helped a lil on Livonia)
 * Freshies have a chance to spawn with one random junk/survival item from this list:
   * Flint
