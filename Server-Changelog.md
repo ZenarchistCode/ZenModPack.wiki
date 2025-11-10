@@ -1,5 +1,13 @@
 # Changelog For HardcoreDayZ.com Server
 
+10th November 2025:
+* Several minor bugfixes
+* Changed from VPPAdminTools to Community Online Tools for admin stuff
+* Added CZ Optics to modpack: https://steamcommunity.com/sharedfiles/filedetails/?id=3571068454
+  * These optics are exclusive to AI mission rewards
+
+***
+
 9th November 2025:
 * Fixed some map link bugs related to skills mod
 * Fixed some gear not being repairable (eg. screwdrivers)
