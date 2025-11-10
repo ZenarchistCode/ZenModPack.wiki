@@ -5,6 +5,7 @@
 * Changed from VPPAdminTools to Community Online Tools for admin stuff
 * Added CZ Optics to modpack: https://steamcommunity.com/sharedfiles/filedetails/?id=3571068454
   * These optics are exclusively found as random AI mission rewards for now
+  * Will trickle them in with other ways as I determine their value
 
 ***
 
