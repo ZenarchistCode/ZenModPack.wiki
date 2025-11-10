@@ -4,7 +4,7 @@
 * Several minor bugfixes
 * Changed from VPPAdminTools to Community Online Tools for admin stuff
 * Added CZ Optics to modpack: https://steamcommunity.com/sharedfiles/filedetails/?id=3571068454
-  * These optics are exclusive to AI mission rewards to make them more worth pursuing
+  * These optics are exclusive to AI mission rewards to make them even more worth pursuing
 
 ***
 
