@@ -3,7 +3,7 @@
 10th November 2025:
 * Several minor bugfixes
 * Changed from VPPAdminTools to Community Online Tools for admin stuff
-* Some salty foods now drain water - added nutritional energy and water to packaged food's tooltips
+* Some salty foods now drain water - added nutritional energy and water values to packaged food's tooltips
 * Added CZ Optics to modpack: https://steamcommunity.com/sharedfiles/filedetails/?id=3571068454
   * These optics are exclusively found as random AI mission rewards for now
   * Will trickle them in with other ways as I determine their value
