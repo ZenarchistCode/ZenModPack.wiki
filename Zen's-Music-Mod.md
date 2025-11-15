@@ -4,6 +4,8 @@
 
 This mod adds music cassettes to the game, along with a boombox, a walkman, and the ability to play music in cars.
 
+Video Guide for Adding Your Own Music: https://youtu.be/nJ3ZXizvkaI
+
 My modpack comes with a few copyright-free classical music tracks, but you will have to add your own music cassettes if you want to expand the list.
 
 The good news is this is pretty easy to do - there is a guide below.
