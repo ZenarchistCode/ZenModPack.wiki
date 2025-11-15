@@ -1,4 +1,9 @@
 ```
+/*
+My Addon Builder Included File List:
+*.emat;*.edds;*.ptc;*.c;*.imageset;*.layout;*.ogg;*.paa;*.fnt;*.tga;*.xml;*.csv;*.rvmat;*.map;*.html
+*/
+
 class CfgPatches
 {
 	class ZenMusicYouTube
