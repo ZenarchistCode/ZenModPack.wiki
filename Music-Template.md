@@ -1,4 +1,5 @@
-```class CfgPatches
+```
+class CfgPatches
 {
 	class ZenMusicYouTube
 	{
@@ -44,4 +45,5 @@ class CfgSoundSets
 {
 	class Zen_Cassette_Song1_SoundSet  { soundShaders[] = { "Zen_Cassette_Song1_SoundShader"  }; };
 	class Zen_Cassette_Song2_SoundSet  { soundShaders[] = { "Zen_Cassette_Song2_SoundShader"  }; };
-};```
+};
+```
