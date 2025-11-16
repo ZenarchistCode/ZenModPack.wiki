@@ -5,6 +5,9 @@
 * Changed to Early Winter
 * Removed Terje's coma feature as it's a little too buggy in some situations
 * Reworked car locking code in safezones to make it harder for retards to cheese it
+  * Cars will now not allow a player to enter it until 1 minute after it's been unlocked
+  * You can now lock/unlock by looking at any part of car instead of only from driver seat
+  * Members of your Expansion group party can enter a locked car any time (except drivers seat)
 * Watch GPS now counts as Expansion GPS (you can use Expansion GPS hotkey for HUD)
 * I've started a dedicated Project Zomboid server for shits n giggles
   * My sister lives in Canada and I wanted to play it with her so got it running
