@@ -9,6 +9,7 @@
   * You can now lock/unlock by looking at any part of car instead of only from driver seat
   * Members of your Expansion group party can enter a locked car any time (except drivers seat)
   * Cargo and attachments are now only visible to the player who locked the car
+  * Car's display name in vicinity tab will now say [LOCKED] if the car is locked
 * Watch GPS now counts as Expansion GPS (you can use Expansion GPS hotkey for HUD)
 * I've started a dedicated Project Zomboid server for shits n giggles
   * My sister lives in Canada and I wanted to play it with her so got it running
