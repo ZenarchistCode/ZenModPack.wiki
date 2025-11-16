@@ -1,5 +1,19 @@
 # Changelog For HardcoreDayZ.com Server
 
+16th November 2025:
+* Fixed several minor bugs
+* Changed to Early Winter
+* Removed Terje's coma feature as it's a little too buggy in some situations
+* Reworked car locking code in safezones to make it harder for retards to cheese it
+* Watch GPS now counts as Expansion GPS (you can use Expansion GPS hotkey for HUD)
+* I've started a dedicated Project Zomboid server for shits n giggles
+  * My sister lives in Canada and I wanted to play it with her so got it running
+  * I've barely played this game so no idea what I'm doing
+  * Lightly modded, PVE, mostly vanilla, just for fun. DayZ HUD mod included
+  * Search HardcoreDayZ.com in the zomboid server browser to find it
+
+***
+
 10th November 2025:
 * Several minor bugfixes
 * Changed from VPPAdminTools to Community Online Tools for admin stuff
