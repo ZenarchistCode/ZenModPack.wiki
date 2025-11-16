@@ -16,7 +16,7 @@
   * My sister lives in Canada and I wanted to play it with her so got it running
   * I've barely played this game so no idea what I'm doing
   * Lightly modded, PVE, mostly vanilla, just for fun. DayZ HUD mod included
-  * Search HardcoreDayZ.com in the zomboid server browser to find it
+  * Search HardcoreDayZ in the Project Zomboid server browser to find it
 
 ***
 
