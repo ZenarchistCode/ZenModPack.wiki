@@ -15,7 +15,7 @@
 * I've started a dedicated Project Zomboid server for shits n giggles
   * My sister lives in Canada and I wanted to play it with her so got it running
   * I've barely played this game so no 16261idea what I'm doing, but server has been fun to play so far
-  * Lightly modded, PVE, mostly vanilla config. DayZ HUD & inventory UI style mod included
+  * Lightly modded, PVE, mostly vanilla config. DayZ HUD mod included
   * Search HardcoreDayZ in the Project Zomboid server browser to find it, or direct connect to:
     * IP: 103.193.80.6 | Port: 16261
 
