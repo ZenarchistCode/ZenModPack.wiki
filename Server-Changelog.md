@@ -15,7 +15,7 @@
 * I've started a dedicated Project Zomboid server for shits n giggles
   * My sister lives in Canada and I wanted to play it with her so got it running
   * I've barely played this game so no idea what I'm doing, but server has been fun to play so far
-  * Lightly modded, PVE, mostly vanilla, just for fun. DayZ HUD & inventory style mod included
+  * Lightly modded, PVE, mostly vanilla config. DayZ HUD & inventory UI style mod included
   * Search HardcoreDayZ in the Project Zomboid server browser to find it
 
 ***
