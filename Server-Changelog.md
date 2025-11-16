@@ -8,6 +8,7 @@
   * Cars will now not allow a player to enter it until 1 minute after it's been unlocked
   * You can now lock/unlock by looking at any part of car instead of only from driver seat
   * Members of your Expansion group party can enter a locked car any time (except drivers seat)
+  * Items can still be stolen out of it if you're not careful - working on a solution but it's not easy
 * Watch GPS now counts as Expansion GPS (you can use Expansion GPS hotkey for HUD)
 * I've started a dedicated Project Zomboid server for shits n giggles
   * My sister lives in Canada and I wanted to play it with her so got it running
