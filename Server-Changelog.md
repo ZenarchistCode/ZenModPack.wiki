@@ -6,7 +6,7 @@
 * Removed Terje's coma feature as it's a little too buggy in some situations
 * Reworked car locking code in safezones to make it harder for retards to cheese it
   * Cars will now not allow a new player to enter it until 1 minute after it's been unlocked
-  * You can now lock/unlock by looking at any part of car instead of only from driver seat
+  * You can now lock it by looking at any part of car instead of only from driver seat
   * Members of your Expansion group party can enter a locked car any time (except drivers seat)
   * Cargo and attachments are now only visible to the player who locked the car
   * Car's display name when you look at it will now say [LOCKED] if the car is locked
