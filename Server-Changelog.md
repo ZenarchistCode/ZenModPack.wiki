@@ -3,6 +3,7 @@
 16th November 2025:
 * Fixed several minor bugs
 * Changed to Early Winter
+* Updated medical trader market prices for Terje medicine items
 * Removed Terje's coma feature as it's a little too buggy in some situations
 * Reworked car locking code in safezones to make it harder for retards to cheese it
   * Cars will now not allow a new player to enter it until 1 minute after it's been unlocked
