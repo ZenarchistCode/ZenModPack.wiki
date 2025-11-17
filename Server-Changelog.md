@@ -1,5 +1,13 @@
 # Changelog For HardcoreDayZ.com Server
 
+17th November 2025:
+* Dynamic animated helicopters have been removed as they can cause server crashes
+* Cars will now automatically lock when you drive into a safe zone
+* Cooking food now awards Survival EXP
+* EXP progress bar now stacks EXP gained
+
+***
+
 16th November 2025:
 * Fixed several minor bugs
 * Changed to Early Winter
