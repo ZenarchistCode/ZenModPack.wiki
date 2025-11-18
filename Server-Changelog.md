@@ -1,5 +1,12 @@
 # Changelog For HardcoreDayZ.com Server
 
+19th November 2025:
+* You can now grow plants in early & late winter but ONLY in greenhouses
+* In full winter you can only grow plants at Sanctuary greenhouse and nowhere else
+* Added "apprenticeship" skilling (nearby players get 50% of skill EXP for non-quest/book actions)
+
+***
+
 17th November 2025:
 * Dynamic animated helicopters have been removed as they can cause server crashes
 * Cars will now automatically lock when you drive into a safe zone
