@@ -1,5 +1,12 @@
 # Changelog For HardcoreDayZ.com Server
 
+22nd November 2025:
+* Fixed SET TALKING/STOP TALKING debug messages playing when talking to AI
+* Added 2 new recipes to Crafting Workbench and tweaked blowtorch gas usage
+* Removed ability to put ghillie suits on crossbag slot as they don't work with vanilla
+
+***
+
 19th November 2025:
 * You can now grow plants in early & late winter but ONLY in greenhouses
 * In full winter you can only grow plants at Sanctuary greenhouse and nowhere else
