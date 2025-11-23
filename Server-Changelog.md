@@ -1,5 +1,11 @@
 # Changelog For HardcoreDayZ.com Server
 
+23rd November 2025:
+* Fixed weather snowing when not overcast
+* Fixed multiple static cement mixers spawning
+
+***
+
 22nd November 2025:
 * Fixed SET TALKING/STOP TALKING debug messages playing when talking to AI
 * Added 2 new recipes to Crafting Workbench and tweaked blowtorch gas usage
