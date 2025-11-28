@@ -1,5 +1,14 @@
 # Changelog For HardcoreDayZ.com Server
 
+28th November 2025:
+* Added Name management mod to manage in-game names from in-game instead of Steam launcher
+* Added InediaAI mod to temporarily stress test it, may remove it if server performance struggles
+  * Most features are disabled except for their smarter search behaviour
+  * They will also be more attracted to lights/fires/noises
+* Dark nights are now always enabled
+  * Zombie's max speed at night is walking speed
+  * Looting in the dead of night is now much easier... unless you run into a player
+
 23rd November 2025:
 * Fixed weather snowing when not overcast
 * Fixed multiple static cement mixers spawning
