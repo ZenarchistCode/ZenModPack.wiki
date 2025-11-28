@@ -6,7 +6,7 @@
   * Most features are disabled except for their smarter search behaviour
   * They will also be more attracted to lights/fires/noises
 * Dark nights are now always enabled
-  * Zombie's max speed at night is walking speed
+  * Zombie's max speed at night is walking speed. This is only when it's super dark (~12AM-3AM)
   * Looting in the dead of night is now much easier... unless you run into a player
 
 23rd November 2025:
