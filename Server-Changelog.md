@@ -7,7 +7,7 @@
   * They will also be more attracted to lights/fires/noises
 * Dark nights are now always enabled
   * Zombie's max speed at night is walking speed. This is only when it's super dark (~12AM-3AM)
-  * Looting in the dead of night is now much easier... unless you run into a player
+  * Looting in the dead of night is now much easier... if you dare using a light and risk running into players
 
 ***
 
