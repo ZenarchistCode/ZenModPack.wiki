@@ -8,6 +8,7 @@
 * Dark nights are now always enabled
   * Zombie's max speed at night is walking speed. This is only when it's super dark (~12AM-3AM)
   * Looting in the dead of night is now much easier... if you dare using a light and risk running into players
+* Fixed Watch GPS showing real-life time of day instead of in-game time of day
 
 ***
 
