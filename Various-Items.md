@@ -131,7 +131,7 @@ This mod adds the ability to press F on certain basebuilding objects to view the
 
 # ZenAutoConvertStash
 
-Enabling this will make any underground stashes auto-convert their type based on the dig type for the surface terrain. This is for servers which might change from snow maps to grassy maps mid-wipe: any stashes created on a snow map will stay as snow stashes on a grass map and vice versa. Enabling this setting will force the stashes to switch to the correct model type when they do not match the surface type.
+Enabling this will make any underground stashes auto-convert their type based on the dig type for the surface terrain. This is for servers which might change from snow maps to grassy maps mid-wipe: any stashes created on a snow map will normally stay as snow stashes on a grass map and vice versa. Enabling this setting will force the stashes to switch to the correct model type when they do not match the surface type, as they are technically 2 different objects entirely and not just a texture.
 
 # ZenStaminaSlope
 
