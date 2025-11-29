@@ -133,6 +133,10 @@ This mod adds the ability to press F on certain basebuilding objects to view the
 
 Enabling this will make any underground stashes auto-convert their type based on the dig type for the surface terrain. This is for servers which might change from snow maps to grassy maps mid-wipe: any stashes created on a snow map will stay as snow stashes on a grass map and vice versa. Enabling this setting will force the stashes to switch to the correct model type when they do not match the surface type.
 
+# ZenStaminaSlope
+
+Enabling this will make players consume more stamina and recharge it much slower when running up-hill on steep slopes. You can adjust the stamina consumption and regen speed in `profiles/Zenarchist/ZenSlopeStaminaConfig.json`
+
 # ZenGroundCleaning
 
 This mod allows players to clear rocks, tree stumps and fallen trees for very long periods of time (configurable times set in the JSON file ZenGroundCleaningConfig.JSON). Enable/disable this mod in `ZenModPackConfig.json` by setting `ZenGroundCleaningConfig: 0`
