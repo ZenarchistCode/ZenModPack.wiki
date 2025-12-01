@@ -87,6 +87,8 @@ Copy & paste into Notepad++ with line wrap enabled and save as .JSON for better 
         "BaseHandDrillKitSuccess": 0.4000000059604645, // Base chance to succeed with hand drill fire kit if no hand drill kit perks active
         "EnableAnalytics": 1, // Turns on/off the analytics dumps
         "EnableDatabaseCache": 1, // Don't touch this - this is for internal testing. Won't break anything but recommended to leave on unless your server has 100+ players coming and going in a session and you run into RAM problems
+        "ShareExpRange": 0, // This is how many meters to share EXP amongst nearby players (apprenticeship EXP gain)
+        "ShareExpMulti": 0.5, // This is the % multiplier of shared EXP (0.5 = 50% EXP rate shared to nearby players)
         "I_AM_USING_MAPLINK": 0 // Turn this on if you're using ZenMapLink - compatibility PBOs are included in ZenMapLink's folder
     },
     "SharedConfig": {
