@@ -6,10 +6,9 @@ This mod adds climbable ladders to the game.
 
 They're intended to be placed using a tool like [DayZ-Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=2250764298) when building custom areas.
 
-Currently, there is only one small wooden ladder.
-
-But I will add more if required, and it offers a good example template for `.p3d` ladder config if you need to build your own ladder.
-
 # Ladder Classnames:
 
 `Land_ZenLadder_SmallWood`
+`ZenLadder_1`
+`ZenLadder_2`
+`ZenLadder_3`
