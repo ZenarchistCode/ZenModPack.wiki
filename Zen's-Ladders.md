@@ -8,7 +8,9 @@ They're intended to be placed using a tool like [DayZ-Editor](https://steamcommu
 
 # Ladder Classnames:
 
-`Land_ZenLadder_SmallWood`
-`ZenLadder_1`
-`ZenLadder_2`
-`ZenLadder_3`
+```
+Land_ZenLadder_SmallWood
+ZenLadder_1
+ZenLadder_2
+ZenLadder_3
+```
