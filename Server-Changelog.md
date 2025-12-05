@@ -27,6 +27,7 @@
   * Your character will still cry or giggle like a school girl if you get too depressed
 * Reduced chance of getting useful items (guts/bones/rags/etc) from skinning zombies by 90%
 * Reduced rate of sepsis (blood poisoning) accumulation speed by 90% to give more time to find meds
+  * Also moved sepsis cure spawns to exclusively medical zones instead of medical + military
 * The blood bear quest now guarantees a Blood Bear will spawn in the area
   * You will get a notification saying a blood bear is nearby when within ~200m
   * If the blood bear does not spawn for any reason, you'll get an error message notifying you
