@@ -2,7 +2,7 @@
 
 5th December 2025:
 * Wiped server for 1.28 hotfix and implemented a bunch of backend features which required a wipe
-* Added building comfort mod (being indoors will raise your heat * seek shelter during snowstorms!)
+* Added building comfort mod (being indoors will raise your heat; seek shelter during snowstorms!)
 * Added RaG Immersive Vehicles
   * Cars now require motor oil to be maintained
   * Cars now require wheels to be LOCKED with a lugwrench or they'll fall off!
