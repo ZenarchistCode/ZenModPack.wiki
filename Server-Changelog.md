@@ -4,9 +4,11 @@
 * Wiped server for 1.28 hotfix and implemented a bunch of backend features which required a wipe
 * Added building comfort mod (being indoors will raise your heat; seek shelter during snowstorms!)
 * Added RaG Immersive Vehicles
-  * Cars now require motor oil to be maintained
+  * Cars now require motor oil to be maintained (they have an oil light on the HUD)
+    * Just look at the engine with oil in your hands to refill oil
+    * Loot an oil dipstick to check oil levels (red light will come on when low anyway)
   * Cars now require wheels to be LOCKED with a lugwrench or they'll fall off!
-  * Cars now require a jack to lift them before tires can be removed
+  * Cars now require a jack to lift them before tires can be removed (industrial spawns)
   * Cars now have functional heaters in them (only if all doors and trunk are closed)
   * Cars now have interior lights when any door is opened
 * Added ladders all over the place to get to typically unreachable areas
