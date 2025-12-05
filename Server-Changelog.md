@@ -1,5 +1,35 @@
 # Changelog For HardcoreDayZ.com Server
 
+5th December 2025:
+* Wiped server for 1.28 hotfix and implemented a bunch of backend features which required a wipe
+* Added building comfort mod (being indoors will raise your heat * seek shelter during snowstorms!)
+* Added RaG Immersive Vehicles
+  * Cars now require motor oil to be maintained
+  * Cars now require wheels to be LOCKED with a lugwrench or they'll fall off!
+  * Cars now require a jack to lift them before tires can be removed
+  * Cars now have functional heaters in them (only if all doors and trunk are closed)
+  * Cars now have interior lights when any door is opened
+* Added ladders all over the place to get to typically unreachable areas
+* Added casino back to Sanctuary (blackjack and other games of chance)
+* Fixed P2P traders not working at gas stations on Livonia
+* Fixed my custom street lights not working at night time
+* Fixed compass not being attachable to vehicle dashboards & added it to motorbike
+* Fixed object removal code to use DabsFramework's object remover (way more reliable)
+  * You can now only remove objects (tree stumps/rocks/bushes/etc) within your Territory radius
+* Changed mind status to never regenerate without consuming a mind-boosting item (antidepressant, hot food etc)
+* Speaking in-game to other players who are alive and conscious will also increase your mental health stat now
+* Critical mental state (red mind icon) now affects action speed instead of performing random emotes
+  * Red flashing mental health = all actions take 3x as long
+  * Red mental health = all actions take 2x as long
+  * Yellow mental health = all actions take 1.25x as long
+  * Your character will still cry or giggle like a school girl if you get too depressed
+* Reduced chance of getting useful items (guts/bones/rags/etc) from skinning zombies by 90%
+* The blood bear quest now guarantees a Blood Bear will spawn in the area
+  * You will get a notification saying a blood bear is nearby when within ~200m
+  * If the blood bear does not spawn for any reason, you'll get an error message notifying you
+
+***
+
 28th November 2025:
 * Added Name management mod to manage in-game names from in-game instead of Steam launcher
 * Added InediaAI mod to temporarily stress test it, may remove it if server performance struggles
