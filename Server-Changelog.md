@@ -31,6 +31,7 @@
 * The blood bear quest now guarantees a Blood Bear will spawn in the area
   * You will get a notification saying a blood bear is nearby when within ~200m
   * If the blood bear does not spawn for any reason, you'll get an error message notifying you
+* You can now only sell an item to the NPC traders ~1.5 hours after it is first picked up by a player
 
 ***
 
