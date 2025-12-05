@@ -7,7 +7,7 @@
   * Cars now require motor oil to be maintained (they have an oil light on the HUD)
     * Just look at the engine with oil in your hands to refill oil
     * Loot an oil dipstick to check oil levels (red light will come on when low anyway)
-  * Cars now require wheels to be LOCKED with a lugwrench or they'll fall off!
+  * Cars now require wheels to be LOCKED with a lugwrench or they'll fall off while driving!
   * Cars now require a jack to lift them before tires can be removed (industrial spawns)
   * Cars now have functional heaters in them (only if all doors and trunk are closed)
   * Cars now have interior lights when any door is opened
