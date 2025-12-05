@@ -18,7 +18,7 @@
 * Fixed compass not being attachable to vehicle dashboards & added it to motorbike
 * Fixed object removal code to use DabsFramework's object remover (way more reliable)
   * You can now only remove objects (tree stumps/rocks/bushes/etc) within your Territory radius
-* Changed mind status to never regenerate without consuming a mind-boosting item (antidepressant, hot food etc)
+* Changed mind status to never regenerate without consuming a mind-boosting item (antidepressant, cigarettes etc)
 * Speaking in-game to other players who are alive and conscious will also increase your mental health stat now
 * Critical mental state (red mind icon) now affects action speed instead of performing random emotes
   * Red flashing mental health = all actions take 3x as long
