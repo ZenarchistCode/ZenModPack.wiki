@@ -1,5 +1,34 @@
 # Changelog For HardcoreDayZ.com Server
 
+9th December 2025:
+* Added a Discord server: discord.hardcoredayz.com
+  * This is just for important announcements and for finding friends
+  * You can flag yourself with the @Looking For Group role in the #lfg channel
+  * If you're looking for a group, join the Discord and PM anyone with the @Looking For Group role
+* Changed to Late Winter
+  * This month will be a fast season cycle (~5 days per season)
+  * I want Christmas to be Deep Winter, but don't want to leave winter on all month
+* Fixed random objects despawning for no reason (sorry guys I know that one is the worst bug of all)
+* Fixed spraypaint crashing the server *(I THINK)* * no crashes in testing at least, but:
+  * Please open a new ticket on GitHub if painting an item crashes the game or server and let me know:
+  * What spraycan color you used
+  * What item you used it on
+  * If the item you used it on had any attachments or items inside of it
+* Fixed several animal types not spawning during deep Winter (eg. wolves)
+  * Turned up wolf spawns during deep winter * packs are a little bigger
+* Fixed Expansion items and vehicles not spawning with attachments
+* Fixed Expansion quest items losing their quest ID when map traveling
+  * This means you can now travel between maps while delivery quests are active without breaking the quest
+* Fixed "Building Heat Source" being visible as an action target
+* Fixed not being able to disinfect filled syringes
+* Fixed skinning rats and squirrels giving Crafting EXP instead of Hunting
+* Increased engine oil spawns significantly on both maps
+* Eating warm food will now increase your mind stat
+* Eating cat food and dog food will now decrease your mind stat
+* Disabled InediaInfectedAI's zombie jumping feature as it's buggy AF
+
+***
+
 5th December 2025:
 * Wiped server for 1.28 hotfix and implemented a bunch of backend features which required a wipe
 * Added building comfort mod (being indoors will raise your heat; seek shelter during snowstorms!)
