@@ -11,9 +11,9 @@
 * Fixed random objects despawning for no reason (sorry guys I know that one is the worst bug of all)
 * Fixed spraypaint crashing the server *(I THINK)* - no crashes in testing at least, but:
   * Please open a new ticket on GitHub if painting an item crashes the game or server and let me know:
-  * What spraycan color you used
-  * What item you used it on
-  * If the item you used it on had any attachments or items inside of it
+    * What spraycan color you used
+    * What item you used it on
+    * If the item you used it on had any attachments or items inside of it
 * Fixed several animal types not spawning during winter (eg. wolves)
   * Turned up wolf spawns during winter - packs are a little bigger
 * Fixed Expansion items and vehicles not spawning with attachments
