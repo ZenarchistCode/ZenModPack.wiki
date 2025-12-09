@@ -14,8 +14,8 @@
   * What spraycan color you used
   * What item you used it on
   * If the item you used it on had any attachments or items inside of it
-* Fixed several animal types not spawning during Winter (eg. wolves)
-  * Turned up wolf spawns during deep winter - packs are a little bigger
+* Fixed several animal types not spawning during winter (eg. wolves)
+  * Turned up wolf spawns during winter - packs are a little bigger
 * Fixed Expansion items and vehicles not spawning with attachments
 * Fixed Expansion quest items losing their quest ID when map traveling
   * This means you can now travel between maps while delivery quests are active without breaking the quest
