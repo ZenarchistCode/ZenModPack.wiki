@@ -19,6 +19,7 @@
 * Fixed Expansion items and vehicles not spawning with attachments
 * Fixed Expansion quest items losing their quest ID when map traveling
   * This means you can now travel between maps while delivery quests are active without breaking the quest
+* Fixed Chernarus intro quest cancelling when you logout (^ or map travel with radio in cargo)
 * Fixed "Building Heat Source" being visible as an action target
 * Fixed not being able to disinfect filled syringes
 * Fixed skinning rats and squirrels giving Crafting EXP instead of Hunting
