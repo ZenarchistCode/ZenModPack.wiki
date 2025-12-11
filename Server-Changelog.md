@@ -11,10 +11,10 @@
 * Changed Jacket zombies to be very slow and strong, and NBC zombies are now tougher
 * Feeding your dog now increases your mental health stat
 * Reduced dog growl sound frequency significantly and removed crappy barking sounds
-* Reduced dexamphetamine effect duration from 10 minutes to 5 minutes, was a bit OP
-  * They also now have a delayed fuse - they take 5 minutes to kick in after eating, so plan ahead!
 * Reduced cigarette pack quantity spawn on zombies from full 20 to 2-10 per pack
 * Reduced cigarette antidepressant level to a level 1 effect instead of level 3
+* Reduced dexamphetamine effect duration from 10 minutes to 5 minutes, was a bit OP
+  * They also now have a delayed fuse - they take 5 minutes to kick in after eating, so plan ahead!
 * Smoking a full cigarette will now reduce your stamina recovery by 50% for 15 minutes
   * This effect stacks per cigarette: so chain-smokers, beware!
   * You might also cough randomly for a while if you've smoked too much
