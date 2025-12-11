@@ -1,5 +1,25 @@
 # Changelog For HardcoreDayZ.com Server
 
+11th December 2025:
+* Fixed fishing action breaking player and freezing actions/inventory
+* Fixed several modded optics not being repairable with electric repair kit
+* Fixed M key opening the Map way after it should if hands were full/driving/etc
+* Fixed not being able to place certain items in auto-generated no-build-zones
+* Fixed zombies sometimes spawning items with weird decimal quantities
+* Added static tire racks & car workbenches in various locations to spawn car parts
+* Increased medicine item spawns on medical zombies (doctors, paramedics, nurses)
+* Changed Jacket zombies to be very slow and strong, and NBC zombies are now tougher
+* Feeding your dog now increases your mental health stat
+* Reduced dog growl sound frequency significantly and removed crappy barking sounds
+* Reduced dexamphetamine effect duration from 10 minutes to 5 minutes, was a bit OP
+* Reduced cigarette pack quantity spawn on zombies from full 20 to 2-10 per pack
+* Reduced cigarette antidepressant level to a level 1 effect instead of level 3
+* Smoking a full cigarette will now reduce your stamina recovery by 50% for 15 minutes
+  * This effect stacks per cigarette: so chain-smokers, beware!
+  * You might also cough randomly for a while if you've smoked too much
+
+***
+
 9th December 2025:
 * Added a Discord server: discord.hardcoredayz.com
   * This is just for important announcements and for finding friends
