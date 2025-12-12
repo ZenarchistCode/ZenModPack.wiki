@@ -5,7 +5,7 @@
 * Inedia's settings don't seem to work for some features - so I have used script code to:
   * Force disable zombie jumping behaviour
   * Force disable any zombie behaviour which *might* cause them to hit players without animation sync
-  * I'm aware zombies are annoying as fuck - working on it - want them to be hard, but not feel bugged.
+  * I'm aware zombies are annoying as fuck at times - working on it - want them to be hard, but not feel bugged.
 * Tweaked some Terje Medicine features:
   * Reduced "pain" visual effect intensity by 50%
   * Reduced time for minor wounds to heal when bandaged from 1 hour to 30 minutes
