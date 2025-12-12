@@ -1,5 +1,36 @@
 # Changelog For HardcoreDayZ.com Server
 
+12th December 2025:
+* Enabled Christmas Quest: find the Santa zombies and kill them. This quest can be repeated DAILY!
+* Inedia's settings don't seem to work for some features - so I have used script code to:
+  * Force disable zombie jumping behaviour
+  * Force disable any zombie behaviour which *might* cause them to hit players without animation sync
+  * I'm aware zombies are annoying as fuck - working on it - want them to be hard, but not feel bugged.
+* Tweaked some Terje Medicine features:
+  * Reduced "pain" visual effect intensity by 50%
+  * Reduced time for minor wounds to heal when bandaged from 1 hour to 30 minutes
+  * Increased time it takes from a clean bandage to go from clean to dirty from 5 mins to 10 mins
+  * These new settings mean you should only have to change a dirty bandage ~2-3 times before it heals
+  * I also removed health loss from "dirty" bandages - but you will still leak blood, and potentially get sepsis
+  * You can use surgery kits to speed this whole process up - but beware, a major wound with no surgery kit = way worse!
+* Added swords to backpack tool slot (for the modded ninjato swords only their sheaths can go on the backpack)
+* Added Boomlay paintings and plants back in for home decorators (and they're worth selling at the Sanctuary tool trader)
+* Added the ability to move holograms around in all directions based on holding a key while scrolling the mouse
+  * To move the hologram forwards/backwards hold left CTRL
+  * To move the hologram up/down hold left ALT
+  * To move the hologram left/right hold both left CTRL and left ALT
+  * You can rebind these keys in the keybinds menu under ZEN
+  * You have to hold the key for a second before it will work
+  * This is useful for placing notes, paintings, and objects which may clip inside of walls when placing them
+* Made the new Christmas baseball bat craftable by combining Christmas Lights with a Baseball Bat
+  * The "Festive Baseball Bat" has a 70% chance to one-tap kill zombies from ANY hit you land on them
+  * It can also open any food canned item without spilling any of the contents
+  * After the Christmas event is over these will no longer be craftable and they can't be repaired - so stock up!
+* Reduced the chance to cough after smoking more than one cig in a short time window from 10% to 5% per 10 seconds
+* Fixed sleeping not increasing mind stat
+
+***
+
 11th December 2025:
 * Fixed fishing action breaking player and freezing actions/inventory
 * Fixed several modded optics not being repairable with electric repair kit
