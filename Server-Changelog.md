@@ -27,6 +27,7 @@
   * It can also open any food canned item without spilling any of the contents
   * After the Christmas event is over these will no longer be craftable and they can't be repaired - so stock up!
 * Reduced the chance to cough after smoking more than one cig in a short time window from 10% to 5% per 10 seconds
+* Temporarily disabled painting mod as it still causes server crashes with some items - will fix when I can
 * Fixed sleeping not increasing mind stat
 
 ***
