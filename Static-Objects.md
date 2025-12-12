@@ -2,11 +2,15 @@
 
 This modpack includes a bunch of static objects for placement with DayZ Editor or other admin tools.
 
-Here is a list of items, updated 14th July 2024:
+Here is a list of items, updated 12th December 2025:
 
 ```
 // Ice sheet for covering lakes and ponds on winter maps
 Land_IceSheet 
+
+// Static car workbenches & tire racks which spawn attachments
+Zen_CarWorkbench_Static
+Zen_TireRack_Static
 
 // Some treehouses and climbable ladders
 Land_ZenTreeHouse_Ladder
