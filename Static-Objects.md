@@ -54,4 +54,3 @@ class Zen_Decal_Mural_Repent: Zen_Decal_Mural_Base
 	hiddenSelectionsTextures[]={"your_mod_folder/your_texture.paa"};
 };
 ```
-```
