@@ -9,7 +9,7 @@
 * Tweaked some Terje Medicine features:
   * Reduced "pain" visual effect intensity by 50%
   * Reduced time for minor wounds to heal when bandaged from 1 hour to 30 minutes
-  * Increased time it takes from a clean bandage to go from clean to dirty from 5 mins to 10 mins
+  * Increased time it takes for a clean bandage to go from clean to dirty from 5 mins to 10 mins
   * These new settings mean you should only have to change/clean a dirty bandage ~2-3 times before it heals
   * I also removed health loss from "dirty" bandages - but you will still leak blood, and potentially get sepsis
   * You can use surgery kits to speed this whole process up - but beware, a major wound with no surgery kit = way worse!
