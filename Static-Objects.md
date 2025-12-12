@@ -8,10 +8,13 @@ Here is a list of items, updated 14th July 2024:
 // Ice sheet for covering lakes and ponds on winter maps
 Land_IceSheet 
 
-// Some treehouses and a climbable ladder
+// Some treehouses and climbable ladders
 Land_ZenTreeHouse_Ladder
 Land_ZenTreeHouse_Bare
 Land_ZenLadder_SmallWood
+ZenLadder_1
+ZenLadder_2
+ZenLadder_3
 
 // A bunch of static sleeping bags
 ZenSleepingBagStatic_Black 
