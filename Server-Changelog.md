@@ -12,7 +12,7 @@
   * This is designed to prevent people stealing other people's stashes once they know where they spawn
   * So if you find a photo which was already read by someone else, now it will say "I can't read the text"
 * Fixed Terje's mind stat icon breaking client-side sync when respawning as a fresh character
-* Removing stones & dead tree clutter will now remove it for 90 days instead of 30 days
+* Destroying stones & dead tree clutter near base territories will now remove it for 90 days instead of 30 days
 * Temporarily removed dog slot icons except for mouth until I can find time to fix attachment despawn issue
 * Aware of some loot spawn issues on Chernarus - I think it's fixed but takes a while to update loot
 
