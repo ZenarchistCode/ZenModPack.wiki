@@ -2,7 +2,7 @@
 
 15th December 2025:
 * Added craftable Christmas tree: use Christmas Lights on a Wooden Log to make a placeable kit
-  * Here's a video on how it works: https://steamcommunity.com/sharedfiles/filedetails/?id=3624304171
+  * Here's a video on how it works: https://www.youtube.com/watch?v=z9smN0nmlBE
 * Added armband attachment slot to MMG gear lockers and stands
 * Added motorbike wheels, Tractor wheels and Bus wheels to tire rack slots
 * BBP gates/doors/etc will now auto-close on server restarts if left open
