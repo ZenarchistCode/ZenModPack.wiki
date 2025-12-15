@@ -9,7 +9,7 @@
 * Changed Christmas Quest rewards as gifts spawned by scripts only have glowsticks inside (whoops - unintentional troll)
 * Fixed casino chips requiring 1.5 hour cooldown to sell to trader for cash
 * Fixed treasure photos not displaying "I can't read this" text for photos you can't dig
-  * Only the person who initially read the photo will spawn the stash when they get within a ~10 meters of it
+  * Only the person who initially read the photo will spawn the stash when they get within ~10 meters of it
   * This is designed to prevent people stealing other people's stashes once they know where they spawn
   * So if you find a photo which was already read by someone else, now it will say "I can't read the text"
 * Fixed Terje's mind stat icon breaking client-side sync when respawning as a fresh character
