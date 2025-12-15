@@ -5,7 +5,7 @@
 * Added armband attachment slot to MMG gear lockers and stands
 * Added motorbike wheels, Tractor wheels and Bus wheels to tire rack slots
 * BBP gates/doors/etc will now auto-close on server restarts if left open
-* Changed Christmas Quest rewards as gifts spawned by scripts only have glowsticks inside
+* Changed Christmas Quest rewards as gifts spawned by scripts only have glowsticks inside (whoops - unintentional troll)
 * Fixed casino chips requiring 1.5 hour cooldown to sell to trader for cash
 * Fixed treasure photos not displaying "I can't read this" text for photos you can't dig
   * Only the person who initially read the photo will spawn the stash when they get within a ~10 meters of it
