@@ -1,5 +1,23 @@
 # Changelog For HardcoreDayZ.com Server
 
+15th December 2025:
+* Added craftable Christmas tree: use Christmas Lights on a Wooden Log to make a placeable kit
+* Added armband attachment slot to MMG gear lockers and stands
+* Added motorbike wheels, Tractor wheels and Bus wheels to tire rack slots
+* BBP gates/doors/etc will now auto-close on server restarts if left open
+* Changed Christmas Quest rewards as gifts spawned by scripts only have glowsticks inside
+* Fixed casino chips requiring 1.5 hour cooldown to sell to trader for cash
+* Fixed treasure photos not displaying "I can't read this" text for photos you can't dig
+  * Only the person who initially read the photo will spawn the stash when they get within a ~10 meters of it
+  * This is designed to prevent people stealing other people's stashes once they know where they spawn
+  * So if you find a photo which was already read by someone else, now it will say "I can't read the text"
+* Fixed Terje's mind stat icon breaking client-side sync when respawning as a fresh character
+* Removing stones & dead tree clutter will now remove it for 90 days instead of 30 days
+* Temporarily removed dog slot icons except for mouth until I can find time to fix attachment despawn issue
+* Aware of some loot spawn issues on Chernarus - I think it's fixed but takes a while to update loot
+
+***
+
 12th December 2025:
 * Enabled Christmas Quest: find the Santa zombies and kill them. This quest can be repeated DAILY!
 * Inedia's settings don't seem to work for some features - so I have used script code to:
