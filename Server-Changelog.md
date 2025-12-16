@@ -1,5 +1,22 @@
 # Changelog For HardcoreDayZ.com Server
 
+16th December 2025:
+* Added invisible dynamic zones fix by this mod author: https://steamcommunity.com/sharedfiles/filedetails/?id=3620439008
+* Fixed barrels getting stuck in non-interactable state on covered trucks
+* Fixed swiss knife Screwdriver and Sewing Kit modes not allowing their expected actions
+* Fixed player getting stuck in unmoveable state when logging in on boats (I think)
+* Fixed dog kill stats and name not persisting when travelling between maps
+  * Still working on the disappearing inventory bugs - attachments remain hidden for now sorry
+* Fixed radio cassettes staying in Boomboxes when traveling between maps with radio playing 
+* You can smoke 2 cigarettes now before coughing/stamina reduction starts
+  * Stamina reduction is now only reduced by 25% instead of 50% (if you're coughing)
+  * Chance to cough has been reduced a lot to be less annoying
+* Marijuana joints can now be un-rolled with any sharp item, giving paper + cannabis back
+* Changed giftboxes to last for 1 week, so you can leave gifts under your tree which won't despawn too quick
+* We will transition into early winter tomorrow sometime before I go on a trip - full winter may come around Christmas depending on my internet availability
+
+***
+
 15th December 2025:
 * Added craftable Christmas tree: use Christmas Lights on a Wooden Log to make a placeable kit
   * Here's a video on how it works: https://www.youtube.com/watch?v=z9smN0nmlBE
