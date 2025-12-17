@@ -8,4 +8,4 @@ CTRL + Mouse Wheel = forwards/backwards
 ALT + Mouse Wheel = up/down
 CTRL + ALT + Mouse Wheel = left/right
 
-It is enabled by default in the modpack settings - to disable it set `ZenHologramControls: 0`
+It is enabled by default in the modpack settings - to disable it set `ZenHologramControls: 0` in `\profiles\Zenarchist\Utilities\ZenModPackConfig.json`
