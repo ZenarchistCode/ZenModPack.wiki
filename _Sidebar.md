@@ -33,6 +33,7 @@ Mods which affect game mechanics:
 * [Ear Plugs](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Ear-Plugs)
 * [Fire Fuel](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Fire-Fuel)
 * [Firewood Piles](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Firewood-Piles)
+* [Hologram Controls](https://github.com/ZenarchistCode/ZenModPack/wiki/Zens-Hologram-Controls)
 * [Immersive Chat HUD](https://github.com/ZenarchistCode/ZenModPack/wiki/Immersive-Chat-HUD)
 * [Immersive Login](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Immersive-Login)
 * [Inventory Animation](https://github.com/ZenarchistCode/ZenModPack/wiki/Inventory-Animation)
