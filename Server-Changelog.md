@@ -1,5 +1,16 @@
 # Changelog For HardcoreDayZ.com Server
 
+17th December 2025:
+* Killing dogs now has a negative effect on your mental health stat
+* Fixed typo on crafting workbench greenhouse kit recipe
+* You can only un-roll joints which have not been smoked at all
+* You can now repair maps up to WORN by using them on each other (repairs the one in hands by "absorbing" health)
+* Added notification to inform player of car jack requirement when attempting to remove tires from cars
+* NBC zombies can now cause chemical poisoning if they hit you while any body part is unprotected by NBC gear
+* Switched to early winter
+
+***
+
 16th December 2025:
 * Added invisible dynamic zones fix by this mod author: https://steamcommunity.com/sharedfiles/filedetails/?id=3620439008
 * Fixed barrels getting stuck in non-interactable state on covered trucks
