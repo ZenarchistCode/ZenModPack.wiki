@@ -7,7 +7,6 @@
   * ^ Let me know if these don't work and I'll handle it manually
   * Allow you to donate $50+ to create a custom faction
   * Factions can be solo players too
-  * Only use this donate method if you want custom textured gear
 * Fixed car race (Grand Prix) quest not saving player records
 * Fixed paintings not being sellable at Sanctuary tool trader
 * Fixed worms spawning on zombies with weird decimal quantities
