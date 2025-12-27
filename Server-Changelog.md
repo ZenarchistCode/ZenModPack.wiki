@@ -13,7 +13,7 @@
 * Fixed Silver Bars requiring a 1+ hour cooldown to sell/exchange
 * Christmas baseball bats and trees are now only craftable during December
 * Increased Santa zombie spawns for the next couple of days for questers
-  * Removed Christmas items & gifts from spawn table
+  * Removed Christmas items & gifts from world loot spawn table
 * Tentatively re-enabled painting mod - but the item must be empty to paint it
   * Annoying I know: the 1.28 hotfix introduced a weird server crash bug whenever I try to copy an old item's inventory cargo into a new item's inventory so until I figure out why this new server crash happens this is the only way to enable painting I think
   * PLEASE TELL ME IF ATTEMPTING TO PAINT ANYTHING CRASHES THE SERVER AGAIN! This temporary no-cargo fix may not work - it's just a guess on my part.
