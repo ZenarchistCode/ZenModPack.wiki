@@ -11,6 +11,7 @@
 * Fixed worms spawning on zombies with decimal quantities (I think - untested - let me know if you see any decimal worms)
 * Fixed Head Hunter quest not accepting Polar Bear head trophies
 * Fixed Silver Bars requiring a 1+ hour cooldown to sell/exchange
+* Added some more AI mission variety to Livonia AI radio missions
 * Christmas baseball bats and trees are now only craftable during December
 * Increased Santa zombie spawns for the next couple of days for questers
   * Removed Christmas clothes & gifts from world loot spawn table
