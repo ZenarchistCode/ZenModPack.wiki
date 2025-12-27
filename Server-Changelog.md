@@ -14,7 +14,7 @@
 * Christmas baseball bats and trees are now only craftable during December
 * Increased Santa zombie spawns for the next couple of days for questers
   * Removed Christmas clothes & gifts from world loot spawn table
-* Tentatively re-enabled painting mod - but the item must be empty to paint it
+* Tentatively re-enabled painting mod - but the item must be empty of cargo to paint it
   * Annoying I know: the 1.28 hotfix introduced a weird server crash bug whenever I try to copy an old item's inventory cargo into a new item's inventory so until I figure out why this new server crash happens this is the only way to enable painting I think
   * PLEASE TELL ME IF ATTEMPTING TO PAINT ANYTHING CRASHES THE SERVER AGAIN! This temporary no-cargo fix may not work - it's just a guess on my part.
 * BBP gates/doors/windows etc will now auto-lock their codelocks on restarts (they already auto-closed, but they did not auto-lock if their codelock was left in the "unlock" state which allows freely opening/closing without putting codes in)
