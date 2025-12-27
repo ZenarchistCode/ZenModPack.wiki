@@ -4,6 +4,7 @@
 * Donations via [donate.hardcoredayz.com](http://donate.hardcoredayz.com/) should now:
   * Give you an automatic Discord Donor role
   * Give you a novelty t-shirt in-game for donating
+  * ^ Let me know if these don't work and I'll handle it manually
   * Allow you to donate $50+ to create a custom faction
   * Factions can be solo players too
   * Only use this donate method if you want custom textured gear
