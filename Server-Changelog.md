@@ -1,7 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 27th December 2025:
-* Donations via donate.hardcoredayz.com should now:
+* Donations via [donate.hardcoredayz.com](http://donate.hardcoredayz.com/) should now:
   * Give you an automatic Discord Donor role
   * Give you a novelty t-shirt in-game for donating
   * Allow you to donate $50+ to create a custom faction
