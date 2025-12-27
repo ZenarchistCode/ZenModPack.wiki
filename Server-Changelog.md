@@ -1,5 +1,27 @@
 # Changelog For HardcoreDayZ.com Server
 
+27th December 2025:
+* Donations via donate.hardcoredayz.com should now:
+  * Give you an automatic Discord Donor role
+  * Give you a novelty t-shirt in-game for donating
+  * Allow you to donate $50+ to create a custom faction
+  * Factions can be solo players too
+  * Only use this donate method if you want custom textured gear
+* Fixed car race (Grand Prix) quest not saving player records
+* Fixed paintings not being sellable at Sanctuary tool trader
+* Fixed worms spawning on zombies with weird decimal quantities
+* Fixed Head Hunter quest not accepting Polar Bear head trophies
+* Fixed Silver Bars requiring a 1+ hour cooldown to sell/exchange
+* Christmas baseball bats and trees are now only craftable during December
+* Increased Santa zombie spawns for the next couple of days for questers
+  * Removed Christmas items & gifts from spawn table
+* Tentatively re-enabled painting mod - but the item must be empty to paint it
+  * Annoying I know: the 1.28 hotfix introduced a weird server crash bug whenever I try to copy an old item's inventory cargo into a new item's inventory so until I figure out why this new server crash happens this is the only way to enable painting I think
+  * PLEASE TELL ME IF ATTEMPTING TO PAINT ANYTHING CRASHES THE SERVER AGAIN! This temporary no-cargo fix may not work - it's just a guess on my part.
+* BBP gates/doors/windows etc will now auto-lock their codelocks on restarts (they already auto-closed, but they did not auto-lock if their codelock was left in the "unlock" state which allows freely opening/closing without putting codes in)
+
+***
+
 17th December 2025:
 * Killing dogs now has a negative effect on your mental health stat
 * Fixed typo on crafting workbench greenhouse kit recipe
