@@ -8,7 +8,7 @@
   * Allow you to donate $50+ to create a custom faction & skins (solo players can have factions too)
 * Fixed car race (Grand Prix) quest not saving player records
 * Fixed paintings not being sellable at Sanctuary tool trader
-* Fixed worms spawning on zombies with decimal quantities (I think - untested)
+* Fixed worms spawning on zombies with decimal quantities (I think - untested - let me know if you see any decimal worms)
 * Fixed Head Hunter quest not accepting Polar Bear head trophies
 * Fixed Silver Bars requiring a 1+ hour cooldown to sell/exchange
 * Christmas baseball bats and trees are now only craftable during December
