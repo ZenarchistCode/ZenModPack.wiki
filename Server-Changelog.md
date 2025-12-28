@@ -1,10 +1,10 @@
 # Changelog For HardcoreDayZ.com Server
 
 28th December 2025:
-* Fixed taser mags being empty when bought from trader or spawned on zeds/AI as loot
 * Fixed camo nets not having winter texture
+* Fixed taser mags being empty when bought from trader or spawned on zeds/AI as loot
 * Added a notification to inform you if your gun _might_ be bugged with a ghost bullet (vanilla issue)
-* Added craftable dog shed recipe for storing dog pets
+* Added craftable dog shed recipe for storing dog pets (check book in-game for recipe)
 * Added ice lakes back in to winter Livonia server (not as good as Chernarus's ice lakes - working on that)
 * Boomlay's workbench will now notify you if you don't have enough gas to craft a blowtorch recipe
 * Town PA systems will now retain their car batteries if you leave them attached over server restarts
