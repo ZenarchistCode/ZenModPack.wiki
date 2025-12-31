@@ -1,5 +1,14 @@
 # Changelog For HardcoreDayZ.com Server
 
+31st December 2025:
+* Fixed roofless UAZ variants not accepting vehicle attachments
+* Fixed unlootable loot spawning in some areas on Chernarus oil rig (should help disperse military loot)
+* Fixed several client-side script warnings and errors in our mods, should improve game stability
+* Added Terje medicine signs to all in-game hospitals for basic survival info
+* Buying cars will now automatically lock the wheels when car spawns
+
+***
+
 28th December 2025:
 * Fixed camo nets not having winter texture
 * Fixed taser mags being empty when bought from trader or spawned on zeds/AI as loot
