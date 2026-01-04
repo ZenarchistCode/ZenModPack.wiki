@@ -1,5 +1,28 @@
 # Changelog For HardcoreDayZ.com Server
 
+4th January 2026:
+* Friendly reminder that loot cycling is against the rules and I am working on ways to auto-detect it
+* Began reworking all our 100+ custom mods to use a core framework to improve server performance & stability
+  * This is an on-going process which will take a long time and may produce new bugs, but is worth the trouble
+* Fixed withdrawing group member vehicles from the virtual garage locking you out if you're not the last driver (I think)
+* Added an internal client error log sender which you can opt-in to for helping me fix bugs and improve the server
+  * Under Game settings you can turn "CRASH REPORTS" to Enabled
+  * Whenever you login to the server you will then automatically send your crash logs to me
+  * These client-side crash logs provide helpful info on what errors you experience during your play session
+  * It does not send any personal data - only stack trace errors to help me identify what code needs fixing
+* Added "LOG FILES DELETION" setting to Game settings (disabled by default)
+  * This setting will automatically delete any leftover game log files from past play sessions
+  * These files last forever otherwise and can accumulate quite a lot of hard drive space over time
+  * You can manually delete them if you prefer - type Windows + R then enter this: %localappdata%/DayZ
+  * These are the only files which should be deleted: *.log, *.rpt, *.mdmp
+* Made WatchGPS wearable on hippack slot, and armband attachable to hippack slot, so you can wear both
+  * Note: there is a bug where if you put it on the wrong slot it will not be visible on your character from your view
+  * I cannot do anything about this bug unfortunately - but other players can still see the item on your character
+* Temporarily disabled item lifetime restriction for selling freshly spawned items til I can fix bugs
+* Moved to Late Winter
+
+***
+
 31st December 2025:
 * Fixed roofless UAZ variants not accepting vehicle attachments
 * Fixed unlootable loot spawning in some areas on Chernarus oil rig (should help disperse military loot better)
