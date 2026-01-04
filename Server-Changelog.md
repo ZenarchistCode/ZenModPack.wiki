@@ -5,20 +5,21 @@
   * This is an on-going process which will take a long time and may produce new bugs, but is worth the trouble
 * Fixed withdrawing group member vehicles from the virtual garage locking you out if you're not the last driver (I think)
 * Added an internal client error log sender which you can opt-in to for helping me fix bugs and improve the server
-  * Under Game settings you can turn "ENABLE CRASH REPORTS" to Enabled
-  * Whenever you login to the server you will then automatically send your crash logs to me
+  * Under Game settings you can turn "ENABLE CRASH REPORTS" to Enabled (please do if you are willing to help me out)
+  * Whenever you login to the server with this enabled, you will then automatically send your crash logs to me
   * These client-side crash logs provide helpful info on what errors you experience during your play session
   * It does not send any personal data - only stack trace errors to help me identify what code needs fixing
+  * If you encounter any issues while logging in with it enabled you can re-disable it from the main menu settings
 * Added "LOG FILES DELETION" setting to Game settings (disabled by default)
   * This setting will automatically delete any leftover game log files from past play sessions
-  * These files last forever otherwise and can accumulate quite a lot of hard drive space over time
+  * These files last forever if you don't delete them and can accumulate a lot of hard drive space over time
   * You can manually delete them if you prefer - type Windows + R then enter this: %localappdata%/DayZ
   * These are the only files which should be deleted: *.log, *.rpt, *.mdmp
 * Made WatchGPS wearable on hippack slot, and armband attachable to hippack slot, so you can wear both
   * Note: there is a bug where if you put it on the wrong slot it will not be visible on your character from your view
   * I cannot do anything about this bug unfortunately - but other players can still see the item on your character
 * Temporarily disabled item lifetime restriction for selling freshly spawned items til I can fix bugs
-* Moved to Late Winter
+* Moved to Late Winter - and several other fixes and changes I probably forgot to mention. PS. Happy new year!
 
 ***
 
