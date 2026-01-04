@@ -13,7 +13,7 @@
 * Added "LOG FILES DELETION" setting to Game settings (disabled by default)
   * This setting will automatically delete any leftover game log files from past play sessions
   * These files last forever if you don't delete them and can accumulate a lot of hard drive space over time
-  * You can manually delete them if you prefer - type Windows + R then enter this: %localappdata%/DayZ
+  * You can manually delete them if you prefer - press Windows Key + R then enter this: %localappdata%/DayZ
   * These are the only files which should be deleted: *.log, *.rpt, *.mdmp
 * Made WatchGPS wearable on hippack slot, and armband attachable to hippack slot, so you can wear both
   * Note: there is a bug where if you put it on the wrong slot it will not be visible on your character from your view
