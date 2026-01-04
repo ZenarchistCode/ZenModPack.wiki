@@ -1,7 +1,6 @@
 # Changelog For HardcoreDayZ.com Server
 
 4th January 2026:
-* Friendly reminder that loot cycling is against the rules and I am working on ways to auto-detect it
 * Began reworking all our 100+ custom mods to use a core framework to improve server performance & stability
   * This is an on-going process which will take a long time and may produce new bugs, but is worth the trouble
 * Fixed withdrawing group member vehicles from the virtual garage locking you out if you're not the last driver (I think)
