@@ -5,7 +5,7 @@
   * This is an on-going process which will take a long time and may produce new bugs, but is worth the trouble
 * Fixed withdrawing group member vehicles from the virtual garage locking you out if you're not the last driver (I think)
 * Added an internal client error log sender which you can opt-in to for helping me fix bugs and improve the server
-  * Under Game settings you can turn "CRASH REPORTS" to Enabled
+  * Under Game settings you can turn "ENABLE CRASH REPORTS" to Enabled
   * Whenever you login to the server you will then automatically send your crash logs to me
   * These client-side crash logs provide helpful info on what errors you experience during your play session
   * It does not send any personal data - only stack trace errors to help me identify what code needs fixing
