@@ -3,6 +3,7 @@
 5th January 2025:
 * Fixed car workbenches being the wrong way around and not accepting some attachments
 * Converted some more code to use our core framework - still work-in-progress
+* Fixed several minor bugs and prevented being able to place invisible holograms (which deletes your item)
 
 ***
 
