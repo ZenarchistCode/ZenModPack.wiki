@@ -1,5 +1,11 @@
 # Changelog For HardcoreDayZ.com Server
 
+5th January 2025:
+* Fixed car workbenches being the wrong way around and not accepting some attachments
+* Converted some more code to use our core framework - still work-in-progress
+
+***
+
 4th January 2026:
 * Began reworking all our 100+ custom mods to use a core framework to improve server performance & stability
   * This is an on-going process which will take a long time and may produce new bugs, but is worth the trouble
