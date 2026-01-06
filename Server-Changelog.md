@@ -1,5 +1,12 @@
 # Changelog For HardcoreDayZ.com Server
 
+6th January 2025:
+* Removed Christmas stuff
+* Fixed logging in on water causing you to not be able to move
+* Reworked some more core mods to use our new framework - may be bugs, I'm trying to take this process slow
+
+***
+
 5th January 2025:
 * Fixed car workbenches being the wrong way around and not accepting some attachments
 * Converted some more code to use our core framework - still work-in-progress
