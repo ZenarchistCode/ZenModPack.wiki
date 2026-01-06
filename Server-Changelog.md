@@ -3,7 +3,7 @@
 6th January 2025:
 * Removed Christmas stuff
 * Fixed logging in on water causing you to not be able to move
-* Reworked some more core mods to use our new framework - may be bugs, I'm trying to take this process slow
+* Reworked some more core mods to use my new code framework - may be bugs, I'm trying to take this process slow
 
 ***
 
