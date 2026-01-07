@@ -12,7 +12,7 @@
   * If you have a radio on then Airdrop notifications will now say the nearest town instead of map coordinates
 * The overhaul continues... won't be any new content for a while as I work through optimizing the next 50+ mods
   * If you'd like to help me fix bugs quicker, please turn 'ENABLE CRASH REPORTS' on in your settings menu so I can see what errors you experience while playing.
-  * I was going to enable this feature by default but ChatGPT told me that's probably unethical and/or against the law so you've gotta opt-in voluntarily lol
+  * I was going to enable this feature by default but ChatGPT told me that's probably unethical and/or against the law so you've gotta opt-in voluntarily
   * Even though my crash report mod doesn't send personal info - sending file data off your PC to me still requires "consent", so I'm not a Digital Diddy
   * If you opt-in, the only data I receive is script error logs telling me the line of code which caused an error - ie. nerdy stuff to help me fix shit.
   * The data is only sent while you are loading in, and only error logs related to my servers, so it won't affect your gameplay whatsoever
