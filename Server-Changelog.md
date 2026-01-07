@@ -6,7 +6,7 @@
 * Fixed raid alarm not being buildable or dismantlable
 * Fixed milk bottles not giving any thirst or hunger nutrients (my apologies to any affected babies)
 * Fixed my custom fishing junk mod: you now have the rare chance to catch more variety of junk (eg. compass)
-* Increased C130J plane speed slightly
+* Increased C130J airdrop plane speed slightly
   * I want the plane to be somewhat trackable on foot by players who see it but also have realistic airspeed
   * Reminder that if you pay attention to the plane - red light = airdrop pending, green light = dropped
   * If you have a radio on, Airdrop notifications will now say the nearest town instead of map coordinates
