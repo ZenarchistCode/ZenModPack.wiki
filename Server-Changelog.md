@@ -3,7 +3,7 @@
 7th January 2025:
 * Made toy bears deployable and last one week for those who need a friend ;)
 * Optimized a bunch of our older mods using the new code framework (continuous WIP)
-* Fixed raid alarm not being buildable or dismantleable
+* Fixed raid alarm not being buildable or dismantlable
 * Fixed milk bottles not giving any thirst or hunger nutrients (my apologies to any affected babies)
 * Fixed my custom fishing junk mod: you now have the rare chance to catch more variety of junk (eg. compass)
 * Increased C130J plane speed slightly
