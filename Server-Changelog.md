@@ -15,7 +15,7 @@
   * I was going to enable this feature by default but ChatGPT told me that's probably unethical and/or against the law so you've gotta opt-in voluntarily lol
   * Even though my crash report mod doesn't send personal info - sending file data off your PC to me still requires "consent", so I'm not a Digital Diddy
   * If you opt-in, the only data I receive is script error logs telling me the line of code which caused an error - ie. nerdy stuff to help me fix shit.
-* Cheers guys - got a bit on this weekend but hoping to work through the rest of our mods fairly quickly now I have a groove on while I'm rewatching Silicon Valley
+* Cheers guys - got a bit on this week but hoping to work through the rest of our mods fairly quickly now I have a groove on while I'm rewatching Silicon Valley
 
 ***
 
