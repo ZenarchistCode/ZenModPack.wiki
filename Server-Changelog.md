@@ -1,5 +1,24 @@
 # Changelog For HardcoreDayZ.com Server
 
+7th January 2025:
+* Made toy bears deployable and last one week for those who need a friend ;)
+* Optimized a bunch of our older mods using the new code framework (continuous WIP)
+* Fixed raid alarm not being buildable or dismantleable
+* Fixed milk bottles not giving any thirst or hunger nutrients (my apologies to any affected babies)
+* Fixed my custom fishing junk mod: you now have the rare chance to catch more variety of junk (eg. compass)
+* Increased C130J plane speed slightly
+  * I want the plane to be somewhat trackable on foot by players who see it but also have realistic airspeed
+  * Reminder that if you pay attention to the plane - red light = airdrop pending, green light = dropped
+  * If you have a radio on, Airdrop notifications will now say the nearest town instead of map coordinates
+* The overhaul continues... won't be any new content for a while as I work through optimizing the next 50+ mods
+* If you'd like to help me fix bugs quicker, please turn 'ENABLE CRASH REPORTS' on in your settings menu so I can see what errors you experience while playing.
+  * I was going to enable this feature by default but ChatGPT told me that's probably unethical and/or against the law so you've gotta opt-in voluntarily lol
+  * Even though my crash report mod doesn't send personal info - sending file data off your PC to me still requires "consent", so I'm not a Digital Diddy
+  * If you opt-in, the only data I receive is script error logs telling me the line of code which caused an error - ie. nerdy stuff to help me fix shit.
+* Cheers guys - got a bit on this weekend but hoping to work through the rest of our mods fairly quickly now I have a groove on while I'm rewatching Silicon Valley
+
+***
+
 6th January 2025:
 * Removed Christmas stuff
 * Fixed logging in on water causing you to not be able to move
