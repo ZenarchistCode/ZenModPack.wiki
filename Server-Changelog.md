@@ -3,10 +3,10 @@
 8th January 2025:
 * Improved weapon engraving GUI and improved netsync code to make name sync better from server -> game clients
   * Engraved guns will now only track the kill stats of the player who engraved it (and I added longest shot)
-  * Unfortunately if you engraved your weapon it may be corrupted now and you might lose all your loaded bullets
-  * Friendly reminder if you weren't aware: using a knife on any gun will "engrave" it with your name & stats
+  * Unfortunately if you engraved your weapon it may be corrupted now and you might lose all your chambered bullets - sorry
+  * Friendly reminder if you weren't aware: using a knife on any gun will "engrave" it with your name & stats (ruins the knife!)
 * Fixed several client-side error messages and bad code - thanks everyone who has opted in to the crash reports! <3
-  * These client-side errors are not always critical, but cleaning them up will make the game run better for us all
+  * These client-side errors are not always critical, but some are, and cleaning them up will make the game run better for us all
   * Reminder: if you want to help me improve how the game runs turn on "CRASH REPORTER" in the game settings
 
 ***
