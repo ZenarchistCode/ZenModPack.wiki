@@ -61,7 +61,7 @@ Config file: `profiles/Zenarchist/ZenTerritoriesConfig.json`
             "AnyItem": 0 // Items NOT ON THE WHITELIST which cannot be deployed inside a territory YOU DO NOT belong to. Number is distance in meters from the territory - zero means within the default territory radius
         },
         "ActionBlacklist": {
-            "ActionLowerFlag": 0 // Actions/crafting recipes which cannot be performed inside a territory YOU DO NOT belong to. This is the classname of the action/recipe.
+            "ActionLowerFlag": 0 // Actions/crafting recipes which cannot be performed inside a territory YOU DO NOT belong to. This is the classname of the action/recipe. Number value is meters to search for territory flag - 0 = use default refresher radius
         }
     },
     "RequiresTerritoryBlacklist": {
@@ -69,7 +69,7 @@ Config file: `profiles/Zenarchist/ZenTerritoriesConfig.json`
         "BlockedActionText": "You require a territory to do that! Create a territory by using a combination lock on a fully built Territory Flag.",
         "ItemBlacklist": {}, // Items which can ONLY be deployed within a territory you belong to.
         "ActionBlacklist": {
-            "ActionRaiseFlag": 0 // Actions/crafting recipes which can ONLY be performed within a territory you belong to.
+            "ActionRaiseFlag": 0 // Actions/crafting recipes which can ONLY be performed within a territory you belong to. Number value is meters to search for territory flag - 0 = use default refresher radius
         }
     },
     "ItemWhitelist": [ // List of items which can be placed anywhere inside territories you don't belong to.
