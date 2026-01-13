@@ -1,5 +1,13 @@
 # Changelog For HardcoreDayZ.com Server
 
+13th January 2025:
+* Moved a heap of our core mods over to the new mod framework (still very many to go - FML)
+* Airdrop containers _should_ now drop all their contents on the ground at server restarts
+* Fixed airdrop satellite dishes not spawning on radio towers for calling drops with the circuitboard
+* Re-enabled group storage of vehicles (should be 1-car-per-person that can be stored)
+
+***
+
 8th January 2025:
 * Improved weapon engraving GUI and improved netsync code to make name sync better from server -> game clients
   * Engraved guns will now only track the kill stats of the player who engraved it (and I added longest shot)
