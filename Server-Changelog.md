@@ -1,6 +1,20 @@
 # Changelog For HardcoreDayZ.com Server
 
-13th January 2025:
+16th January 2026:
+* Added automatic mic-check to game settings menu to detect mic amplitude when speaking
+  * If this is enabled you'll be notified if your microphone is not transmitting audio
+  * To disable this feature set MIC CHECK to disabled in the game settings under ZENARCHIST category
+* Added vanilla first aid kit to wearable Canteen belt slot
+* Added experimental auto-stack code: picked up items should auto-add themselves to existing stacks
+  * You can turn this behaviour off in your game settings under the "AUTO-STACK ITEMS" setting
+  * It is enabled by default - check the ZENARCHIST Game Settings category to turn it off
+* Fixed skill EXP penalty not applying upon respawn - you now lose 5% skill EXP on respawns as intended
+* Players who kill other players will also lose 5% skill EXP to punish wanton KOS
+  * KOS is still allowed on the server but you'd better choose your targets wisely if you value your skill EXP!
+
+***
+
+13th January 2026:
 * Moved a heap of our core mods over to the new mod framework (still very many to go - FML)
 * Airdrop containers _should_ now drop all their contents on the ground at server restarts
 * Fixed airdrop satellite dishes not spawning on radio towers for calling drops with the circuitboard
@@ -8,7 +22,7 @@
 
 ***
 
-8th January 2025:
+8th January 2026:
 * Improved weapon engraving GUI and improved netsync code to make name sync better from server -> game clients
   * Engraved guns will now only track the kill stats of the player who engraved it (and I added longest shot)
   * Unfortunately if you engraved your weapon it may be corrupted now and you might lose all your chambered bullets - sorry
@@ -19,7 +33,7 @@
 
 ***
 
-7th January 2025:
+7th January 2026:
 * Made toy bears deployable and last one week for those who need a friend ;)
 * Optimized a bunch of our older mods using the new code framework (continuous WIP)
 * Fixed raid alarm not being buildable or dismantlable
@@ -39,14 +53,14 @@
 
 ***
 
-6th January 2025:
+6th January 2026:
 * Removed Christmas stuff
 * Fixed logging in on water causing you to not be able to move
 * Reworked some more core mods to use my new code framework - may be bugs, I'm trying to take this process slow
 
 ***
 
-5th January 2025:
+5th January 2026:
 * Fixed car workbenches being the wrong way around and not accepting some attachments
 * Converted some more code to use our core framework - still work-in-progress
 * Fixed several minor bugs and prevented being able to place invisible holograms (which deletes your item)
