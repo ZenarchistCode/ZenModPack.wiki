@@ -1,6 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 24th January 2026:
+* Switched to Early Winter season
 * Added the ability to use a BBP tape measure on any structure to list its raid health and required raid materials
   * This deals 10HP damage to the tape measure which has 100 max HP - so a pristine tape measure can be used 10x
 * Added written texture to notes & a bunch of different coloured Bic lighters for the stoners and cigarette smokers
