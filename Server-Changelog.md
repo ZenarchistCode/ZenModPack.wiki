@@ -1,5 +1,20 @@
 # Changelog For HardcoreDayZ.com Server
 
+24th January 2026:
+* Added the ability to use a BBP tape measure on any structure to list its raid health and required raid materials
+* Added written texture to notes & a bunch of different coloured Bic lighters for the stoners and cigarette smokers
+* Made car workbenches able to dismantle with items still attached (they'll drop to the floor)
+  * This will fix any workbenches which have unretrievable items on them
+* Reduced health and blood loss of bullet wounds significantly to give more time to treat multiple wounds
+* Fixed custom hip-bag slot not applying clothing heat benefits to players based on items worn in that slot
+* Fixed players being killed while uncon when they are kicked from server at restarts/mod updates/etc (I think)
+* Fixed water in flasks and empty whisky bottles not being purifiable with chlorine tabs
+* Re-enabled dog slots - but be aware that transferring maps may still cause items to disappear off the dog
+  * Don't store anything particularly valuable in the dog inventories if you travel between maps
+  * I'm working on a proper fix for the next update to hopefully get it working 100% with maplink
+
+***
+
 16th January 2026:
 * Added automatic mic-check to game settings menu to detect mic amplitude when speaking
   * If this is enabled you'll be notified if your microphone is not transmitting audio
