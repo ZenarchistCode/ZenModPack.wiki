@@ -4,15 +4,15 @@
 * Added the ability to use a BBP tape measure on any structure to list its raid health and required raid materials
   * This deals 10HP damage to the tape measure which has 100 max HP - so a pristine tape measure can be used 10x
 * Added written texture to notes & a bunch of different coloured Bic lighters for the stoners and cigarette smokers
-* Made car workbenches able to dismantle with items still attached (they'll drop to the floor)
+Made vehicle workbenches able to be dismantled with items still attached (they'll drop to the floor)
   * This will fix any workbenches which have unretrievable items stuck on them from my attachment slots rework
 * Reduced health and blood loss of bullet wounds significantly to give more time to treat multiple wounds
 * Fixed custom hip-bag slot not applying clothing heat benefits to players based on items worn in that slot
 * Fixed players being killed while uncon when they are kicked from server at restarts/mod updates/etc (I think)
 * Fixed water in flasks and empty whisky bottles not being purifiable with chlorine tabs
-* Re-enabled dog attachments - but be aware that transferring maps may still cause items to disappear off the dog
-  * Don't store anything particularly valuable in the dog inventories if you travel between maps
-  * I'm working on a proper fix for the next update to hopefully get it working 100% with maplink
+* Re-enabled dog attachments - but be aware that items can still randomly disappear off the dog as it's not fixed yet
+  * People keep asking for dog slots back so I'm re-enabling them while I still work on fixing the Dog mod author's code
+  * Don't store anything particularly valuable in the dog inventories, especially if you travel between maps via MapLink
 
 ***
 
