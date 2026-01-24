@@ -4,7 +4,7 @@
 * Added the ability to use a BBP tape measure on any structure to list its raid health and required raid materials
 * Added written texture to notes & a bunch of different coloured Bic lighters for the stoners and cigarette smokers
 * Made car workbenches able to dismantle with items still attached (they'll drop to the floor)
-  * This will fix any workbenches which have unretrievable items on them
+  * This will fix any workbenches which have unretrievable items stuck on them from my attachment slots rework weeks back
 * Reduced health and blood loss of bullet wounds significantly to give more time to treat multiple wounds
 * Fixed custom hip-bag slot not applying clothing heat benefits to players based on items worn in that slot
 * Fixed players being killed while uncon when they are kicked from server at restarts/mod updates/etc (I think)
