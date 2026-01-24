@@ -10,9 +10,9 @@
 * Fixed custom hip-bag slot not applying clothing heat benefits to players based on items worn in that slot
 * Fixed players being killed while uncon when they are kicked from server at restarts/mod updates/etc (I think)
 * Fixed water in flasks and empty whisky bottles not being purifiable with chlorine tabs
-* Re-enabled dog attachments - but be aware that items can still randomly disappear off the dog as it's not fixed yet
-  * People keep asking for dog slots back so I'm re-enabling them while I still work on fixing the Dog mod author's code
-  * Don't store anything particularly valuable in the dog inventories, especially if you travel between maps via MapLink
+* Re-enabled dog attachments - I _think_ I've fixed the disappearing items with MapLink, but not 100% sure yet
+  * People keep asking for dog slots back so I'm re-enabling them while I still work on fixing dogs with MapLink
+  * Never store anything particularly valuable in the dog inventories, especially if you travel between maps via MapLink
 
 ***
 
