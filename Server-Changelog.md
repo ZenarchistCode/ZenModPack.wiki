@@ -4,7 +4,7 @@
 * Added the ability to use a BBP tape measure on any structure to list its raid health and required raid materials
   * This deals 10HP damage to the tape measure which has 100 max HP - so a pristine tape measure can be used 10x
 * Added written texture to notes & a bunch of different coloured Bic lighters for the stoners and cigarette smokers
-Made vehicle workbenches able to be dismantled with items still attached (they'll drop to the floor)
+* Made vehicle workbenches able to be dismantled with items still attached (they'll drop to the floor)
   * This will fix any workbenches which have unretrievable items stuck on them from my attachment slots rework
 * Reduced health and blood loss of bullet wounds significantly to give more time to treat multiple wounds
 * Fixed custom hip-bag slot not applying clothing heat benefits to players based on items worn in that slot
