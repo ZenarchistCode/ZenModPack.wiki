@@ -2,6 +2,7 @@
 
 24th January 2026:
 * Added the ability to use a BBP tape measure on any structure to list its raid health and required raid materials
+  * This deals 10HP damage to the tape measure which has 100 max HP - so a pristine tape measure can be used for 10x checks
 * Added written texture to notes & a bunch of different coloured Bic lighters for the stoners and cigarette smokers
 * Made car workbenches able to dismantle with items still attached (they'll drop to the floor)
   * This will fix any workbenches which have unretrievable items stuck on them from my attachment slots rework
