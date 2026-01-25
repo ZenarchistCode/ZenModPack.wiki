@@ -8,7 +8,7 @@
   * Beds act like sleeping bags and keep you warm when sleeping
   * They also have reasonable storage slots
   * The paint tube can be used to change the fabric colour
-* Added ability to rip clothes into a rag with your bare hands (gives 1 damaged or ruined rag if no knife is used)
+* Added ability to rip clothes into a rag with your bare hands (gives 1 badly damaged or ruined rag if no knife is used)
 * Added ability to warm up & defrost some items with a blowtorch (eg. food/soda cans, flasks, jerrycans)
   * This will also damage the target item, so be careful not to ruin the item you're heating!
   * If you do this on meats/fruits/etc it will burn them after a while so don't try to cook with it
