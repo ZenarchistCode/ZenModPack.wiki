@@ -4,7 +4,8 @@
 * Fixed several random minor bugs (one of them _possibly_ related to server restart issues - we'll see)
 * Fixed notifications not working properly for certain server messages (eg restart warnings)
 * Fixed some delivery quests not requiring you to actually keep the item (eg. briefcase quests)
-* Added craftable beds back in (press B to check crafting recipe) and buyable paint tube at Sanctuary tool trader
+* Added craftable beds (press B to check crafting recipe) and buyable paint tube at Sanctuary tool trader
+  * Beds can be slept on, and used for storage, and the paint tube can be used to change colour of the fabric
 * Added ability to rip clothes into a rag with your bare hands (gives 1 damaged rag if no knife is used)
 * Added ability to warm up & defrost some items with a blowtorch (eg. food/soda cans, flasks, jerrycans)
   * This will also damage the target item, so be careful not to ruin the item you're heating!
