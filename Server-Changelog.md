@@ -1,5 +1,17 @@
 # Changelog For HardcoreDayZ.com Server
 
+25th January 2026:
+* Fixed several random minor bugs (too many little things to bother listing)
+* Fixed notifications not working properly for certain server messages (eg restart warnings)
+* Fixed some delivery quests not requiring you to actually keep the item (eg. briefcase quests)
+* Added craftable beds back in (press B to check crafting recipe) and buyable paint tube at tool trader
+* Added ability to rip clothes into a rag with your bare hands (gives 1 damaged rag if no knife is used)
+* Added ability to warm up & defrost some items with a blowtorch (eg. food/soda cans, flasks, jerrycans)
+  * This will also damage the target item, so be careful not to ruin the item you're heating!
+  * If you do this on meats/fruits/etc it will burn them after a while so don't try to cook with it
+
+***
+
 24th January 2026:
 * Switched to Early Winter season
 * Added the ability to use a BBP tape measure on any structure to list its raid health and required raid materials
