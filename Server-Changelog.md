@@ -1,7 +1,7 @@
 # Changelog For HardcoreDayZ.com Server
 
 25th January 2026:
-* Fixed several random minor bugs (too many little things to bother listing)
+* Fixed several random minor bugs (one of them _possibly_ related to server restart issues - we'll see)
 * Fixed notifications not working properly for certain server messages (eg restart warnings)
 * Fixed some delivery quests not requiring you to actually keep the item (eg. briefcase quests)
 * Added craftable beds back in (press B to check crafting recipe) and buyable paint tube at tool trader
