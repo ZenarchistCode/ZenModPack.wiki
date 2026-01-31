@@ -1,5 +1,17 @@
 # Changelog For HardcoreDayZ.com Server
 
+31st January 2026:
+* Changed to full Winter for the next week
+* Added a tooltip to all food items which will say they smell strange when rotten
+* Fixed some Boomlay recipes only requiring 1 wooden plank instead of 10x wooden planks (beds, workbench etc)
+* Updated repacked Terje mods to their latest versions which includes a few minor fixes and improvements
+* Changed all servers to restart 4 hours after uptime
+  * Instead of restarting at fixed schedules, the restart will now occur 4 hours after the last boot up
+  * I'm testing this to see if it will help with the restart loop issues in case it's a file I/O issue
+  * This means restarts will no longer be on a predictable schedule, but should mean more uptime overall because when the server updates mods/crashes/etc it won't still restart at 4 hour fixed intervals in addition to those restarts
+
+***
+
 25th January 2026:
 * Fixed several random minor bugs (one of them _possibly_ related to server restart issues - we'll see)
 * Fixed notifications not working properly for certain server messages (eg restart warnings)
