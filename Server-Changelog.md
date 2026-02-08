@@ -1,5 +1,27 @@
 # Changelog For HardcoreDayZ.com Server
 
+8th February 2026:
+* Items will now list which repair kits can be used to repair them in their item description
+* Several minor bugfixes and code tidy-up with our custom mods
+
+***
+
+7th February 2026:
+* Fixed auto-combine item stack feature combining dirty rags/items with disinfected rags/items
+* Moved Livonia to new server instance which means you'll need to find & favourite it in your server browser again
+* Direct connect to 103.193.80.6:2702 if you can't find it
+* This is to try to fix the restart issues where the game gets stuck rebooting over and over - changing instances seemed to fix Chernarus so fingers crossed it'll fix Livonia now too.
+
+***
+
+6th February 2026:
+* Transitioned to late winter (rainy, still cold)
+* Made field transceivers deployable
+* Fixed swiss knife not being usable to craft crossbow bolts
+* Prevented AI missions from spawning within an Expansion Territory perimeter
+
+***
+
 31st January 2026:
 * Changed to full Winter for the next week
 * Added a tooltip to all food items which will say they smell strange when rotten
