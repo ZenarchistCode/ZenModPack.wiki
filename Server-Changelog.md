@@ -8,7 +8,7 @@
     * Note: non-splitable items will never automatically stack to existing items
     * Note: disinfected items will never auto-stack with non-disinfected items
 * Added ability to harvest logs from static log piles with a handsaw/hacksaw
-* Added map item to tool slot for backpacks etc (like compass)
+* Added map item to tool slot for backpacks etc (like compass) and grenade slots
 * Added crab cans to empty leftover item config
 * Updated Terje's mods to the latest open-source versions from GitHub
 * Sakhal: Fixed being able to place fences/gates inside other fences/gates
