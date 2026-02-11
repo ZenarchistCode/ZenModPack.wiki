@@ -16,7 +16,8 @@
 * Sakhal: Fixed the old stone rebuildable wells on Sakhal (for reals this time)
   * Reminder on both servers: if you have an old well near your secluded base, you can repair it!
 
-<img width="452" height="265" alt="image" src="https://github.com/user-attachments/assets/3d293f6b-dccc-47eb-afbb-5e2f5c9e39ad" />
+<img width="452" height="265" alt="image" src="https://github.com/user-attachments/assets/1c25bf9e-65ed-41a9-974e-d4e97d5bc169" />
+
 
 ***
 
