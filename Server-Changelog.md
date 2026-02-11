@@ -7,7 +7,7 @@
   * Always = always stack items together regardless of condition
     * Note: non-splitable items will never automatically stack to existing items
     * Note: disinfected items will never auto-stack with non-disinfected items
-* Added ability to harvest logs from static log piles with a handsaw/hacksaw: 
+* Added ability to harvest logs from static log piles with a handsaw/hacksaw
 * Added map item to tool slot for backpacks etc (like compass)
 * Added crab cans to empty leftover item config
 * Updated Terje's mods to the latest open-source versions from GitHub
@@ -15,6 +15,8 @@
 * Sakhal: Crafting hooks out of empty cans now requires fishing craft perk + awards EXP
 * Sakhal: Fixed the old stone rebuildable wells on Sakhal (for reals this time)
   * Reminder on both servers: if you have an old well near your secluded base, you can repair it!
+
+<img width="452" height="265" alt="image" src="https://github.com/user-attachments/assets/3d293f6b-dccc-47eb-afbb-5e2f5c9e39ad" />
 
 ***
 
