@@ -10,7 +10,6 @@
 * Added ability to harvest logs from static log piles with a handsaw/hacksaw
 * Added map item to tool slot for backpacks etc (like compass) and grenade slots
 * Added crab cans to empty leftover item config
-* Sakhal: Fixed being able to place fences/gates inside other fences/gates
 * Sakhal: Crafting hooks out of empty cans now requires fishing craft perk + awards EXP
 * Sakhal: Fixed the old stone rebuildable wells on Sakhal (for reals this time)
   * Reminder on both servers: if you have an old well near your secluded base, you can repair it!
