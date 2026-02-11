@@ -1,5 +1,23 @@
 # Changelog For HardcoreDayZ.com Server
 
+11th February 2026:
+* Changed auto-stack item feature to use 3 settings toggle in Game Settings instead of on/off:
+  * Disabled = never automatically stack picked up items (vanilla behaviour)
+  * Same Condition = only stack items with the same damage condition
+  * Always = always stack items together regardless of condition
+    * Note: non-splitable items will never automatically stack to existing items
+    * Note: disinfected items will never auto-stack with non-disinfected items
+* Added ability to harvest logs from static log piles with a handsaw/hacksaw: 
+* Added map item to tool slot for backpacks etc (like compass)
+* Added crab cans to empty leftover item config
+* Updated Terje's mods to the latest open-source versions from GitHub
+* Sakhal: Fixed being able to place fences/gates inside other fences/gates
+* Sakhal: Crafting hooks out of empty cans now requires fishing craft perk + awards EXP
+* Sakhal: Fixed the old stone rebuildable wells on Sakhal (for reals this time)
+  * Reminder on both servers: if you have an old well near your secluded base, you can repair it!
+
+***
+
 8th February 2026:
 * Items will now list which repair kits can be used to repair them in their item description
 * Several minor bugfixes and code tidy-up with our custom mods
