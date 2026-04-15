@@ -12,19 +12,19 @@ _Note: the giant modpack's source code might not always be up-to-date as I have 
 
 _That bug was the entire reason I created this merged modpack in the first place. So I've begun moving my bigger mods back into their own pbo structures to make maintenance easier - so check my GitHub repos for the latest individual mod source code, and if it doesn't exist, then feel free to decompile the .pbo using Mikero tools etc. to get the code. All my mods are 100% open source and free to do what you want with._
 
-These mods in my modpack either don't affect game mechanics in a major way, or if the mod _does_ affect game mechanics (eg. ZenSleep) then it comes with a server-side config to turn them on or off as desired in the master config found in `%server_profile/Zenarchist/Utilities/ZenModPack.json`
+These mods in my modpack either don't affect game mechanics in a major way, or if the mod _does_ affect game mechanics (eg. ZenSleep) then it comes with a server-side config to turn them on or off as desired in the master config found in `profiles/Zenarchist/Core/ZenModPackConfig.json`
 
 This pack contains the latest versions of my best mods, with all bugfixes/improvements applied.
 
-These improvements may or may not be applied to the standalone versions of my mods due to lack of time to maintain everything, so if you use a lot of my mods then I recommended using this modpack instead of the individual repacked mods and just turn off the mods you don't want active in the [Master Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config). 
+These improvements may or may not be applied to the standalone versions of my mods due to lack of time to maintain everything, so if you use a lot of my mods then I recommended using this modpack instead of the individual repacked mods and just turn off the mods you don't want active in the [Master Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config).
 
 This is another reason why I made this modpack - to keep all my mods organized and in one place. This modpack is designed to be as efficient as possible, so even if you only enable half the mods in this pack it should not impact client or server performance much at all.
 
-This modpack also includes a `#define ZENMODPACK` so you can use `#ifdef ZENMODPACK` to detect/override things if required, or if you know what you're doing as a modder you can just modify the source code and repack my mod.
+As of DayZ update 1.29 I have moved all my persistence storage for vanilla items onto Community Framework's persistence framework, which means it is now safe to ADD, or turn on/off any of my mods in my modpack without wiping your server.
 
-I recommend installing this mod on a fresh wipe given the size of content and features, but that's not a requirement. Removing this mod "may" require a wipe - in my testing it didn't cause any issues, but again, given the complexity I recommend waiting for your routine server wipe before adding or removing this pack just to be safe.
+As for REMOVING mods - disabling them via `ZenModPackConfig.json` is perfectly safe, but removing the entire modpack (or any individual PBOs) mid-wipe is not recommended unless you really know what you're doing. If you have spawned in any custom gear and players have picked it up in-game then removing the mod mid-wipe can corrupt the player character's inventories and cause stability issues - so **ALWAYS BACK UP YOUR STORAGE FOLDER BEFORE MESSING WITH MOD ADD/REMOVAL!**
 
-If you do decide to add or remove this mod mid-wipe, make sure to backup your server's persistent storage folder first typically found in `%server_root%/mpmissions/dayzOffline.map/storage_1` so you can restore it if any major problems occur.
+Your server's persistent storage folder is typically found in `server_folder/mpmissions/dayzOffline.map/storage_1`
 
 # Credit:
 - This pack also includes [ViewInventory](https://steamcommunity.com/sharedfiles/filedetails/?id=2833363308) mod made by affenb3rt, modified to hard-code client-only config.
@@ -35,3 +35,4 @@ If you do decide to add or remove this mod mid-wipe, make sure to backup your se
 - Credit to [Expansion team](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007) and [Syberia Project](https://steamcommunity.com/sharedfiles/filedetails/?id=2569522069) team and [Daemonforge](https://github.com/DaemonForge) - I learned a lot from studying their code.
 - Credit to any 3D model authors - check individual mods for specific credit and links to their work/licenses.
 - Credit to the DayZ modding community as a whole - learned everything I know from studying other people's open-source mods and Discord discussions.
+- If I forgot to credit you for using your open-source work, I'm sorry, it is not deliberate - please reach out and I'll add you to the list of credits.
