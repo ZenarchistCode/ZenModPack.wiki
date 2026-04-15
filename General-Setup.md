@@ -10,7 +10,7 @@ The first thing I recommend doing is setting up a custom `types.xml` folder stru
 
 The way to do this is easy, just open this file:
 
-`%server_folder/mpmissions/map_name/cfgeconomycore.xml`
+`server_folder/mpmissions/map_name/cfgeconomycore.xml`
 
 And add this code to it underneath the `</defaults>` tag:
 
@@ -26,9 +26,9 @@ Then create this folder structure: `%server_folder/mpmissions/map_name/db/Custom
 
 And either paste in the XML files from this [example XML config](https://github.com/ZenarchistCode/ZenModPackExamples/tree/XML), or create these two text files and add the types in separately for each mod you plan to use:
 
-`%server_folder/mpmissions/map_name/db/CustomTypes/Zenarchist/types.xml`
+`server_folder/mpmissions/map_name/db/CustomTypes/Zenarchist/types.xml`
 
-`%server_folder/mpmissions/map_name/db/CustomTypes/Zenarchist/cfgspawnabletypes.xml`
+`server_folder/mpmissions/map_name/db/CustomTypes/Zenarchist/cfgspawnabletypes.xml`
 
 This will keep all my mod's types entries separate from other mods + the vanilla XMLs.
 
