@@ -2,6 +2,7 @@
 
 # Setup Guide
 * [INSTRUCTIONS - START HERE!](https://github.com/ZenarchistCode/ZenModPack/wiki/INSTRUCTIONS-%E2%80%90-START-HERE!)
+* [FULL MOD LIST](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)
 
 # General Information
 * [General Setup Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/General-Setup)
