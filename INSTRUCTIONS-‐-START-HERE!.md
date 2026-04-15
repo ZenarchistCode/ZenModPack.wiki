@@ -20,4 +20,4 @@ Go to the [master config guide](https://github.com/ZenarchistCode/ZenModPack/wik
 
 # 5. Troubleshooting
 
-If you encounter any issues with my mods, the first thing you should do is try deleting the corresponding `config.json` file related to the mod to see if a fresh config fixes the problem - I try to make my mods auto-update their own config files, but 99% of problems caused by incorrect configs or updates to the mod config structure can be fixed by doing this.
+If you encounter any issues with my mods, the first thing you should do is try deleting the corresponding `config.json` file related to the mod to see if a fresh regenerated config fixes the problem - I try to make my mods auto-update their own config files, but 99% of problems caused by incorrect configs or updates to the mod config structure can be fixed by doing this.
