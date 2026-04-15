@@ -4,13 +4,13 @@ _This wiki is a constant work-in-progress: check back regularly if needed. To co
 
 # Zenarchist's Enormous Package (ZenModPack) - What is this?
 
-This is a mod pack containing 80+ of Zenarchist's stable and up-to-date mods.
-
-Each mod comes with a simple lightweight server-side config setting to turn them on or off as desired in the master config found in `profiles/Zenarchist/Core/ZenModPackConfig.json`
+This is a mod pack containing 80+ of Zenarchist's stable and up-to-date mods (~350MB as of April 2026).
 
 80+ mods sounds like a lot - but many of them are very small micro mods and only a few are big projects which affect the game in a major way. You can read a brief description of each mod and how to enable/disable it on the [Master Config Wiki Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config) page.
 
-This pack contains the latest versions of my best mods, with all bugfixes/improvements applied.
+Each mod comes with a simple lightweight server-side config setting to turn them on or off as desired in the master config found in `profiles/Zenarchist/Core/ZenModPackConfig.json`
+
+My modpack contains the latest versions of my best mods, with all bugfixes/improvements applied.
 
 These improvements may or may not be applied to the standalone versions of my mods due to lack of time to maintain everything, so if you use a lot of my mods then I recommended using this modpack instead of the individual repacked mods and just turn off the mods you don't want active in the [Master Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config).
 
