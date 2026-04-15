@@ -6,8 +6,6 @@ _This wiki is a constant work-in-progress: check back regularly if needed. To co
 
 This is a mod pack containing 80+ of Zenarchist's stable and up-to-date mods.
 
-[Click here](https://github.com/ZenarchistCode/ZenModPack/archive/refs/heads/main.zip) to download the source code for this modpack. 
-
 These mods in my modpack either don't affect game mechanics in a major way, or if the mod _does_ affect game mechanics (eg. ZenSleep) then it comes with a server-side config to turn them on or off as desired in the master config found in `profiles/Zenarchist/Core/ZenModPackConfig.json`
 
 This pack contains the latest versions of my best mods, with all bugfixes/improvements applied.
