@@ -22,7 +22,7 @@ There are two lists in this file:
 
 `ServerSideModEnabled` are all mods which don't require client sync and only run on the server. Set them to 1 or 0 to enable/disable.
 
-All my mods now use Community Framework for item persistence, so the mods should be safe to add/remove mid-wipe (but always backup your storage folder first just in case!)
+All my mods now use [Community Framework](https://steamcommunity.com/workshop/filedetails/?id=1559212036) for vanilla item data persistence, so the mods should be safe to add/remove mid-wipe (only if you have not enabled spawning of custom gear related to the given mod you enable/disable - if a player has a modded item in their inventory when you remove the corresponding mod, it might corrupt their character, so always backup your storage folder before adding/removing mods/PBO files just in case!)
 
 # Mods
 
