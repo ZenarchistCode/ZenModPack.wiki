@@ -1,4 +1,4 @@
-# Zen's Mod Wiki
+# ZEN'S MOD WIKI
 
 # Setup Guide
 * [INSTRUCTIONS - START HERE!](https://github.com/ZenarchistCode/ZenModPack/wiki/INSTRUCTIONS-%E2%80%90-START-HERE!)
