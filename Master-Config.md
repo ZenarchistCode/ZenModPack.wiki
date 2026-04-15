@@ -6,27 +6,25 @@ A core modpack config will be generated in `profiles/Zenarchist/Core/ZenModPackC
 
 This file generation will take a while to do its thing on the first startup, so be patient - it can take a few minutes. Once the config is generated for each mod the server startup will be much faster next time.
 
-You can tweak each mod individually in their specific config JSON's, but to make it easier to turn mods on/off in one place I also included a master config which also syncs to the client where necessary.
+You can tweak each mod individually in their own specific config JSON's, but to make it easier to turn mods on/off in one place, I also included a master config.
 
-This allows you to enable/disable certain crafting recipes etc, so you have full control over which mods to turn on or off.
+This master config allows you to enable/disable certain crafting recipes etc, so you have full control over which mods to turn on or off. When you first launch a server with my modpack ALL my mods will be disabled - you need to go into the master config and enable the ones you want.
 
 The mod pack has been written to be as efficient as possible - so if you disable a mod, none of its code will run, so having disabled mods on the list shouldn't have any noticeable negative impact on server performance. 
-
-Even if you only want to use a couple of my mods, I still recommend using this modpack over the individual mods as the versions included in this modpack are kept up-to-date and bug-free and I don't always have time to update the old standalone mods on the workshop.
 
 There are two lists in this file:
 
 `ModEnabled` and `ServerSideModEnabled`
 
-`ModEnabled` lists all mods which require client syncronization, such as mods that have crafting recipes or actions that need to be checked client-side.
+`ModEnabled` lists all mods which require client synchronization, such as mods which have crafting recipes or actions which need to be checked client-side. Set them to 1 or 0 to enable/disable.
 
 `ServerSideModEnabled` are all mods which don't require client sync and only run on the server. Set them to 1 or 0 to enable/disable.
 
 All my mods now use [Community Framework](https://steamcommunity.com/workshop/filedetails/?id=1559212036) for vanilla item data persistence.
 
-This means you can safely enable/disable mods within this master config whenever you want. 
+This means you can safely enable/disable any mods within this master config whenever you want. 
 
-As for removing my modpack from your server mid-wipe - only do this if you have not enabled spawning of custom gear, because if a player has a modded item in their inventory when you remove the corresponding mod, it might corrupt their character. So always backup your storage folder before adding/removing mods (or PBO files from your server's custom modpack) just in case!
+It is not required to wipe your server to add my modpack, but I do not recommend removing my modpack without wiping the server first. If you decide you no longer want any of my mods running mid-wipe, it's better to disable them all in the master config (set all values to 0), remove my types.xml entries, and wait until you wipe the server next before removing the modpack to avoid data corruption of your persistence files.
 
 # Mods
 
