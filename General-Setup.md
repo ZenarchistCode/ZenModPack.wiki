@@ -32,8 +32,11 @@ This will keep all my mod's types entries separate from other mods + the vanilla
 
 Inside the [Zen's Enormous Package](https://steamcommunity.com/sharedfiles/filedetails/?id=3288979834) mod folder downloaded from the Steam Workshop you will find the default `*.xml` files with all modded classname entries contained in them. To see this files, simply click this button:
 
-<img width="604" height="358" alt="openfolder" src="https://github.com/user-attachments/assets/113e23bc-5af6-4536-a193-1249dd9583f1" />
+<br/>
 
+<p align="center"><img width="604" height="358" src="https://github.com/user-attachments/assets/6a2afeab-b66b-44a5-a3f5-a67820a2ac49" /></p>
+
+<br/><br/>
 For those new to server admin, you can do this for any mod's `types.xml`. You can also have multiple types files in the same folder (eg. `types_music.xml` + `types_treasure.xml` for my mods etc), and you can even split up the vanilla `types.xml` to separate food/ammo/weapons etc to keep things better organized. 
 
 Just don't forget to add every new types filepath in `cfgeconomycore.xml`.
