@@ -1,6 +1,6 @@
 # Requirements
 
-This modpack requires [Community Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) mod and [Zen Mod Core]() to work.
+This modpack requires [Community Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) mod and [Zen Mod Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3702420204) to work.
 
 # XML Config
 
