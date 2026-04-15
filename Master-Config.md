@@ -27,6 +27,7 @@ All my mods now use Community Framework for item persistence, so the mods should
 # Mods
 
 **ZenAlcohol**: Drinking too much alcohol makes the player sick.
+
 **ZenAllowMapBagSlot**: Allows placing map items on bag tool slot.
 **ZenAntiCombatLogout**: Prevents people logging out too soon after combat.
 **ZenAutoConvertStash**: Converts buried dirt stashes to snow texture on snow maps.
