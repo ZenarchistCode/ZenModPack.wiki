@@ -14,11 +14,13 @@ The way to do this is easy, just open this file:
 
 And add this code to it underneath the `</defaults>` tag:
 
-```    <ce folder="db/CustomTypes/Zenarchist">
+```    
+    <ce folder="db/CustomTypes/Zenarchist">
         <file name="types.xml" type="types" />
         <file name="events.xml" type="events" />
         <file name="cfgspawnabletypes.xml" type="spawnabletypes" />
-    </ce>```
+    </ce>
+```
 
 Then create this folder structure: `%server_folder/mpmissions/map_name/db/CustomTypes/Zenarchist`
 
