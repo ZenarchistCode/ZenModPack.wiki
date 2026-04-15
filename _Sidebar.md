@@ -3,6 +3,7 @@
 # Setup Guide
 * [INSTRUCTIONS - START HERE!](https://github.com/ZenarchistCode/ZenModPack/wiki/INSTRUCTIONS-%E2%80%90-START-HERE!)
 * [FULL MOD LIST](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)
+* [BUG REPORTS](https://github.com/ZenarchistCode/ZenModPack/issues)
 
 # General Information
 * [General Setup Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/General-Setup)
@@ -12,8 +13,6 @@
 * [Discord API / Raid Alarm](https://github.com/ZenarchistCode/ZenModPack/wiki/DiscordAPI)
 * [Various Info](https://github.com/ZenarchistCode/ZenModPack/wiki/Various-Items)
 * [Known Bugs & Issues](https://github.com/ZenarchistCode/ZenModPack/wiki/Known-Issues)
-* [Modpack Changelog](https://github.com/ZenarchistCode/ZenModPack)
-* [Mod Bug Reports](https://github.com/ZenarchistCode/ZenModPack/issues)
 ***
 
 # Game Mechanics
