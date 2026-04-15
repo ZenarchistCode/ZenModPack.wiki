@@ -48,7 +48,9 @@ Mods which affect game mechanics:
 * [ZenServerGUI](https://github.com/ZenarchistCode/ZenModPack/wiki/Server-GUI)
 * [ZenShove](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Shove-Mod)
 * [ZenSplitUI](https://github.com/ZenarchistCode/ZenModPack/wiki/SplitUI)
+* [ZenSleep](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Sleeping-Mod)
 * [ZenTerritories](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Territories)
+* [ZenWeaponEngrave](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Weapon-Engraving)
 * [ZenZombieDoors](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zombie-Door-Bangers)
 
 # Gear / Objects
@@ -91,8 +93,6 @@ Mods which run purely server-side:
 * [ZenZombieController](https://github.com/ZenarchistCode/ZenModPack/wiki/Zombie-Controller)
 * [ZenZombieConfig](https://github.com/ZenarchistCode/ZenModPack/wiki/Zombie-Config)
 * [ZenAlcohol](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Jameson)
-* [ZenSleep](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Sleeping-Mod)
-* [ZenWeaponEngrave](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Weapon-Engraving)
 
 # Mods Not In Modpack
 My standalone mods
