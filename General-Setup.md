@@ -46,6 +46,21 @@ There's a lot to learn and tweak with these mods, but I've made them as auto-pil
 
 # Templates & Examples
 
-Inside the mod folder from the Steam Workshop of this packed mod, you will find a bunch of example templates & config copied directly from my server at HardcoreDayZ.com
+Inside the mod folder from the Steam Workshop of this packed mod you will find the default `*.xml` files with all modded classname entries contained in them. 
 
-This is probably the best resource for learning how everything works particularly with my `types.xml` config and the more complex mods with JSON config, like my Treasure mod in particular which has a bunch of loot categories and pre-defined loot config etc.
+# TYPES NOTE
+
+NOTE: You will need to set up your own loot economy (ie. spawn counts). 
+
+Area and usage tags differ from map to map - my recommendation is to look through your vanilla `types.xml` for items similar to whatever item you are trying to set up of mine, and copy the vanilla usage flags etc to avoid issue with your loot not spawning as expected.
+
+These tags can differ from map to map and some types might not exist on the map you are setting up (including Tiers) - so always check vanilla config for examples:
+
+```
+<category name="x"/>
+<usage name="x"/>
+<tag name="x"/>
+<value name="x" />
+```
+
+To see a full list of Tiers, usage, flag and value tags which are valid for your chosen map, read through the `server_folder/mpmissions/map_name/cfglimitsdefinition.xml` file which lists all valid tags.
