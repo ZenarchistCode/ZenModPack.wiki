@@ -22,9 +22,9 @@ There are two lists in this file:
 
 All my mods now use [Community Framework](https://steamcommunity.com/workshop/filedetails/?id=1559212036) for vanilla item data persistence.
 
-This means you can safely enable/disable any mods within this master config whenever you want. 
+This means you can safely enable/disable any mods within this master config whenever you want, and you can safely add my mods to your server at any time mid-wipe.
 
-It is not required to wipe your server to add my modpack, but I do not recommend removing my modpack without wiping the server first. If you decide you no longer want any of my mods running mid-wipe, it's better to disable them all in the master config (set all values to 0), remove my types.xml entries, and wait until you wipe the server next before removing the modpack to avoid data corruption of your persistence files.
+However, I do not recommend _removing_ my modpack without wiping the server first. If you decide you no longer want any of my mods running mid-wipe, it's better to disable them all in the master config (set all values to 0), remove my types.xml entries, and wait until you wipe the server before removing the modpack to avoid data corruption of your persistence files.
 
 # Mods
 
