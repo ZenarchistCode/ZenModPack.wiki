@@ -1,5 +1,8 @@
 # My Mods
 
+# Setup Guide
+* [INSTRUCTIONS - START HERE!](https://github.com/ZenarchistCode/ZenModPack/wiki/INSTRUCTIONS-%E2%80%90-START-HERE!)
+
 # General Information
 * [General Setup Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/General-Setup)
 * [JSON & XML Config](https://github.com/ZenarchistCode/ZenModPack/wiki/XMLs-and-JSON-Examples)
