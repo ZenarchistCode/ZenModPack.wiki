@@ -37,9 +37,11 @@ Inside the [Zen's Enormous Package](https://steamcommunity.com/sharedfiles/filed
 <p align="center"><img width="604" height="358" src="https://github.com/user-attachments/assets/6a2afeab-b66b-44a5-a3f5-a67820a2ac49" /></p>
 
 <br/><br/>
-For those new to server admin, you can do this for any mod's `types.xml`. You can also have multiple types files in the same folder (eg. `types_music.xml` + `types_treasure.xml` for my mods etc), and you can even split up the vanilla `types.xml` to separate food/ammo/weapons etc to keep things better organized. 
+For those new to server admin'ing, you can do this approach for separating any mod's `types.xml`. 
 
-Just don't forget to add every new types filepath in `cfgeconomycore.xml`.
+You can also have multiple types files in the same folder (eg. `types_music.xml` + `types_treasure.xml` for my mods etc), and you can even split up the vanilla `types.xml` to separate food/ammo/weapons etc to keep things better organized. 
+
+Just don't forget to add every new type's filepath in `cfgeconomycore.xml` as explained above.
 
 NOTE: The [mapgroupproto.xml](https://github.com/ZenarchistCode/ZenModPackExamples/blob/XML/mapgroupproto.xml) additions are only if you want hunting loot to spawn in my static [treehouses](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treehouse) (which must be placed using DayZ Editor or admin tools).
 
