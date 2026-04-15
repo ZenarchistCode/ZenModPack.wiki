@@ -26,6 +26,8 @@ All my mods now use Community Framework for item persistence, so the mods should
 
 # Mods
 
+Here is a list of mods which can be enabled/disabled via `ZenModPackConfig.json` and a brief description of what each mod does - check their corresponding wiki for more specific information and setup/config instructions.
+
 | Mod | Description |
 |-----|------------|
 | **ZenAlcohol** | Drinking too much alcohol makes the player sick. |
