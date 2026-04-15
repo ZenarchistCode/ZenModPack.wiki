@@ -4,7 +4,7 @@ Many of my mods (including my modpack) require my [Zen's Core Mod](https://steam
 
 This mod contains a lot of framework code which is shared across many of my mods. The point of keeping all this code in a single mod is to reduce bugs and inefficiencies from copy & pasting code across many mods.
 
-My core mod is mostly a framework for code, which the average server admin does not need to worry about. A full explanation of my Core mod's functionality for other modders to interact with can be found in its own code's wiki guide.
+My core mod is mostly a framework for code, which the average server admin does not need to worry about. A full explanation of my Core mod's functionality for other modders to interact with can be found in its own [code wiki guide](https://github.com/ZenarchistCode/ZenModCore/wiki).
 
 But this mod does come with some optional admin config setting features which I'll explain below.
 
