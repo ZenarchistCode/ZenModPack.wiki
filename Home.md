@@ -6,7 +6,7 @@ _This wiki is a constant work-in-progress: check back regularly if needed. To co
 
 This is a mod pack containing 80+ of Zenarchist's stable and up-to-date mods (~350MB as of April 2026).
 
-80+ mods sounds like a lot - but many of them are very small micro mods and only a few are big projects which affect the game in a major way. You can read a brief description of each mod and how to enable/disable it on the [Master Config Wiki Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config) page.
+80+ mods sounds like a lot - but many of them are very small script-based micro mods and only a few are big projects which affect the game's mechanics in a major way or add new gear and equipment. You can read a brief description of each mod and how to enable/disable it on the [Master Config Wiki Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config) page.
 
 Each mod comes with a simple lightweight server-side config setting to turn them on or off as desired in the master config found in `profiles/Zenarchist/Core/ZenModPackConfig.json`
 
