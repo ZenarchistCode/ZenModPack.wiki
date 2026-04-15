@@ -1,3 +1,11 @@
+# Zen's Enormous Package
+
+This guide is for setting up my master modpack [Zen's Enormous Package](https://steamcommunity.com/sharedfiles/filedetails/?id=3288979834). 
+
+However, the instructions for setting up each individual mod are the same for everyone whether you use my big modpack or not - so I still recommend reading through these guides.
+
+The only information which doesn't apply to you if you are not using my modpack is the info regarding the master config file (`ZenModPackConfig.json`) and any mods listed in the wiki guides which I have not released publicly on the Steam Workshop yet.
+
 # Requirements
 
 This modpack requires [Community Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) and [Zen Mod Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3702420204) in your server's modlist or your server will not run.
