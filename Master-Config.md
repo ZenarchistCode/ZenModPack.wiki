@@ -6,7 +6,7 @@ A core modpack config will be generated in `profiles/Zenarchist/Core/ZenModPackC
 
 [Click here](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions) to read a full list of all the mods included with brief descriptions of each mod.
 
-This file generation will take a while to do its thing on the first startup, so be patient - it can take a few minutes. Once the config is generated for each mod the server startup will be much faster next time.
+If you enable ALL my mods then this file generation will take a while to do its thing on the first startup, so be patient - it can take a few minutes. Once the config is generated for each mod the server startup will be much faster next time.
 
 You can tweak each mod individually in their own specific config JSON's, but to make it easier to turn mods on/off in one place, I also included a master config.
 
