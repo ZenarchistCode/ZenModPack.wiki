@@ -16,7 +16,7 @@ If you are using my modpack, this config file will auto-generate itself in `prof
 
 Once you've set up the core mod, the XML files, and generated all the JSON files on your first server reboot after adding my modpack or any of my individual mods, now it's time to drill down into each specific mod wiki guide if you're interested in learning more about each mod.
 
-Go to the [master config guide](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config) for a list of all my mods contained in the modpack and a brief description of what each one does, complete with links to each wiki guide for the corresponding mod (or just look through the menu on the right).
+Go to the [full mod list page](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions) for a list of all my mods contained in the modpack and a brief description of what each one does, complete with links to each wiki guide for the corresponding mod (or just look through the menu on the right).
 
 # 5. Troubleshooting
 
