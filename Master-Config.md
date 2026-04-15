@@ -125,9 +125,7 @@ Here is an example of the default config (may change as mods are added over time
         "ZenDynamicZoneLoot": 1,
         "ZenInformWeaponStateBug": 1,
         "ZenTreasure": 1,
-        "ZenItemTimestamp": 1,
         "ZenTreesplosions": 1,
-        "ZenModLogger": 1,
         "ZenRebuildableWells": 1
     }
 }
