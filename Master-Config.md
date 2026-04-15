@@ -90,32 +90,32 @@ All my mods now use Community Framework for item persistence, so the mods should
 | **ZenNightConfig** | Enables setting night time darkness settings via JSON config. |
 | **ZenNotes** | Enables writing persistent notes on paper using a pen. |
 | **ZenNotifications** | Enables customized notification GUI settings and chat message hooks via JSON. |
-| **ZenOpenCansRock** |  |
-| **ZenPainting** |  |
-| **ZenPersistentTrees** |  |
-| **ZenPimpMyRide** |  |
-| **ZenRadioPlugin** |  |
-| **ZenRaidAlarm** |  |
-| **ZenRebuildableWells** |  |
-| **ZenRepairJSON** |  |
-| **ZenRepairPumps** |  |
-| **ZenRepairWells** |  |
-| **ZenServerGUI** |  |
-| **ZenShelterCargo** |  |
-| **ZenShove** |  |
-| **ZenSleep** |  |
-| **ZenSplitUI** |  |
-| **ZenStaminaSlope** |  |
-| **ZenTerritories** |  |
-| **ZenTimeBomb** |  |
-| **ZenTireRack** |  |
-| **ZenTreasure** |  |
-| **ZenTreesplosions** |  |
-| **ZenWeaponEngrave** |  |
-| **ZenWoodHealth** |  |
-| **ZenZombieConfig** |  |
-| **ZenZombieController** |  |
-| **ZenZombieDoors** |  |
+| **ZenOpenCansRock** | Enables players to open cans by smashing them on rocks (spilling most). |
+| **ZenPainting** | Enables my custom painting mod JSON config. |
+| **ZenPersistentTrees** | Enables cut-down trees and bushes to be persistent across restarts. |
+| **ZenPimpMyRide** | Enables players to attach glowsticks to the underside of their cars. |
+| **ZenRadioPlugin** | Enables custom soundsets to play across all the in-game transceivers. |
+| **ZenRaidAlarm** | Enables crafting my Discord raid alarm station for base raiding notifications. |
+| **ZenRebuildableWells** | Enables defunct wells to be rebuildable if players find the materials required. |
+| **ZenRepairJSON** | Enables repairable items JSON - specify which items can be repaired by what via JSON. |
+| **ZenRepairPumps** | Enables fuel pumps to break and require repairing with a wrench. |
+| **ZenRepairWells** | Enables wells to break and require repairing with a wrench. |
+| **ZenServerGUI** | Enables my custom server information panel GUI. |
+| **ZenShelterCargo** | Enables crafted shelters to have varying cargo sizes based on difficulty to craft. |
+| **ZenShove** | Enables players to shove restrained players in the direction they're facing without harm. |
+| **ZenSleep** | Enables my immersive sleeping mod. |
+| **ZenSplitUI** | Enables players to hold CTRL + left click to specify item split quantities. |
+| **ZenStaminaSlope** | Makes players lose stamina much faster when running up steep hills. |
+| **ZenTerritories** | Enables my custom territory mod (based on Basic Territories). |
+| **ZenTimeBomb** | Enables players to attach grenades to alarm clocks to make time bombs. |
+| **ZenTireRack** | Enables crafting my custom tire rack storage item. |
+| **ZenTreasure** | Enables my treasure photo mod. |
+| **ZenTreesplosions** | Enables large explosions to cut down nearby trees and bushes. |
+| **ZenWeaponEngrave** | Enables players to engrave their names into firearms. |
+| **ZenWoodHealth** | Enables harvested wood to inherit the health of the tool used. |
+| **ZenZombieConfig** | Enables customized zombie config and loot via JSON file. |
+| **ZenZombieController** | Enables custom zombie controller - see ZenZombieControllerConfig.json for settings. |
+| **ZenZombieDoors** | Enables zombies to be able to bash open closed doors. |
 
 # Default Config
 
