@@ -32,7 +32,9 @@ And either paste in the XML files from this [example XML config](https://github.
 
 This will keep all my mod's types entries separate from other mods + the vanilla XMLs.
 
-For those new to server admin, you can do this for any mod's `types.xml`. You can also have multiple types files in the same folder (eg. `types_music.xml` + `types_treasure.xml` for my mods etc), and you can even split up the vanilla `types.xml` to separate food/ammo/weapons etc to keep things better organized. Just don't forget to add every new types filepath in `cfgeconomycore.xml`.
+For those new to server admin, you can do this for any mod's `types.xml`. You can also have multiple types files in the same folder (eg. `types_music.xml` + `types_treasure.xml` for my mods etc), and you can even split up the vanilla `types.xml` to separate food/ammo/weapons etc to keep things better organized. 
+
+Just don't forget to add every new types filepath in `cfgeconomycore.xml`.
 
 # JSON Config:
 
