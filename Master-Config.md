@@ -24,7 +24,7 @@ There are two lists in this file:
 
 All my mods now use [Community Framework](https://steamcommunity.com/workshop/filedetails/?id=1559212036) for vanilla item data persistence.
 
-This means you can safely enable/disable mods whenever you want. 
+This means you can safely enable/disable mods within this master config whenever you want. 
 
 As for removing my modpack from your server mid-wipe - only do this if you have not enabled spawning of custom gear, because if a player has a modded item in their inventory when you remove the corresponding mod, it might corrupt their character. So always backup your storage folder before adding/removing mods (or PBO files from your server's custom modpack) just in case!
 
