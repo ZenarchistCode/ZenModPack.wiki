@@ -2,7 +2,7 @@
 
 # This wiki is a constant work-in-progress: check back regularly if needed. To contact me you can send me a message on here to get in touch: https://buymeacoffee.com/zenarchist - I get an insane amount of messages so it's the best way for me to filter out the noise and focus on people who are willing to support my work with a coffee first.
 
-# Zenarchist's Enormous Pack (ZenModPack) - What is this?
+# Zenarchist's Enormous Package (ZenModPack) - What is this?
 
 This is a mod pack containing 50+ of Zenarchist's stable and up-to-date mods.
 
