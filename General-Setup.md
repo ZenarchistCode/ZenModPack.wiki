@@ -51,7 +51,13 @@ You can also have multiple types files in the same folder (eg. `types_music.xml`
 
 Just don't forget to add every new type's filepath in `cfgeconomycore.xml` as explained above.
 
-NOTE: The [mapgroupproto.xml](https://github.com/ZenarchistCode/ZenModPackExamples/blob/XML/mapgroupproto.xml) additions are only if you want hunting loot to spawn in my static [treehouses](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treehouse) (which must be placed using DayZ Editor or admin tools).
+# MapGroupProto.xml
+
+The [mapgroupproto.xml](https://github.com/ZenarchistCode/ZenModPackExamples/blob/XML/mapgroupproto.xml) additions are only needed if you want hunting loot to spawn in my static [treehouses](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treehouse) (which must be placed using DayZ Editor or admin tools).
+
+The `mapgroupproto.xml` file controls the loot spawn locations on an object, and can be found in `mpmissions/mapgroupproto.xml`. Simply add my extra treehouse entries into that file to turn item spawns on.
+
+You will also need to add the _positions_ of any objects you want to spawn loot into the `mpmissions/mapgrouppos.xml` file. If you are using my treehouse mod, the easiest way to do this is to use the [DayZ Editor](https://steamcommunity.com/workshop/filedetails/?id=2250764298) to place the treehouse objects, and then export the `mapgrouppos.xml` file from inside the Editor and merge the new XML entries into your vanilla `mapgrouppos.xml` file.
 
 # JSON Config
 
