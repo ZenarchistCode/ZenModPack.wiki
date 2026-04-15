@@ -8,10 +8,6 @@ This is a mod pack containing 80+ of Zenarchist's stable and up-to-date mods.
 
 [Click here](https://github.com/ZenarchistCode/ZenModPack/archive/refs/heads/main.zip) to download the source code for this modpack. 
 
-_Note: the giant modpack's source code might not always be up-to-date as I have begun the process of de-merging all of the individual mods since this vanilla bug has finally been fixed:_ https://feedback.bistudio.com/T176938
-
-_That bug was the entire reason I created this merged modpack in the first place. So I've begun moving my bigger mods back into their own pbo structures to make maintenance easier - so check my GitHub repos for the latest individual mod source code, and if it doesn't exist, then feel free to decompile the .pbo using Mikero tools etc. to get the code. All my mods are 100% open source and free to do what you want with._
-
 These mods in my modpack either don't affect game mechanics in a major way, or if the mod _does_ affect game mechanics (eg. ZenSleep) then it comes with a server-side config to turn them on or off as desired in the master config found in `profiles/Zenarchist/Core/ZenModPackConfig.json`
 
 This pack contains the latest versions of my best mods, with all bugfixes/improvements applied.
@@ -25,6 +21,10 @@ As of DayZ update 1.29 I have moved all my persistence storage for vanilla items
 As for REMOVING mods - disabling them via `ZenModPackConfig.json` is perfectly safe, but removing the entire modpack (or any individual PBOs) mid-wipe is not recommended unless you really know what you're doing. If you have spawned in any custom gear and players have picked it up in-game then removing the mod mid-wipe can corrupt the player character's inventories and cause stability issues - so **ALWAYS BACK UP YOUR STORAGE FOLDER BEFORE MESSING WITH MOD ADD/REMOVAL!**
 
 Your server's persistent storage folder is typically found in `server_folder/mpmissions/dayzOffline.map/storage_1`
+
+_Note: the giant modpack's source code might not always be up-to-date as I have begun the process of de-merging all of the individual mods since this vanilla bug has finally been fixed:_ https://feedback.bistudio.com/T176938
+
+_That bug was the entire reason I created this merged modpack in the first place. So I've begun moving my bigger mods back into their own pbo structures to make maintenance easier - so check my GitHub repos for the latest individual mod source code, and if it doesn't exist, then feel free to decompile the .pbo using Mikero tools etc. to get the code. All my mods are 100% open source and free to do what you want with._
 
 # Credit:
 - This pack also includes [ViewInventory](https://steamcommunity.com/sharedfiles/filedetails/?id=2833363308) mod made by affenb3rt, modified to hard-code client-only config.
