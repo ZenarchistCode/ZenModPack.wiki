@@ -8,9 +8,9 @@ This file generation will take a while to do its thing on the first startup, so 
 
 You can tweak each mod individually in their own specific config JSON's, but to make it easier to turn mods on/off in one place, I also included a master config.
 
-This master config allows you to enable/disable certain crafting recipes etc, so you have full control over which mods to turn on or off. When you first launch a server with my modpack ALL my mods will be disabled - you need to go into the master config and enable the ones you want.
+This master config allows you to enable/disable specific mods. When you first launch a server with my modpack, ALL my mods will be disabled - you need to go into the master config and enable the ones you want.
 
-The mod pack has been written to be as efficient as possible - so if you disable a mod, none of its code will run, so having disabled mods on the list shouldn't have any noticeable negative impact on server performance. 
+My modpack has been designed to be as efficient as possible - so if you disable a mod, none of its code will run, so having disabled mods on the list shouldn't have any noticeable negative impact on server performance. 
 
 There are two lists in this file:
 
@@ -22,9 +22,9 @@ There are two lists in this file:
 
 All my mods now use [Community Framework](https://steamcommunity.com/workshop/filedetails/?id=1559212036) for vanilla item data persistence.
 
-This means you can safely enable/disable any mods within this master config whenever you want, and you can safely add my mods to your server at any time mid-wipe.
+This means you can safely enable/disable any mods within this master config whenever you want, and you can safely add my mods to your server at any time mid-wipe. No wipe is required before adding my mods.
 
-However, I do not recommend _removing_ my modpack without wiping the server first. If you decide you no longer want any of my mods running mid-wipe, it's better to disable them all in the master config (set all values to 0), remove my types.xml entries, and wait until you wipe the server before removing the modpack to avoid data corruption of your persistence files.
+However, I do not recommend _removing_ my modpack without wiping the server too, unless you have _not_ spawned any of my custom items into the world.
 
 # Mods
 
