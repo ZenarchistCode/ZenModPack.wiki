@@ -20,7 +20,7 @@ This means you can place chicken coops on Namalsk for example, and players can h
 
 The server may take a while to scan the map for chicken coops when you first run the mod (usually within 1-2 minutes). After the mod scans the map for chicken coops it will save the locations of them all so the next reboot will be much faster.
 
-If you need to re-scan the map for chicken coops (eg. after adding custom coops with the DayZ Editor) then set DumpObjectLocations to 1 in the config. And if you need to temporarily disable the chicken coops for any reason without deleting the locations, just set SpawnChickenCoops to 0 and the next restart will not allow harvesting feathers from the coops.
+If you need to re-scan the map for chicken coops (eg. after adding custom coops with the DayZ Editor) then either delete the config file to refresh it or set `DumpAllObjects` to 1 in the config. And if you need to temporarily disable the chicken coops for any reason without deleting the locations, just set `SpawnObjects` to 0 and the next restart will not allow harvesting feathers from the coops.
 
 The message displayed when a chicken coop runs out of feathers is also in the config for other language compatibility ("NoFeathersLeftMessage").
 
@@ -30,65 +30,27 @@ MaxFeathersPerCollect allows you to specify how many feathers can be found per a
 
 Some maps might have more coops than others, so you should tweak these values depending on how easy you want players to be able to make crossbow bolts on your server.
 
-WIth the default settings, if the player is not wearing gloves there is a small chance of cutting themselves (10% or 0.1) - this can be adjusted or disabled by tweaking ChanceOfBleed (set to 0 to disable).
+With the default settings, if the player is not wearing gloves there is a small chance of cutting themselves (10% or 0.1) - this can be adjusted or disabled by tweaking ChanceOfBleed (set to 0 to disable).
 
 DamageGloves is how much damage to deal to gloves if they are worn (there is no chance of bleeding if gloves are worn).
 
-Don't touch Offset or Orient, those are just there to allow you to add new chicken coop objects in the future if required. Offset is the location offset to place the invisible chicken coop action object on top of the static coop object, and orientation is the orientation offset. Turn DebugOn to 1 to see the actual coop action objects as a red hologram if required.
-
 # ZenChickenCoopsConfig.json
 
-`%server_profile/Zenarchist/ZenChickenCoopsConfig.json`
+`profiles/Zenarchist/ZenChickenCoopsConfig.json`
 
-<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">{</span>
-<span class="line_wrapper">    "ConfigVersion": "1", // Don't touch this</span>
-<span class="line_wrapper">    "LogsOn": 0, // Turn on/off text logs (for debugging)</span>
-<span class="line_wrapper">    "DebugOn": 0, // Turn on/off debug objects (leave off unless debugging)</span>
-<span class="line_wrapper">    "DumpObjectLocations": 0, // Re-dump the coop locations (leave off unless changing maps etc)</span>
-<span class="line_wrapper">    "SpawnChickenCoops": 1, // Turn on/off the chicken coop spawning</span>
-<span class="line_wrapper">    "NoFeathersLeftMessage": "It seems there are no feathers left...", // The message for no more feathers</span>
-<span class="line_wrapper">    "CoopTypes": [ // The list of chicken coop types</span>
-<span class="line_wrapper">        {</span>
-<span class="line_wrapper">            "TypeName": "_chickencoop", // The static object classname to attach this to</span>
-<span class="line_wrapper">            "ObjectName": "Zen_ChickenCoop", // The invisible coop to attach this to (this one is small)</span>
-<span class="line_wrapper">            "MinFeathers": 0, // Minimum feathers you can get from this coop</span>
-<span class="line_wrapper">            "MaxFeathers": 10, // Maximum feathers (randomly decides a quantity between these values on server startup)</span>
-<span class="line_wrapper">            "MaxFeathersPerCollect": 3, // Maximum feathers you can collect from 1 action rotation (random between 1 and this)</span>
-<span class="line_wrapper">            "ChanceOfBleed": 0.05000000074505806, // Chance of getting a cut while searching for feathers</span>
-<span class="line_wrapper">            "DamageGloves": 5.0, // Damage to gloves after search action is complete</span>
-<span class="line_wrapper">            "Offset": [ // 3D position offset for this item when attached to the static chicken coop object</span>
-<span class="line_wrapper">                0.0,</span>
-<span class="line_wrapper">                0.0,</span>
-<span class="line_wrapper">                0.0</span>
-<span class="line_wrapper">            ],</span>
-<span class="line_wrapper">            "Orient": [ // 3D orientation offset for this item when attached to the static chicken coop object</span>
-<span class="line_wrapper">                90.0,</span>
-<span class="line_wrapper">                0.0,</span>
-<span class="line_wrapper">                0.0</span>
-<span class="line_wrapper">            ]</span>
-<span class="line_wrapper">        },</span>
-<span class="line_wrapper">        {</span>
-<span class="line_wrapper">            "TypeName": "_hutch",</span>
-<span class="line_wrapper">            "ObjectName": "Zen_ChickenCoop2", // Slightly larger invisible chicken coop object for hutches</span>
-<span class="line_wrapper">            "MinFeathers": 0,</span>
-<span class="line_wrapper">            "MaxFeathers": 30,</span>
-<span class="line_wrapper">            "MaxFeathersPerCollect": 6,</span>
-<span class="line_wrapper">            "ChanceOfBleed": 0.05000000074505806,</span>
-<span class="line_wrapper">            "DamageGloves": 5.0,</span>
-<span class="line_wrapper">            "Offset": [</span>
-<span class="line_wrapper">                0.0,</span>
-<span class="line_wrapper">                0.800000011920929,</span>
-<span class="line_wrapper">                0.20000000298023225</span>
-<span class="line_wrapper">            ],</span>
-<span class="line_wrapper">            "Orient": [</span>
-<span class="line_wrapper">                90.0,</span>
-<span class="line_wrapper">                0.0,</span>
-<span class="line_wrapper">                0.0</span>
-<span class="line_wrapper">            ]</span>
-<span class="line_wrapper">        }</span>
-<span class="line_wrapper">    ],</span>
-<span class="line_wrapper">    "CoopPositions": [] // List of automatically-detected chicken coop locations. Don't touch this.</span></pre>
+```
+{
+    "ConfigVersion": "1.29.1", // Don't touch
+    "DumpAllObjects": 0, // Set to 1 to force a new object scan & position dump
+    "SpawnMapGroupPosXML": 0, // Set to 1 to spawn a mapgrouppos_new_entries.xml file in the profiles root folder
+    "SpawnObjects": 1, // Set to 0 to disable spawning the invisible chicken coops (ie. disable the mod)
+    "SpawnHooks": [], // A list of static objects to scan and hook onto
+    "DebugOn": 0, // Set to 1 to enable debug mode (lets you see the invisible coop objects in-game)
+    "NoFeathersLeftMessage": "#STR_ZenNoFeathersLeft", // The text message sent to players when feathers are all gone
+    "CoopTypes": [] // Chicken coop config for specific chicken coops
+}
+```
 
 # Master Config
 
-To disable this mod set `"ZenAutoRun": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
+To disable this mod set `"ZenChickenCoops": 0` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config)
