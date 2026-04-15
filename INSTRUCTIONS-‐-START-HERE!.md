@@ -1,5 +1,3 @@
-_NOTE: Work in progress as of 15th April 2026_
-
 This file lists the steps I recommend going through to set up my modpack (or any of my mods) - click the titles to be taken to their respective guides:
 
 # 1. [General Setup Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/General-Setup)
