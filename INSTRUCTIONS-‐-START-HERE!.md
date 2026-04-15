@@ -1,6 +1,6 @@
 _NOTE: Work in progress as of 15th April 2026_
 
-This file lists the steps I recommend going through to set up my modpack (or any of my mods):
+This file lists the steps I recommend going through to set up my modpack (or any of my mods) - click the titles to be taken to their respective guides:
 
 # 1. [General Setup Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/General-Setup)
 
@@ -13,3 +13,9 @@ This explains the optional settings for my core mod which is a dependency for ma
 # 3. [ZenModPackConfig.json Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config)
 
 This file which auto-generates in `profiles/Zenarchist/Core/ZenModPackConfig.json` controls switching on/off all my modpack mods individually.
+
+# 4. [Mod Wiki](https://github.com/ZenarchistCode/ZenModPack/wiki)
+
+Once you've set up the core mod, the XML files, and generated all the JSON files on your first server reboot after adding my mods, now it's time to drill down into each specific mod wiki guide if you're interested in learning more about each mod.
+
+Go to the [master config guide](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config) for a list of all my mods contained in the modpack and a description of what each one does, complete with links to each wiki guide for the corresponding mod.
