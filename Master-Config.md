@@ -26,97 +26,97 @@ All my mods now use Community Framework for item persistence, so the mods should
 
 # Mods
 
-[b]ZenAlcohol[/b]: Drinking too much alcohol makes the player sick.
-[b]ZenAllowMapBagSlot[/b]: Allows placing map items on bag tool slot.
-[b]ZenAntiCombatLogout[/b]: Prevents people logging out too soon after combat.
-[b]ZenAutoConvertStash[/b]: Converts buried dirt stashes to snow texture on snow maps.
-[b]ZenAutoRun[/b]: Enables players to auto-run in-game via hotkey.
-[b]ZenAutoStackItems[/b]: Enables auto-stack of stackable looted items.
-[b]ZenAutoWinterDetect[/b]: Prevents digging crops on winter modded maps.
-[b]ZenBackwardsCaps[/b]: Enables players to turn baseball caps backwards.
-[b]ZenBasebuildingConfig[/b]: Enables basebuilding config file features.
-[b]ZenBatteryPASPersistence[/b]: Enables PA systems to save attached car battery on restarts.
-[b]ZenBetterChatFont[/b]: Uses a better font style for game chat.
-[b]ZenBloodDrips[/b]: Enables blood drops for wounded players and animals.
-[b]ZenBrokenGlasses[/b]: Enables broken glass visual effect for damaged glasses/goggles.
-[b]ZenBuildingDescription[/b]: Enables hold F to list building material requirements.
-[b]ZenCampSites[/b]: Enables dynamic camp site spawns with fireplaces and loot in them.
-[b]ZenCamoCamp[/b]: Enables crafting my custom camo net shelter kit.
-[b]ZenCanteenTablets[/b]: Enables being able to attach chlorine tablets on canteens.
-[b]ZenCarAttachments[/b]: Enables extra car attachments to place tools onto cars.
-[b]ZenCarBatteryIcon[/b]: Enables the car battery's charge status as an LED light on HUD.
-[b]ZenCarCompass[/b]: Enables attaching compass to dashboard of certain cars.
-[b]ZenCarGlovebox[/b]: Enables a glovebox storage compartment only visible inside cars.
-[b]ZenCarWorkbench[/b]: Enables crafting my custom car workbench storage item kit.
-[b]ZenCarsCutDownTrees[/b]: Enables car crashes to knock down large trees & bushes.
-[b]ZenCatchRain[/b]: Enables player to catch heavy rain in water containers.
-[b]ZenCauseOfDeath[/b]: Enables players to check the cause of death of dead players.
-[b]ZenChess[/b]: Enables crafting my custom chess board and chess pieces.
-[b]ZenChickenCoops[/b]: Enables harvesting feathers from chicken coops.
-[b]ZenChristmasTreeCraft[/b]: Enables crafting my custom Christmas tree kit.
-[b]ZenComboLocks[/b]: Enables enhance vanilla combination lock functionality.
-[b]ZenCombineJSON[/b]: Lets you specify which items can be combined via JSON config.
-[b]ZenCraftRagHands[/b]: Enables player ability to craft rags from clothes with bare hands.
-[b]ZenCraftingSounds[/b]: Enables my custom crafting sounds mod.
-[b]ZenDoubleArmbands[/b]:
-[b]ZenDropRuinedClothing[/b]:
-[b]ZenDynamicZoneLoot[/b]:
-[b]ZenEarPlugs[/b]:
-[b]ZenFireFuel[/b]:
-[b]ZenFireWood[/b]:
-[b]ZenFireplaceStick[/b]:
-[b]ZenFishingConfig[/b]:
-[b]ZenFixCarAttachmentGUI[/b]:
-[b]ZenGhillie[/b]:
-[b]ZenGlovebox[/b]:
-[b]ZenGraves[/b]:
-[b]ZenGroundCleaning[/b]:
-[b]ZenHideGearInCars[/b]:
-[b]ZenHints[/b]:
-[b]ZenHologram[/b]:
-[b]ZenHologramControls[/b]:
-[b]ZenImmersiveChatHUD[/b]:
-[b]ZenImmersiveLogin[/b]:
-[b]ZenInformWeaponStateBug[/b]:
-[b]ZenInventoryAnimation[/b]:
-[b]ZenItemTimestamp[/b]:
-[b]ZenKnifeGardens[/b]:
-[b]ZenLazyActions[/b]:
-[b]ZenLeftovers[/b]:
-[b]ZenLogPiles[/b]:
-[b]ZenMagObfuscation[/b]:
-[b]ZenMap[/b]:
-[b]ZenModLogger[/b]:
-[b]ZenMusic[/b]:
-[b]ZenNightConfig[/b]:
-[b]ZenNotes[/b]:
-[b]ZenNotifications[/b]:
-[b]ZenOpenCansRock[/b]:
-[b]ZenPainting[/b]:
-[b]ZenPersistentTrees[/b]:
-[b]ZenPimpMyRide[/b]:
-[b]ZenRadioPlugin[/b]:
-[b]ZenRaidAlarm[/b]:
-[b]ZenRebuildableWells[/b]:
-[b]ZenRepairJSON[/b]:
-[b]ZenRepairPumps[/b]:
-[b]ZenRepairWells[/b]:
-[b]ZenServerGUI[/b]:
-[b]ZenShelterCargo[/b]:
-[b]ZenShove[/b]:
-[b]ZenSleep[/b]:
-[b]ZenSplitUI[/b]:
-[b]ZenStaminaSlope[/b]:
-[b]ZenTerritories[/b]:
-[b]ZenTimeBomb[/b]:
-[b]ZenTireRack[/b]:
-[b]ZenTreasure[/b]:
-[b]ZenTreesplosions[/b]:
-[b]ZenWeaponEngrave[/b]:
-[b]ZenWoodHealth[/b]:
-[b]ZenZombieConfig[/b]:
-[b]ZenZombieController[/b]:
-[b]ZenZombieDoors[/b]:
+**ZenAlcohol**: Drinking too much alcohol makes the player sick.
+**ZenAllowMapBagSlot**: Allows placing map items on bag tool slot.
+**ZenAntiCombatLogout**: Prevents people logging out too soon after combat.
+**ZenAutoConvertStash**: Converts buried dirt stashes to snow texture on snow maps.
+**ZenAutoRun**: Enables players to auto-run in-game via hotkey.
+**ZenAutoStackItems**: Enables auto-stack of stackable looted items.
+**ZenAutoWinterDetect**: Prevents digging crops on winter modded maps.
+**ZenBackwardsCaps**: Enables players to turn baseball caps backwards.
+**ZenBasebuildingConfig**: Enables basebuilding config file features.
+**ZenBatteryPASPersistence**: Enables PA systems to save attached car battery on restarts.
+**ZenBetterChatFont**: Uses a better font style for game chat.
+**ZenBloodDrips**: Enables blood drops for wounded players and animals.
+**ZenBrokenGlasses**: Enables broken glass visual effect for damaged glasses/goggles.
+**ZenBuildingDescription**: Enables hold F to list building material requirements.
+**ZenCampSites**: Enables dynamic camp site spawns with fireplaces and loot in them.
+**ZenCamoCamp**: Enables crafting my custom camo net shelter kit.
+**ZenCanteenTablets**: Enables being able to attach chlorine tablets on canteens.
+**ZenCarAttachments**: Enables extra car attachments to place tools onto cars.
+**ZenCarBatteryIcon**: Enables the car battery's charge status as an LED light on HUD.
+**ZenCarCompass**: Enables attaching compass to dashboard of certain cars.
+**ZenCarGlovebox**: Enables a glovebox storage compartment only visible inside cars.
+**ZenCarWorkbench**: Enables crafting my custom car workbench storage item kit.
+**ZenCarsCutDownTrees**: Enables car crashes to knock down large trees & bushes.
+**ZenCatchRain**: Enables player to catch heavy rain in water containers.
+**ZenCauseOfDeath**: Enables players to check the cause of death of dead players.
+**ZenChess**: Enables crafting my custom chess board and chess pieces.
+**ZenChickenCoops**: Enables harvesting feathers from chicken coops.
+**ZenChristmasTreeCraft**: Enables crafting my custom Christmas tree kit.
+**ZenComboLocks**: Enables enhance vanilla combination lock functionality.
+**ZenCombineJSON**: Lets you specify which items can be combined via JSON config.
+**ZenCraftRagHands**: Enables player ability to craft rags from clothes with bare hands.
+**ZenCraftingSounds**: Enables my custom crafting sounds mod.
+**ZenDoubleArmbands**:
+**ZenDropRuinedClothing**:
+**ZenDynamicZoneLoot**:
+**ZenEarPlugs**:
+**ZenFireFuel**:
+**ZenFireWood**:
+**ZenFireplaceStick**:
+**ZenFishingConfig**:
+**ZenFixCarAttachmentGUI**:
+**ZenGhillie**:
+**ZenGlovebox**:
+**ZenGraves**:
+**ZenGroundCleaning**:
+**ZenHideGearInCars**:
+**ZenHints**:
+**ZenHologram**:
+**ZenHologramControls**:
+**ZenImmersiveChatHUD**:
+**ZenImmersiveLogin**:
+**ZenInformWeaponStateBug**:
+**ZenInventoryAnimation**:
+**ZenItemTimestamp**:
+**ZenKnifeGardens**:
+**ZenLazyActions**:
+**ZenLeftovers**:
+**ZenLogPiles**:
+**ZenMagObfuscation**:
+**ZenMap**:
+**ZenModLogger**:
+**ZenMusic**:
+**ZenNightConfig**:
+**ZenNotes**:
+**ZenNotifications**:
+**ZenOpenCansRock**:
+**ZenPainting**:
+**ZenPersistentTrees**:
+**ZenPimpMyRide**:
+**ZenRadioPlugin**:
+**ZenRaidAlarm**:
+**ZenRebuildableWells**:
+**ZenRepairJSON**:
+**ZenRepairPumps**:
+**ZenRepairWells**:
+**ZenServerGUI**:
+**ZenShelterCargo**:
+**ZenShove**:
+**ZenSleep**:
+**ZenSplitUI**:
+**ZenStaminaSlope**:
+**ZenTerritories**:
+**ZenTimeBomb**:
+**ZenTireRack**:
+**ZenTreasure**:
+**ZenTreesplosions**:
+**ZenWeaponEngrave**:
+**ZenWoodHealth**:
+**ZenZombieConfig**:
+**ZenZombieController**:
+**ZenZombieDoors**:
 
 # Default Config
 
