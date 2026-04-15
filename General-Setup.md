@@ -1,10 +1,8 @@
 # Requirements
 
-This modpack requires [Community Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) mod to work.
+This modpack requires [Community Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036) mod and [Zen Mod Core]() to work.
 
-# General Setup Guide
-
-[Click here](https://github.com/ZenarchistCode/ZenModPack/wiki/XMLs-and-JSON-Examples) for a guide on how my modpack's JSON and XML config works.
+# XML Config
 
 The first thing I recommend doing is setting up a custom `types.xml` folder structure to keep all my mod entries separate from other mods and vanilla config.
 
@@ -36,7 +34,9 @@ For those new to server admin, you can do this for any mod's `types.xml`. You ca
 
 Just don't forget to add every new types filepath in `cfgeconomycore.xml`.
 
-# JSON Config:
+NOTE: The [mapgroupproto.xml](https://github.com/ZenarchistCode/ZenModPackExamples/blob/XML/mapgroupproto.xml) additions are only if you want hunting loot to spawn in my static [treehouses](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treehouse) (which must be placed using DayZ Editor or admin tools).
+
+# JSON Config
 
 The JSON config files for each mod will be automatically generated the first time you start your server with my modpack installed.
 
