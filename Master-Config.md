@@ -87,7 +87,7 @@ Here is an example of the default config (may change as mods are added over time
         "ZenDoubleArmbands": 1,
         "ZenRepairJSON": 1,
         "ZenCarsCutDownTrees": 1,
-        "ZenSleep": 0,
+        "ZenSleep": 1,
         "ZenCarGlovebox": 1,
         "ZenMusic": 1,
         "ZenChess": 1,
