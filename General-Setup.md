@@ -13,22 +13,26 @@ The way to do this is easy, just open this file:
 And add this code to it underneath the `</defaults>` tag:
 
 ```    
-    <ce folder="db/CustomTypes/Zenarchist">
+    <ce folder="db/Zenarchist">
         <file name="types.xml" type="types" />
         <file name="events.xml" type="events" />
         <file name="cfgspawnabletypes.xml" type="spawnabletypes" />
     </ce>
 ```
 
-Then create this folder structure: `%server_folder/mpmissions/map_name/db/CustomTypes/Zenarchist`
+Then create a new folder in the `db` folder, so you have this folder structure: `server_folder/mpmissions/map_name/db/Zenarchist`
 
 And either paste in the XML files from this [example XML config](https://github.com/ZenarchistCode/ZenModPackExamples/tree/XML), or create these two text files and add the types in separately for each mod you plan to use:
 
-`server_folder/mpmissions/map_name/db/CustomTypes/Zenarchist/types.xml`
+`server_folder/mpmissions/map_name/db/Zenarchist/types.xml`
 
-`server_folder/mpmissions/map_name/db/CustomTypes/Zenarchist/cfgspawnabletypes.xml`
+`server_folder/mpmissions/map_name/db/Zenarchist/cfgspawnabletypes.xml`
 
 This will keep all my mod's types entries separate from other mods + the vanilla XMLs.
+
+Inside the [Zen's Enormous Package](https://steamcommunity.com/sharedfiles/filedetails/?id=3288979834) mod folder downloaded from the Steam Workshop you will find the default `*.xml` files with all modded classname entries contained in them. To see this files, simply click this button:
+
+<img width="604" height="358" alt="openfolder" src="https://github.com/user-attachments/assets/113e23bc-5af6-4536-a193-1249dd9583f1" />
 
 For those new to server admin, you can do this for any mod's `types.xml`. You can also have multiple types files in the same folder (eg. `types_music.xml` + `types_treasure.xml` for my mods etc), and you can even split up the vanilla `types.xml` to separate food/ammo/weapons etc to keep things better organized. 
 
@@ -38,15 +42,9 @@ NOTE: The [mapgroupproto.xml](https://github.com/ZenarchistCode/ZenModPackExampl
 
 # JSON Config
 
-The JSON config files for each mod will be automatically generated the first time you start your server with my modpack installed.
+The JSON config files for each mod will be automatically generated the first time you start your server with any of my mods installed.
 
-You can view my personal server's JSON config setup by [clicking here](https://github.com/ZenarchistCode/ZenModPackExamples/tree/JSON/Zenarchist) if you want to use them for reference or just copy & paste my server config.
-
-There's a lot to learn and tweak with these mods, but I've made them as auto-pilot as possible and configuring them individually is mostly optional - but I highly recommend looking through my example files to get an idea of how the mods work and how to tweak their settings.
-
-# Templates & Examples
-
-Inside the mod folder from the Steam Workshop of this packed mod you will find the default `*.xml` files with all modded classname entries contained in them. 
+There's a lot to learn and tweak with these mods, but I've made them as auto-pilot as possible and configuring them individually is mostly optional - but I highly recommend looking through the wiki guide for each mod you want to set up to see what each setting does.
 
 # TYPES NOTE
 
