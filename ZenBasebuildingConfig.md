@@ -20,6 +20,7 @@ Config file: `profiles/Zenarchist/ZenBasebuildingConfig.json`
 
 ```
 {
+    "ConfigVersion": "1.29.1",
     "DebugOn": 0,
     "PackTentsAnywhere": 1, // Enables the "pack" action on EMPTY tents from anywhere outside them
     "CantPlaceInsideOfSelf": { // List of items which cannot be placed within X meters of themselves
