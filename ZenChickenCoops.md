@@ -20,6 +20,8 @@ It works with the vanilla static objects and any bldr_ objects placed with the D
 
 This means you can place chicken coops on Namalsk for example, and players can harvest feathers from them.
 
+Note: When you run your server for the first time after installing the mod, the mod will take some time to automatically detect all the hooked objects and saves them to the json DB located in `mpmissions/map_name/storage_1/zenarchist/hookspawnerdb/XXX_DB.json`
+
 The server may take a while to scan the map for chicken coops when you first run the mod (usually within 1-2 minutes). After the mod scans the map for chicken coops it will save the locations of them all so the next reboot will be much faster.
 
 If you need to re-scan the map for chicken coops (eg. after adding custom coops with the DayZ Editor) then either delete the config file to refresh it or set `DumpAllObjects` to 1 in the config. And if you need to temporarily disable the chicken coops for any reason without deleting the locations, just set `SpawnObjects` to 0 and the next restart will not allow harvesting feathers from the coops.
