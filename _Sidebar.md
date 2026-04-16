@@ -35,7 +35,7 @@ Mods which affect game mechanics:
 * [ZenCarsCutDownTrees](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCarsCutDownTrees)
 * [ZenCanteenTablets](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCanteenTablets)
 * [ZenCatchRain](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCatchRain)
-* [ZenCauseOfDeath](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Cause-of-Death)
+* [ZenCauseOfDeath](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCauseOfDeath)
 * [ZenChickenCoops](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Chicken-Coops)
 * [ZenCraftingSounds](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Crafting-Sounds)
 * [ZenComboLocks](https://github.com/ZenarchistCode/ZenModPack/wiki/Combination-Locks-Overhaul)
