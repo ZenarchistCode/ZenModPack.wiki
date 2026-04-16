@@ -72,6 +72,7 @@ Mods which add gear to the game:
 * [ZenCamoCamp](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCamoCamp)
 * [ZenCarWorkbench](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCarWorkbench)
 * [ZenChess](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenChess)
+* [ZenChristmasTreeCraft](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenChristmasTreeCraft)
 * [ZenConcussionGrenade](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Concussion-Grenade)
 * [ZenDoubleArmbands](https://github.com/ZenarchistCode/ZenModPack/wiki/Double-Armbands)
 * [ZenFlint](https://github.com/ZenarchistCode/ZenModPack/wiki/Flint)
