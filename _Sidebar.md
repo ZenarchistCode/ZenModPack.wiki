@@ -83,7 +83,7 @@ Mods which add gear to the game:
 * [ZenConcussionGrenade](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Concussion-Grenade)
 * [ZenDoubleArmbands](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenDoubleArmbands)
 * [ZenFlint](https://github.com/ZenarchistCode/ZenModPack/wiki/Flint)
-* [ZenGhillie](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camo-Net-Ghillie)
+* [ZenGhillie](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenGhillie)
 * [ZenLadders](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Ladders)
 * [ZenMusic](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Music-Mod)
 * [ZenNotes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Notes)
