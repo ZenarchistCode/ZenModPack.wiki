@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenAlcohol` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 ![image](https://github.com/user-attachments/assets/7d690553-0b0e-490d-87b1-d2a8da280ae2)
 
 # What Is This?
@@ -25,7 +27,3 @@ These text messages can be seen through walls, just as voice can be heard throug
 I made this mod because quite a few times my mic has stopped working in-game due to changing my audio settings for work-related stuff and I've had to type text in a panic to explain the situation and about 50% of the time players don't even see the text chat in the textbox, so this mod helps with that. Also it's obviously a good mod for role-play servers.
 
 As with all my mods, it's open-source and you're free to do what you want with it - just be gentle.
-
-# Master Config
-
-To disable this mod set `"ZenImmersiveChatHUD": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
