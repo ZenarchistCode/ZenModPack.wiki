@@ -49,16 +49,25 @@ This gives any players engaged in combat plenty of time to find the player and k
 
 The messages are stringtable'd and translated to all languages, but if the language translation is wrong for your language feel free to repack the mod and change the stringtable.csv file.
 
-# Default Configuration:
+# ZenAntiCombatLogoutConfig.json:
 
-<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">CombatLogoutSecs <span style="color:#d2cd86; ">=</span> <span style="color:#008c00; ">300</span><span style="color:#b060b0; ">;</span> <span style="color:#9999a9; ">// How many seconds to keep player on server after engaging in combat</span></span>
-<span class="line_wrapper">DisableExitButtonSecs <span style="color:#d2cd86; ">=</span> <span style="color:#008c00; ">5</span><span style="color:#b060b0; ">;</span> <span style="color:#9999a9; ">// How many seconds to disable the Exit button when logging out after combat (set to same as CombatLogoutSecs to disable button entirely)</span></span>
-<span class="line_wrapper">NotifyPlayerOfPenalty <span style="color:#d2cd86; ">=</span> true<span style="color:#b060b0; ">;</span> <span style="color:#9999a9; ">// Whether or not to notify the player of the penalty for combat logging on the logout window text</span></span>
-<span class="line_wrapper">TriggerOnGunshot <span style="color:#d2cd86; ">=</span> false<span style="color:#b060b0; ">;</span> <span style="color:#9999a9; ">// Whether or not to trigger the combat log timer for simply firing your gun (hunting, raiding etc)</span></span>
-<span class="line_wrapper">TriggerOnBulletImpactRadius <span style="color:#d2cd86; ">=</span> <span style="color:#008c00; ">0</span><span style="color:#b060b0; ">;</span> <span style="color:#9999a9; ">// // Experimental (set to 0 to disable) - Radius in meters around bullet impact to detect and flag players for engaging in combat</span></span>
-<span class="line_wrapper">TriggerOnExplosiveRadius <span style="color:#d2cd86; ">=</span> <span style="color:#008c00; ">30</span><span style="color:#b060b0; ">;</span> <span style="color:#9999a9; ">// Radius around explosions to detect and flag players for engaging in combat (includes ChemGas grenades, set to 0 to disable)</span></span>
-<span class="line_wrapper">DropFlareOnPlayer <span style="color:#d2cd86; ">=</span> <span style="color:#008c00; ">0</span><span style="color:#b060b0; ">;</span> <span style="color:#9999a9; ">// Whether or not to drop a flare on a player (0 = disabled, 1 = when they logout before timer, 2 = when they are auto-killed for combat logging)</span></span>
-<span class="line_wrapper">KillPlayer <span style="color:#d2cd86; ">=</span> <span style="color:#008c00; ">0</span><span style="color:#b060b0; ">;</span> <span style="color:#9999a9; ">// Whether or not to kill a player for leaving the server before the combat log timer runs out</span></span></pre>
+```
+{
+    "ConfigVersion": "1.29.1", // Don't touch
+    "CombatLogoutSecs": 300, // Seconds til player character disconnects if logging out after combat
+    "DisableExitButtonSecs": 5, // How long to disable EXIT button before allowing force-disconnect
+    "NotifyPlayerOfPenalty": 1, // Whether or not to notify the player of what is happening
+    "TriggerOnGunshot": 0, // If enabled (1), then trigger combat log timer for any gunshot
+    "TriggerForExpansionAI": 0, // If enabled (1), then trigger for player vs Expansion AI bots
+    "TriggerOnBulletImpactRadius": 0, // This is the meters within a bullet impact to trigger PVP timer
+    "TriggerOnExplosiveRadius": 30, // This is the meters within an explosion to trigger PVP timer
+    "DropFlareOnPlayer": 0, // If enabled (1) and a player force-disconnects from PVP, drop a lit flare under them
+    "KillPlayer": 0, // If enabled (1) and a player force-disconnects from PVP, kill their character immediately
+    "DiscordWebhooks": [ // A list of Discord webhooks to send potential attempted combat-log situations (for admins)
+        "OnlyWorksIfZenDiscordAPIPresent"
+    ]
+}
+```
 
 # Master Config
 
