@@ -25,6 +25,7 @@ Mods which affect game mechanics:
 * [ZenAutoRun](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenAutoRun)
 * [ZenBasebuildingConfig](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBasebuildingConfig)
 * [ZenBatteryPASPersistence](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBatteryPASPersistence)
+* [ZenBetterChatFont](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBetterChatFont)
 * [ZenBrokenGlasses](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBrokenGlasses)
 * [ZenCarGlovebox](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Glovebox)
 * [ZenCanteenTablets](https://github.com/ZenarchistCode/ZenModPack/wiki/Canteen-Tablets)
