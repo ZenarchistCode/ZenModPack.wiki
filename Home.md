@@ -20,6 +20,8 @@ This is another reason why I made this modpack - to keep all my mods organized a
 
 # Installation & Uninstallation
 
+[Click here](https://github.com/ZenarchistCode/ZenModPack/wiki/INSTRUCTIONS-%E2%80%90-START-HERE!) to read a step-by-step instruction setup guide.
+
 As of DayZ update 1.29 I have moved all my persistence storage for vanilla items onto Community Framework's persistence framework, which means it is now safe to ADD, or turn on/off any of my mods in my modpack without wiping your server.
 
 As for REMOVING mods - disabling them via `ZenModPackConfig.json` is perfectly safe, but removing the entire modpack (or any individual PBOs) mid-wipe is not recommended unless you really know what you're doing. If you have spawned in any custom gear and players have picked it up in-game then removing the mod mid-wipe can corrupt the player character's inventories and cause stability issues - so **ALWAYS BACK UP YOUR STORAGE FOLDER BEFORE MESSING WITH MOD ADD/REMOVAL!**
