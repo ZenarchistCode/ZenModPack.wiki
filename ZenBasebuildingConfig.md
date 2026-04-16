@@ -2,7 +2,7 @@ _**NOTE:** This mod is included in my modpack and can be enabled/disabled via `Z
 
 # What Is This?
 
-This mod is mainly intended for use on Vanilla+ servers like mine where I want to reduce build anywhere abuse.
+This mod is mainly intended for use on Vanilla+ servers where you want to reduce build-anywhere abuse.
 
 The config here only applies to BaseBuilding stuff if "disableIsBaseViableCheck" is true in vanilla cfggameplay.json for build anywhere.
 
