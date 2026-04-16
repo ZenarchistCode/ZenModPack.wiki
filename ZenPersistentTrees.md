@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenPersistentTrees` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 ![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/445ad6eb-8f53-42ac-b275-5e3c032bc6ba)
 
 # What Is This?
@@ -32,15 +34,13 @@ Only catch is you can no longer use cut-down trees or bushes to track players, b
 
 You can modify the config for this mod in `%server_profile/Zenarchist/ZenTreesConfig.json`
 
-<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">{</span>
-<span class="line_wrapper">    "ConfigVersion": "2", // Don't touch</span>
-<span class="line_wrapper">    "TimeToRespawn": 259200, // Time in seconds until a tree respawns</span>
-<span class="line_wrapper">    "TreeHard": 1, // 0/1 turns off/on large trees</span>
-<span class="line_wrapper">    "TreeSoft": 1, // 0/1 turns off/on small trees</span>
-<span class="line_wrapper">    "BushHard": 1, // 0/1 turns off/on heavy bushes</span>
-<span class="line_wrapper">    "BushSoft": 1  // 0/1 turns off/on light bushes</span>
-<span class="line_wrapper">}</span></pre>
-
-# Master Config
-
-To disable this mod set `"ZenPersistentTrees": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
+```
+{
+    "ConfigVersion": "1.29.1", // Don't touch
+    "TimeToRespawn": 259200, // Time in seconds until a tree respawns
+    "TreeHard": 1, // 0/1 turns off/on large trees
+    "TreeSoft": 1, // 0/1 turns off/on small trees
+    "BushHard": 1, // 0/1 turns off/on heavy bushes
+    "BushSoft": 1  // 0/1 turns off/on light bushes
+}
+```
