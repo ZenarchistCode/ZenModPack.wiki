@@ -30,9 +30,9 @@ This mod is intended for hardcore servers, it makes basebuilding and survival a 
 
 Only catch is you can no longer use cut-down trees or bushes to track players, but if a player leaves sticks/logs/firewood behind then you know it was cut down recently as these do not spawn when my mod cuts down the trees.
 
-# ZenTreesConfig.json Config
+# Config
 
-You can modify the config for this mod in `%server_profile/Zenarchist/ZenTreesConfig.json`
+Config file `profiles/Zenarchist/ZenPersistentTreesConfig.json`
 
 ```
 {
