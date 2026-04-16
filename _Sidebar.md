@@ -18,6 +18,7 @@
 # Game Mechanics
 Mods which affect game mechanics:
 * [ZenAlcohol](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenAlcohol)
+* [ZenAllowMapBagSlot](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenAllowMapBagSlot)
 * [ZenAntiCombatLogout](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Anti%E2%80%90Combat-Logout)
 * [ZenAutoRun](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-AutoRun)
 * [ZenBasebuildingConfig](https://github.com/ZenarchistCode/ZenModPack/wiki/Basebuilding-Config)
