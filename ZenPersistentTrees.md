@@ -32,7 +32,7 @@ Only catch is you can no longer use cut-down trees or bushes to track players, b
 
 # Config
 
-Config file `profiles/Zenarchist/ZenPersistentTreesConfig.json`
+Config file: `profiles/Zenarchist/ZenPersistentTreesConfig.json`
 
 ```
 {
