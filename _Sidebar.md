@@ -70,7 +70,7 @@ Mods which add gear to the game:
 * [ZenBunnyMasks](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Bunny-Mask)
 * [ZenGhillie](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camo-Net-Ghillie)
 * [ZenCamoCamp](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCamoCamp)
-* [ZenCarWorkbench](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Car-Workbench)
+* [ZenCarWorkbench](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCarWorkbench)
 * [ZenChess](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Chess)
 * [ZenConcussionGrenade](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Concussion-Grenade)
 * [ZenDoubleArmbands](https://github.com/ZenarchistCode/ZenModPack/wiki/Double-Armbands)
