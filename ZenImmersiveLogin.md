@@ -14,4 +14,4 @@ The mod also creates a fire next to the player when they first spawn a fresh cha
 
 You can disable the fireplace being created when a player spawns a new character by creating a .txt file in your server profiles folder.
 
-If you create a file called `disablespawnfire.txt` in the directory `%server_root/profiles/Zenarchist/disablespawnfire.txt` then the mod will not spawn a fire next to freshly spawned players.
+If you create a blank file called `disablespawnfire.txt` in the directory `profiles/Zenarchist/disablespawnfire.txt` then the mod will not spawn a fire next to freshly spawned players.
