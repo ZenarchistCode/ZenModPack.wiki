@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenAntiCombatLogout` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 ![download (1)](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/6688b1bc-aff0-4b57-a60d-95da5888847d)
 
 # What Is This?
