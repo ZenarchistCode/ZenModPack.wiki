@@ -22,7 +22,7 @@ Mods which affect game mechanics:
 * [ZenAntiCombatLogout](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenAntiCombatLogout)
 * [ZenAutoRun](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenAutoRun)
 * [ZenBasebuildingConfig](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBasebuildingConfig)
-* [ZenBrokenGlasses](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Broken-Glasses)
+* [ZenBrokenGlasses](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBrokenGlasses)
 * [ZenCarGlovebox](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Glovebox)
 * [ZenCanteenTablets](https://github.com/ZenarchistCode/ZenModPack/wiki/Canteen-Tablets)
 * [ZenCatchRain](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Catch-Rain)
