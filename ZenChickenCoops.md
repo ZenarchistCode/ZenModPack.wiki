@@ -1,4 +1,4 @@
-_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenAlcohol` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenChickenCoops` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
 
 ![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/9d26aa8b-c9aa-4eda-8e1c-6c862e72195a)
 
