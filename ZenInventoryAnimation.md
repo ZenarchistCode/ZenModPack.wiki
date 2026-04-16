@@ -1,4 +1,4 @@
-_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenAlcohol` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenInventoryAnimation` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
 
 ![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/38595fb9-5848-4cb2-b688-29680402c678)
 
