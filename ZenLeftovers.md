@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenLeftovers` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 ![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/c7ccdb81-f42e-40c9-87e9-b33e28464fe1)
 
 # What Is This?
@@ -26,24 +28,23 @@ If you're using this mod on Namalsk, set the empty jars in the JSON config to `E
 
 Keep in mind that any modded items will only drop empty versions of themselves and not re-textured items with a unique name & description. But it's the best I can do with this sort of mod, and better than nothing I guess!
 
-# ZenLeftovers.json Config 
+# Config 
 
-<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">{</span>
-<span class="line_wrapper">    "ConfigVersion": "2", // Don't touch this</span>
-<span class="line_wrapper">    "CraftJunkHookHP": 10, // Health for hooks crafted out of cans</span>
-<span class="line_wrapper">    "JunkLifetimeSecs": 1800, // Persistence duration of dropped junk</span>
-<span class="line_wrapper">    "LeftoverItems": [ // List of original item -&gt; junk item</span>
-<span class="line_wrapper">        {</span>
-<span class="line_wrapper">            "OriginalItemType": "SodaCan_Pipsi", // Original item classname</span>
-<span class="line_wrapper">            "LeftoverItemType": "Empty_SodaCan_Pipsi", // Junk classname</span>
-<span class="line_wrapper">            "ItemHealth": 0, // Health override (set 0 to disable)</span>
-<span class="line_wrapper">            "DropToGround": 0 // Whether or not to swap in hand or drop (1/0)</span>
-<span class="line_wrapper">        }</span>
-<span class="line_wrapper">    ]</span>
-<span class="line_wrapper">}</span></pre>
+Config file: `profiles/Zenarchist/ZenLeftoversConfig.json`
 
-# Master Config
-
-To disable this mod set `"ZenLeftovers": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
-
-**NOTE:** This will not disable the action of getting paper from empty paper-based food items - that action requires sync'ing this config to the client and I decided not to bother because I figure it's not a big deal. But if you really want to disable this mod and also stop players getting paper from empty cereal boxes + rice + powdered milk, modify the action condition for `ActionGetJunkPaper.c`
+```
+{
+    "ConfigVersion": "1.29.1", // Don't touch this
+    "CraftJunkHookHP": 10, // Health for hooks crafted out of cans
+    "JunkLifetimeSecs": 1800, // Persistence duration of dropped junk
+    "DropRuinedInjectors": 1, // Makes ANY injector drop a ruined version after use
+    "LeftoverItems": [ // List of original item -> junk item
+        {
+            "OriginalItemType": "SodaCan_Pipsi", // Original item classname
+            "LeftoverItemType": "Empty_SodaCan_Pipsi", // Junk classname
+            "ItemHealth": 0, // Health override (set 0 to disable)
+            "DropToGround": 0 // Whether or not to swap in hand or drop (1/0)
+        }
+    ]
+}
+```
