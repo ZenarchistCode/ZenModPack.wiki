@@ -28,6 +28,7 @@ Mods which affect game mechanics:
 * [ZenBetterChatFont](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBetterChatFont)
 * [ZenBrokenGlasses](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBrokenGlasses)
 * [ZenBuildingDescription](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBuildingDescription)
+* [ZenCarAttachments](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCarAttachments)
 * [ZenCarGlovebox](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Glovebox)
 * [ZenCanteenTablets](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCanteenTablets)
 * [ZenCatchRain](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Catch-Rain)
