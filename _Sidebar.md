@@ -60,7 +60,7 @@ Mods which affect game mechanics:
 Mods which add gear to the game:
 
 * [ZenArtillery](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Artillery-Strikes)
-* [ZenBackwardsCaps](https://github.com/ZenarchistCode/ZenModPack/wiki/Backwards-Caps)
+* [ZenBackwardsCaps](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBackwardsCaps)
 * [ZenBunnyMasks](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Bunny-Mask)
 * [ZenGhillie](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camo-Net-Ghillie)
 * [ZenCamoCamp](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camo-Net-Shelter)
