@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenNightConfig` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 # What Is This?
 
 This mod allows you to randomize the chance of bright and dark night lighting config each restart.
@@ -10,6 +12,7 @@ Config file: `profiles/Zenarchist/ZenNightConfig.json`
 
 ```
 {
+    "ConfigVersion": "1.29.1", // Don't touch
     "OvercastToTriggerDarkNights": 0.6, // Overcast level between 0-1 to trigger a super dark night when night falls
     "UpdateOvercastLightingAnyTime": 0, // This will make night lighter/darker MID-session depending on overcast (looks a bit janky sometimes - recommend leaving disabled unless you set overcast level very high like 0.9)
     "ChanceOfDarkNight": 0.0, // This will override the above - random chance of a dark or light night config being selected on server startup. Value is between 0-1 (1=100%)
