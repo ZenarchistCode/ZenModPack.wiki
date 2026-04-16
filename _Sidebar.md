@@ -63,7 +63,7 @@ Mods which affect game mechanics:
 * [ZenLeftovers](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenLeftovers)
 * [ZenLogPiles](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenLogPiles)
 * [ZenMagObfuscation](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenMagObfuscation)
-* [ZenMap](https://github.com/ZenarchistCode/ZenModPack/wiki/Map-Enhancement)
+* [ZenMap](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenMap)
 * [ZenNotifications](https://github.com/ZenarchistCode/ZenModPack/wiki/NotificationAudio)
 * [ZenPainting](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Spray-Painting)
 * [ZenPimpMyRide](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Pimp-My-Ride)
