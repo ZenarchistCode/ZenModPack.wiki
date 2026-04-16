@@ -56,7 +56,7 @@ The messages are stringtable'd and translated to all languages, but if the langu
 
 # ZenAntiCombatLogoutConfig.json:
 
-`profiles/Zenarchist/ZenAntiCombatLogoutConfig.json`
+Config file: `profiles/Zenarchist/ZenAntiCombatLogoutConfig.json`
 
 ```
 {
