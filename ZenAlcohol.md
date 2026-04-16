@@ -1,5 +1,7 @@
 # Zen's Alcohol Effects
 
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenAlcohol` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 If this mod is enabled then the player can get sick from consuming too much alcohol too quickly (`ZenJameson`, `ZenFlask`).
 
 Alcohol accumulates as they drink it, and if they drink too much, their shock value can increase to the point of becoming unconscious, and they can even get chemical poisoning sickness if they drink way too much strong liquor.
