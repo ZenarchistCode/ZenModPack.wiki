@@ -24,6 +24,7 @@ Mods which affect game mechanics:
 * [ZenAutoWinterDetect](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenAutoWinterDetect)
 * [ZenAutoRun](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenAutoRun)
 * [ZenBasebuildingConfig](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBasebuildingConfig)
+* [ZenBatteryPASPersistence](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBatteryPASPersistence)
 * [ZenBrokenGlasses](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBrokenGlasses)
 * [ZenCarGlovebox](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Glovebox)
 * [ZenCanteenTablets](https://github.com/ZenarchistCode/ZenModPack/wiki/Canteen-Tablets)
