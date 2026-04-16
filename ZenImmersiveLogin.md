@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenImmersiveLogin` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 ![download (2)](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/e2e28ff1-a681-4fcb-a0b7-094008c6e94c)
 
 # What Is This?
@@ -13,7 +15,3 @@ The mod also creates a fire next to the player when they first spawn a fresh cha
 You can disable the fireplace being created when a player spawns a new character by creating a .txt file in your server profiles folder.
 
 If you create a file called `disablespawnfire.txt` in the directory `%server_root/profiles/Zenarchist/disablespawnfire.txt` then the mod will not spawn a fire next to freshly spawned players.
-
-# Master Config
-
-To disable this mod set `"ZenImmersiveLogin": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
