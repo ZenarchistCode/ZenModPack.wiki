@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenPainting` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 # What Is This?
 
 This mod adds the ability to paint certain items black, green or camo if a camo variant exists.
@@ -19,12 +21,13 @@ Zen_Spraycan_Green
 
 You can theoretically use any spraycan which inherits from vanilla Spraycans, but the above 2 items have stringtables set up with language translations etc.
 
-# Config Explanation:
+# Config:
 
 Config file: `profiles/Zenarchist/ZenPaintingConfig.json`
 
 ```
 {
+    "ConfigVersion": "1.29.1", // Don't touch
     "PaintCfg": {
         "Wellies_": { // Item name
             "Variations": [
@@ -54,7 +57,3 @@ Config file: `profiles/Zenarchist/ZenPaintingConfig.json`
     }
 }
 ```
-
-# Master Config
-
-To disable this mod set `"ZenPainting": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
