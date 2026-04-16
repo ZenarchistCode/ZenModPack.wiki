@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenBasebuildingConfig` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 # What Is This?
 
 This mod is mainly intended for use on Vanilla+ servers like mine where I want to reduce build anywhere abuse.
