@@ -1,6 +1,6 @@
 # Mods
 
-Here is a list of mods which can be enabled/disabled via `ZenModPackConfig.json` and a brief description of what each mod does - check their corresponding wiki for more specific information and setup/config instructions.
+Here is a full list of mods which can be enabled/disabled on the server-side via `profiles/Zenarchist/Core/ZenModPackConfig.json` and brief description of what each mod does. Check their corresponding wiki for more specific information and setup/config instructions.
 
 | Mod | Description |
 |-----|------------|
