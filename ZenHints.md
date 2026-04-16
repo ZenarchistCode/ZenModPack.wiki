@@ -12,4 +12,24 @@ To merge the hints with vanilla's, leave "ReplaceVanillaInsteadOfMerge" set to 0
 
 Don't forget to add a comma after the } when adding a new hint, but not on the final }. Use this website to verify your JSON file structure is correct when modifying the file: [https://jsonlint.com/](https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fjsonlint.com%2F)
 
-After installation, run the server and the JSON config file will be automatically created in your `server_profiles_folder/Zenarchist/ZenHints.json`
+After installation, run the server and the JSON config file will be automatically created.
+
+# Config
+
+Config file: `profiles/Zenarchist/ZenHints.json`
+
+```
+{
+    "ConfigVersion": "1.29.1", // Don't touch
+    "SyncVersion": "Edit this text to force client re-sync", // Whenever this mismatches client, a resync occurs
+    "ReplaceVanillaInsteadOfMerge": 0, // If enabled (1) then your hints completely replace vanilla's, otherwise merge
+    "IngameChatHintsTimerSecs": 0, // If > 0, then this will pick a random hint to add to game chat every X seconds
+    "Hints": [
+        {
+            "m_Headline": "Example Headline", // Hint title
+            "m_Description": "Example hint description.", // Hint message
+            "m_ImagePath": "" // Hint icon (default = light bulb icon)
+        }
+    ]
+}
+```
