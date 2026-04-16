@@ -1,6 +1,6 @@
 _**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenLazyActions` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
 
-<img width="637" height="358" alt="image" src="https://github.com/user-attachments/assets/4c44f6a4-6894-4898-8c57-97868b2d8fae" />
+<img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/358fc626-ef1a-4de6-a6d3-7f8cc581399d" />
 
 # What is this?
 
