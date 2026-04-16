@@ -2,7 +2,7 @@
 
 Here is a full list of mods which can be enabled/disabled on the server-side via `profiles/Zenarchist/Core/ZenModPackConfig.json`
 
-Check their corresponding wiki for more specific information and setup/config instructions.
+Check the corresponding wiki page for more specific information and setup/config instructions about each mod.
 
 | Mod | Description |
 |-----|------------|
