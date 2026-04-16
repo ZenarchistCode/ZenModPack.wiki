@@ -59,6 +59,7 @@ Mods which affect game mechanics:
 * [ZenImmersiveLogin](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenImmersiveLogin)
 * [ZenInformWeaponStateBug](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenInformWeaponStateBug)
 * [ZenInventoryAnimation](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenInventoryAnimation)
+* [ZenKnifeGardens](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenKnifeGardens)
 * [ZenLeftovers](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Leftovers-Junk)
 * [ZenMap](https://github.com/ZenarchistCode/ZenModPack/wiki/Map-Enhancement)
 * [ZenNotifications](https://github.com/ZenarchistCode/ZenModPack/wiki/NotificationAudio)
