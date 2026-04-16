@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenNotes` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 ![download (1)](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/864fb02c-7d87-490d-bb75-aa8618017ae9)
 
 # What Is This?
@@ -16,14 +18,12 @@ Here is a video showing how the notes work: https://youtu.be/UiiRnS5Zehs
 
 And here's a video guide on how to add/change fonts: https://youtu.be/KSwArPgOcwA
 
-# Master Config
-
-To disable this mod set `"ZenNotes": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
-
 # Types.xml
 
-<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">    &lt;!-- Written notes --&gt;</span>
-<span class="line_wrapper">    &lt;type name="ZenNote"&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;5260000&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span></pre>
+```
+    <!-- Written notes -->
+    <type name="ZenNote">
+        <lifetime>5260000</lifetime>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+    </type>
+```
