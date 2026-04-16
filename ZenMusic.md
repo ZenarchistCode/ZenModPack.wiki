@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenMusic` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 ![music](https://github.com/user-attachments/assets/fae5e386-25a4-4574-bd63-d75bc10ff662)
 
 # What Is This?
@@ -12,27 +14,45 @@ The good news is this is pretty easy to do - there is a guide below.
 
 Playing music will sync to all clients (so if you drive up to a player or a player logs in mid-song, they'll hear what you're hearing).
 
-# ZenMusic.json Config
+# Config
 
-`%server_profile/Zenarchist/ZenMusic.json`
+Config file: `profiles/Zenarchist/ZenMusic.json`
 
-<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">{</span>
-<span class="line_wrapper">    "CONFIG_VERSION": "1",</span>
-<span class="line_wrapper">    "AllowCarInventory": 0, // Turn on/off the ability to open inventory while in cars to switch tapes</span>
-<span class="line_wrapper">    "StaticBoomboxAutoPlay": 0, // Turn on/off any static boomboxes you place in the world automatically playing</span>
-<span class="line_wrapper">    "StaticBoomboxSongs": [ // Cassette list for static boomboxes (server will auto-spawn them and play)</span>
-<span class="line_wrapper">        "Zen_Cassette_Zen1",</span>
-<span class="line_wrapper">        "Zen_Cassette_Zen2"</span>
-<span class="line_wrapper">    ],</span>
-<span class="line_wrapper">    "StaticBoomboxTurnsOffInvisibleRange": 10, // Complex to explain - check mod wiki for info</span>
-<span class="line_wrapper">    "StaticBoomboxTurnsOnInvisibleRange": 10, // Complex to explain - check mod wiki for info</span>
-<span class="line_wrapper">    "StaticInvisibleBoomboxAutoPlay": 1, // Complex to explain - check mod wiki for info</span>
-<span class="line_wrapper">    "StaticInvisibleBoomboxSongs": [ // Complex to explain - check mod wiki for info</span>
-<span class="line_wrapper">        "Zen_Cassette_Trader1",</span>
-<span class="line_wrapper">        "Zen_Cassette_Trader2",</span>
-<span class="line_wrapper">        "Zen_Cassette_Trader3"</span>
-<span class="line_wrapper">    ]</span>
-<span class="line_wrapper">}</span></pre>
+```
+{
+    "CONFIG_VERSION": "1",
+    "AllowCarInventory": 0, // Turn on/off the ability to open inventory while in cars to switch tapes
+    "StaticBoomboxAutoPlay": 0, // Turn on/off any static boomboxes you place in the world automatically playing
+    "StaticBoomboxSongs": [ // Cassette list for static boomboxes (server will auto-spawn them and play)
+        "Zen_Cassette_Zen1",
+        "Zen_Cassette_Zen2"
+    ],
+    "StaticBoomboxTurnsOffInvisibleRange": 10, // Complex to explain - check mod wiki for info
+    "StaticBoomboxTurnsOnInvisibleRange": 10, // Complex to explain - check mod wiki for info
+    "StaticInvisibleBoomboxAutoPlay": 1, // Complex to explain - check mod wiki for info
+    "StaticInvisibleBoomboxSongs": [ // Complex to explain - check mod wiki for info
+        "Zen_Cassette_Trader1",
+        "Zen_Cassette_Trader2",
+        "Zen_Cassette_Trader3"
+    ],
+    "RadioBoomboxAutoPlay": 0, // Makes static radio boomboxes auto-play the radio
+    "RadioAllowed": [ // List of devices which allow radio
+        "CarScript",
+        "Zen_BoomBox",
+        "Zen_BoomBox_Radio"
+    ],
+    "RadioSongs": [ // A list of CASSETTES which randomly get played on the radio
+        "Zen_Cassette_Classical1",
+        "Zen_Cassette_Classical2",
+        "Zen_Cassette_Classical3",
+        "Zen_Cassette_Classical4"
+    ],
+    "RadioIntermissionSongs": [ // A list of CASSETTES which randomly get played between songs
+        "Zen_RadioIntermission"
+    ],
+    "DebugSongDurationOverride": 0 // Purely for debug: settings this > 0 forces songs to play for X seconds
+}
+```
 
 _Note: enabling the optional `AllowCarInventory` setting will enable accessing the inventory while in a car (only the player inventory - not the vehicle inventory, and you cannot view items on the ground outside of the car). This allows players to swap cassettes while in a vehicle._
 
