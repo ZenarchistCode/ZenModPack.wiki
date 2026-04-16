@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenComboLocks` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 ![image](https://github.com/user-attachments/assets/b534cd37-9b73-453a-8337-f459e280cb0f)
 
 # What Is This?
@@ -12,7 +14,7 @@ Config file: `profiles/Zenarchist/ZenComboLocksConfig.json`
 
 ```
 {
-    "ConfigVersion": "2",
+    "ConfigVersion": "1.29.1",
     "ServerConfig": {
         "PrintLogs": 1, // Mostly ignored - you'll find anything important printed into the vanilla game logs
         "UnlockOnOpen": 0, // If enabled, the lock will be "takeable" when the door is opened instead of locked onto the gate
@@ -72,9 +74,3 @@ Config file: `profiles/Zenarchist/ZenComboLocksConfig.json`
     }
 }
 ```
-
-# Master Config
-
-To disable this mod set `"ZenComboLocks": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
-
-NOTE: This is a persistent mod, so I recommend only enabling/disabling it after a fresh server wipe to avid issues with combination locks getting corrupted.
