@@ -66,7 +66,7 @@ Mods which add gear to the game:
 * [ZenBackwardsCaps](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBackwardsCaps)
 * [ZenBunnyMasks](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Bunny-Mask)
 * [ZenGhillie](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camo-Net-Ghillie)
-* [ZenCamoCamp](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Camo-Net-Shelter)
+* [ZenCamoCamp](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCamoCamp)
 * [ZenCarWorkbench](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Car-Workbench)
 * [ZenChess](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Chess)
 * [ZenConcussionGrenade](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Concussion-Grenade)
