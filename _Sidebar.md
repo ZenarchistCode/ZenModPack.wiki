@@ -53,6 +53,7 @@ Mods which affect game mechanics:
 * [ZenGroundCleaning](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenGroundCleaning)
 * [ZenHideGearInCars](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenHideGearInCars)
 * [ZenHints](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenHints)
+* [ZenHologram](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenHologram)
 * [ZenHologramControls](https://github.com/ZenarchistCode/ZenModPack/wiki/Zens-Hologram-Controls)
 * [ZenImmersiveChatHUD](https://github.com/ZenarchistCode/ZenModPack/wiki/Immersive-Chat-HUD)
 * [ZenImmersiveLogin](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Immersive-Login)
