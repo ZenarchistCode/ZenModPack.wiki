@@ -48,6 +48,7 @@ Mods which affect game mechanics:
 * [ZenFireWood](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenFireWood)
 * [ZenFireplaceStick](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenFireplaceStick)
 * [ZenFishingConfig](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenFishingConfig)
+* [ZenFixCarAttachmentGUI](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenFixCarAttachmentGUI)
 * [ZenHints](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenHints)
 * [ZenHologramControls](https://github.com/ZenarchistCode/ZenModPack/wiki/Zens-Hologram-Controls)
 * [ZenImmersiveChatHUD](https://github.com/ZenarchistCode/ZenModPack/wiki/Immersive-Chat-HUD)
