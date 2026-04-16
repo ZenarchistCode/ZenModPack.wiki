@@ -70,7 +70,3 @@ The messages are stringtable'd and translated to all languages, but if the langu
     ]
 }
 ```
-
-# Master Config
-
-To disable this mod set `"ZenAntiCombatLogout": 0` in `profiles/Zenarchist/Core/ZenModPackConfig.json`
