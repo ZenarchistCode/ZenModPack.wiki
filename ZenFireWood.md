@@ -41,110 +41,12 @@ Config file: `profiles/Zenarchist/ZenFirewoodPilesConfig.json`
 ```
 {
     "ConfigVersion": "1.29.1", // Don't touch
-    "DumpAllObjects": 0, // Set to 1 to force-dump all firewood pile positions
-    "SpawnMapGroupPosXML": 0,
-    "SpawnObjects": 1,
-    "SpawnHooks": [
-        {
-            "TargetObjectType": "_woodreserve",
-            "SpawnObjectType": "Zen_WoodReserve",
-            "SpawnObjectScale": 1.0,
-            "OffsetPosition": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "OffsetOrientation": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "ChanceOfSpawn": 1.0
-        },
-        {
-            "TargetObjectType": "_woodpile_forest",
-            "SpawnObjectType": "Zen_WoodReserve",
-            "SpawnObjectScale": 1.0,
-            "OffsetPosition": [
-                -0.20000000298023225,
-                0.20000000298023225,
-                -0.30000001192092898
-            ],
-            "OffsetOrientation": [
-                90.0,
-                0.0,
-                90.0
-            ],
-            "ChanceOfSpawn": 1.0
-        },
-        {
-            "TargetObjectType": "_woodpile1",
-            "SpawnObjectType": "Zen_WoodReserve",
-            "SpawnObjectScale": 1.0,
-            "OffsetPosition": [
-                0.0,
-                -0.5,
-                0.0
-            ],
-            "OffsetOrientation": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "ChanceOfSpawn": 1.0
-        },
-        {
-            "TargetObjectType": "_woodpile2",
-            "SpawnObjectType": "Zen_WoodReserve",
-            "SpawnObjectScale": 1.0,
-            "OffsetPosition": [
-                0.0,
-                -0.5,
-                0.0
-            ],
-            "OffsetOrientation": [
-                0.0,
-                0.0,
-                0.0
-            ],
-            "ChanceOfSpawn": 1.0
-        }
-    ],
-    "DebugOn": 0,
-    "NoWoodLeftMessage": "#STR_ZenWoodPileWetRotten",
-    "WoodTypes": [
-        {
-            "TypeName": "_woodreserve",
-            "MinWood": 0,
-            "MaxWood": 6,
-            "ChanceOfBleed": 0.33000001311302187,
-            "DamageGloves": 10.0,
-            "DamageTool": 10.0
-        },
-        {
-            "TypeName": "_woodpile_forest",
-            "MinWood": 0,
-            "MaxWood": 6,
-            "ChanceOfBleed": 0.33000001311302187,
-            "DamageGloves": 10.0,
-            "DamageTool": 10.0
-        },
-        {
-            "TypeName": "_woodpile1",
-            "MinWood": 0,
-            "MaxWood": 6,
-            "ChanceOfBleed": 0.33000001311302187,
-            "DamageGloves": 10.0,
-            "DamageTool": 10.0
-        },
-        {
-            "TypeName": "_woodpile2",
-            "MinWood": 0,
-            "MaxWood": 6,
-            "ChanceOfBleed": 0.33000001311302187,
-            "DamageGloves": 10.0,
-            "DamageTool": 10.0
-        }
-    ]
+    "DumpAllObjects": 0, // Set to 1 to force a new object scan & position dump
+    "SpawnMapGroupPosXML": 0, // Set to 1 to spawn a mapgrouppos_new_entries.xml file in the profiles root folder
+    "SpawnObjects": 1, // Set to 0 to disable spawning the invisible wood piles (ie. disable the mod)
+    "SpawnHooks": [], // A list of static objects to scan and hook onto
+    "DebugOn": 0, // Set to 1 to enable debug mode (lets you see the invisible wood pile objects in-game)
+    "NoWoodLeftMessage": "#STR_ZenWoodPileWetRotten", // The text message sent to players when wood is all gone
+    "WoodTypes": [] // Wood pile config for specific wood pile types
 }
 ```
