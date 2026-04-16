@@ -94,7 +94,7 @@ Mods which add gear to the game:
 * [ZenGhillie](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenGhillie)
 * [ZenLadders](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Ladders)
 * [ZenMusic](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenMusic)
-* [ZenNotes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Notes)
+* [ZenNotes](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenNotes)
 * [ZenRaybans](https://github.com/ZenarchistCode/ZenModPack/wiki/Ray%E2%80%90Bans)
 * [ZenRunes](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Runes)
 * [ZenStaticObjects](https://github.com/ZenarchistCode/ZenModPack/wiki/Static-Objects)
