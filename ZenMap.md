@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenMap` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 ![image](https://github.com/user-attachments/assets/b0194476-9457-491d-82d7-3690ef3b7586)
 
 # What Is This?
