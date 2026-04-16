@@ -40,6 +40,7 @@ Mods which affect game mechanics:
 * [ZenCraftingSounds](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Crafting-Sounds)
 * [ZenComboLocks](https://github.com/ZenarchistCode/ZenModPack/wiki/Combination-Locks-Overhaul)
 * [ZenCombineJSON](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCombineJSON)
+* [ZenCraftRagHands](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCraftRagHands)
 * [ZenEarPlugs](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Ear-Plugs)
 * [ZenFireFuel](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Fire-Fuel)
 * [ZenFireWood](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Firewood-Piles)
