@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenCatchRain` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 ![download (1)](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/f42876b9-7c5f-4b70-9ac6-c6c89fd55607)
 
 # What Is This?
@@ -23,7 +25,3 @@ After running it for a few weeks it seems it's working fine so I figured I'd rel
 The player must look up at the sky (45 degree pitch to be exact) to get the action prompt. The weather must also be VERY wet and overcast, a sunshower will not suffice.
 
 I included a stringtable so translations should work for all languages (although some translations might be inaccurate as I used an automatic translation tool).
-
-# Master Config
-
-To disable this mod set `"ZenCatchRain": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
