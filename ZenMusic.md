@@ -20,7 +20,7 @@ Config file: `profiles/Zenarchist/ZenMusic.json`
 
 ```
 {
-    "CONFIG_VERSION": "1",
+    "CONFIG_VERSION": "1.29.1",
     "AllowCarInventory": 0, // Turn on/off the ability to open inventory while in cars to switch tapes
     "StaticBoomboxAutoPlay": 0, // Turn on/off any static boomboxes you place in the world automatically playing
     "StaticBoomboxSongs": [ // Cassette list for static boomboxes (server will auto-spawn them and play)
@@ -76,49 +76,50 @@ I've included a Git repository for an example config - [click here](https://gith
 
 Here is an example config of how to do this in raw `*.cpp` code, but check the ZenMusic.pbo file in my official Steam workshop modpack for a more detailed example:
 
-<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">class CfgPatches</span>
-<span class="line_wrapper">{</span>
-<span class="line_wrapper">    class ZenMusic</span>
-<span class="line_wrapper">    {</span>
-<span class="line_wrapper">        requiredVersion = 0.1;</span>
-<span class="line_wrapper">        requiredAddons[] =</span>
-<span class="line_wrapper">        {</span>
-<span class="line_wrapper">            "DZ_Data",</span>
-<span class="line_wrapper">            "ZenModPack" // Note: if using my standalone ZenMusic mod, this should be "ZenMusicBase"</span>
-<span class="line_wrapper">        };</span>
-<span class="line_wrapper">    }</span>
-<span class="line_wrapper">}</span>
-<span class="line_wrapper"></span>
-<span class="line_wrapper">class CfgVehicles</span>
-<span class="line_wrapper">{</span>
-<span class="line_wrapper">    class Zen_Cassette_Base;</span>
-<span class="line_wrapper"></span>
-<span class="line_wrapper">    // Trader guitar music - NOTE: This is the physical cassette item config that players find in-game as loot.</span>
-<span class="line_wrapper">    class Zen_Cassette_Trader1 : Zen_Cassette_Base</span>
-<span class="line_wrapper">    {</span>
-<span class="line_wrapper">        scope = 2;</span>
-<span class="line_wrapper">        displayName = "Un Dia En Granada - Vendla";</span>
-<span class="line_wrapper">        descriptionShort = "Un Dia En Granada - Vendla";</span>
-<span class="line_wrapper">        playSeconds = 192; // Set this to how many seconds the track plays (required for syncing playback to all clients)</span>
-<span class="line_wrapper">        //isMusic = 0;</span>
-<span class="line_wrapper">        //copyrighted = 1;</span>
-<span class="line_wrapper">    }</span>
-<span class="line_wrapper">}</span>
-<span class="line_wrapper"></span>
-<span class="line_wrapper">class CfgSoundShaders</span>
-<span class="line_wrapper">{</span>
-<span class="line_wrapper">    class Zen_Cassette_SoundShader_Base;</span>
-<span class="line_wrapper"></span>
-<span class="line_wrapper">    // Trader music - NOTE: SoundShader classname must match CfgVehicles classname (Zen_Cassette_Trader1 etc) - my mod automatically finds the right shader based on the cassette classname</span>
-<span class="line_wrapper">    class Zen_Cassette_Trader1_SoundShader : Zen_Cassette_SoundShader_Base { samples[] = { { "ZenMusic\data\sounds\trader1", 1 } }; };</span>
-<span class="line_wrapper">}</span>
-<span class="line_wrapper"></span>
-<span class="line_wrapper">class CfgSoundSets</span>
-<span class="line_wrapper">{</span>
-<span class="line_wrapper">    // Trader songs - NOTE: Make sure soundShader[] matches the cfg from above for each tape ^</span>
-<span class="line_wrapper">    class Zen_Cassette_Trader1_SoundSet { soundShaders[] = { "Zen_Cassette_Trader1_SoundShader" }; };</span>
-<span class="line_wrapper">}</span>
-<span class="line_wrapper"></span></pre>
+```
+class CfgPatches
+{
+    class ZenMusic
+    {
+        requiredVersion = 0.1;
+        requiredAddons[] =
+        {
+            "DZ_Data",
+            "ZenModPack" // Note: if using my standalone ZenMusic mod, this should be "ZenMusicBase"
+        };
+    }
+}
+
+class CfgVehicles
+{
+    class Zen_Cassette_Base;
+
+    // Trader guitar music - NOTE: This is the physical cassette item config that players find in-game as loot.
+    class Zen_Cassette_Trader1 : Zen_Cassette_Base
+    {
+        scope = 2;
+        displayName = "Un Dia En Granada - Vendla";
+        descriptionShort = "Un Dia En Granada - Vendla";
+        playSeconds = 192; // Set this to how many seconds the track plays (required for syncing playback to all clients)
+        //isMusic = 0;
+        //copyrighted = 1;
+    }
+}
+
+class CfgSoundShaders
+{
+    class Zen_Cassette_SoundShader_Base;
+
+    // Trader music - NOTE: SoundShader classname must match CfgVehicles classname (Zen_Cassette_Trader1 etc) - my mod automatically finds the right shader based on the cassette classname
+    class Zen_Cassette_Trader1_SoundShader : Zen_Cassette_SoundShader_Base { samples[] = { { "ZenMusic\data\sounds\trader1", 1 } }; };
+}
+
+class CfgSoundSets
+{
+    // Trader songs - NOTE: Make sure soundShader[] matches the cfg from above for each tape ^
+    class Zen_Cassette_Trader1_SoundSet { soundShaders[] = { "Zen_Cassette_Trader1_SoundShader" }; };
+}
+```
 
 The `isMusic = 0;` config option is to tell the mod whether or not a cassette is music (this is tied to the in-game client-side player settings for turning music on/off). 
 
@@ -129,7 +130,3 @@ For example, on my server all players spawn with a voiced cassette tape explaini
 This makes it easy to flag certain music cassettes for potentially being triggered as copyright infringement by streamers - and these streamers can turn on/off copyrighted music in the game settings when playing on your server under the Audio Settings tab.
 
 If you are using the standalone version of my music mod these features do not work - this feature is only for the ZenModPack.pbo version.
-
-# Master Config
-
-To disable this mod set `"ZenMusic": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
