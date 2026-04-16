@@ -12,7 +12,7 @@ The causes are configurable in the server-side json file (for changing the text/
 
 # Config
 
-Config File: `%server_profile/Zenarchist/ZenCauseOfDeathConfig.json`
+Config File: `profiles/Zenarchist/ZenCauseOfDeathConfig.json`
 
 ```
 {
