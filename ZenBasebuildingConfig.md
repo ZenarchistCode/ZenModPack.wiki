@@ -75,7 +75,3 @@ Config file: `profiles/Zenarchist/ZenBasebuildingConfig.json`
     ]
 }
 ```
-
-# Master Config
-
-To disable this mod set `"ZenBasebuildingConfig": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
