@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenFireFuel` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 ![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/89593369-b019-4c26-bdcc-3178c0780e9c)
 
 # What Is This?
@@ -13,7 +15,3 @@ Once the fire is doused in gasoline it can't be picked up, but you can take the 
 You can only pour fuel on the fire if it does not contain gasoline already. You can also pour gasoline on a lit fire to make it last longer.
 
 It works on all fireplace types - outdoor, indoor, barrels etc.
-
-# Master Config
-
-To disable this mod set `"ZenFireFuel": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
