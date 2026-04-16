@@ -20,7 +20,3 @@ Config file: `profiles/Zenarchist/ZenNightConfig.json`
     "DarkNightLightingConfigID": 1 // This is the ID of a dark night (this number can be different on some maps, like Namalsk is 222)
 }
 ```
-
-# Master Config
-
-To disable this mod set `"ZenNightConfig": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
