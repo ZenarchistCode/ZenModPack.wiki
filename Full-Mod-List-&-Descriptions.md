@@ -67,7 +67,7 @@ Check the corresponding wiki page for more specific information and setup/config
 | **ZenMusic** | Enables my music mod features. |
 | **ZenNightConfig** | Enables setting night time darkness settings via JSON config. |
 | **ZenNotes** | Enables writing persistent notes on paper using a pen. |
-| **ZenNotifications** | Allows you to play a soundset on the client whenever a notification appears (eg. mission audio). |
+| **ZenNotifications** | Allows you to play a soundset on the client whenever a notification appears. |
 | **ZenOpenCansRock** | Enables players to open cans by smashing them on rocks (spilling most). |
 | **ZenPainting** | Enables my custom painting mod JSON config. |
 | **ZenPersistentTrees** | Enables cut-down trees and bushes to be persistent across restarts. |
