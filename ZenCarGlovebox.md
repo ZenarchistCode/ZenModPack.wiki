@@ -1,4 +1,4 @@
-_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenGlovebox` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenCarGlovebox` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
 
 ![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/fdaa89d7-608b-4fdd-b181-38d93917cf2b)
 
