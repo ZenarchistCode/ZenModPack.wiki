@@ -28,10 +28,4 @@ To enable/disable these alcoholic items simply don't add their `types.xml` entri
 
 # Persistence
 
-If you enable the persistence of this mod then the effect of the alcohol saves to the player between logouts.
-
-Persistence is totally optional - the mod will behave the same without it enabled, however if the player logs out their alcohol level will reset so when they get sick from drinking too much they can just re-log.
-
-It's recommended to only enable or disable mods in the Persistent mod category after a fresh server wipe to avoid data corruption issues which can occur when saving or loading brand new data to an existing character or item in the game's database which wasn't present from the start of the current server's wipe cycle.
-
-To enable persistence for this mod set `"ZenAlcohol": 1` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
+If you enable `ZenAlcohol` then the effect of the alcohol saves to the player between logouts.
