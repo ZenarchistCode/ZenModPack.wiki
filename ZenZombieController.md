@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenZombieController` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 # What Is This?
 
 This mod allows scripted control over zombie movements.
@@ -35,24 +37,22 @@ void SetZenZombieWanderRange(float radius = 0, vector homePos = vector.Zero, flo
 // minimumReturnDistance = vector.Distance(homePos, GetPosition()) < this value before it's considered within range of "home"
 ```
 
-Below is a JSON config explanation.
-
-# Config Explanation:
+# Config
 
 Config file: `profiles/Zenarchist/ZenZombieController.json`
 
 ```
 {
-    "CONFIG_VERSION": "1", // Don't touch
+    "CONFIG_VERSION": "1.29.1", // Don't touch
+    "EnableScriptedZombieWanderLimit": 1, // Forces zombies spawned via scripts (eg. airdrops) to stay in MaxWanderRange perimeter
     "CheckTimerSeconds": 10, // Check zombie distance every X seconds
     "MaxWanderRange": 20.0, // If zombie exceeds this distance from its spawn point, return home kicks in
     "MinimumReturnDistance": 0.3, // Minimum PERCENTAGE distance to home X wander range (ie. 0.3 x 20 = return within 6 meters of spawn point)
     "DisableControllerAfterAggro": 1, // Once a zombie is aggro'ed by a player, disable this controller forever and allow vanilla to take over
     "MinutesToWaypointTimeout": 5, // If zombie cannot get to the next waypoint within 5 minutes, give up entirely and let vanilla take over
     "TeleportIfNoPlayersNearby": 1 // If no player is within 500 meters, just teleport the zombie back to its spawn point instead of walking
+    "ForceZombiesWalkAtNight": 0, // If enabled (1), this forces zombies to WALK at night time (to encourage night time looting)
+    "DayStartHour": -1, // Override for daytime start hour (optional, -1 = use vanilla game check)
+    "NightStartHour": -1 // Override for night start hour (optional, -1 = use vanilla game check)
 }
 ```
-
-# Master Config
-
-To disable this mod set `"ZenZombieController": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
