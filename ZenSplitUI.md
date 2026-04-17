@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenSplitUI` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 ![split](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/83082656-e732-46a7-b29c-19f2b9d1b375)
 
 # What Is This?
