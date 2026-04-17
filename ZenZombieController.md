@@ -43,7 +43,7 @@ Config file: `profiles/Zenarchist/ZenZombieController.json`
 
 ```
 {
-    "CONFIG_VERSION": "1.29.1", // Don't touch
+    "ConfigVersion": "1.29.1", // Don't touch
     "EnableScriptedZombieWanderLimit": 1, // Forces zombies spawned via scripts (eg. airdrops) to stay in MaxWanderRange perimeter
     "CheckTimerSeconds": 10, // Check zombie distance every X seconds
     "MaxWanderRange": 20.0, // If zombie exceeds this distance from its spawn point, return home kicks in
