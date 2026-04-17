@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenRaidAlarm` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 ![raid_alarm](https://github.com/user-attachments/assets/92848fea-8235-46e1-8cd6-d3bd3dd2dc6b)
 
 # What Is This?
