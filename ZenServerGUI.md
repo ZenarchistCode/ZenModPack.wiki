@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenServerGUI` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 # What Is This?
 
 This mod adds a simple server info GUI panel to the game.
@@ -6,14 +8,14 @@ The mod will automatically create a folder full of config files in `profiles/Zen
 
 This mod currently depends on my ModPack as a dependency due to its requirement for the Discord API.
 
-# JSON Config
+# Config - ServerInfoConfig.json
 
-The admin has to set up the JSON config - here is an example config from my server:
-
-# ServerInfoConfig.JSON
+Config file: `profiles/Zenarchist/ServerGUI/ServerInfoConfig.json`
 
 ```
 {
+    "ConfigVersion": "1.29.1", // Don't touch
+    "AllowServerGUI": 1, // Enable/disable server GUI in-game hotkey
 	"SpawnServerGuideOnNewPlayer": 1, // Whether or not freshies spawn with a "server guide" item in inventory to encourage them to check rules
     "SERVERTITLE": "Zenarchist.com | Chernarus",
     "SERVER_MOTD": "Welcome, survivor! | Last Server Wipe: June 2025",
@@ -192,12 +194,15 @@ The admin has to set up the JSON config - here is an example config from my serv
 }
 ```
 
-# PlayerBanConfig.json
+# Config - PlayerBanConfig.json
+
+Config file: `profiles/Zenarchist/ServerGUI/PlayerBanConfig.json`
 
 This file is for applying soft-bans. The player isn't really banned by CFTools or BattlEye, they're just kicked from the server when they login and notified of why. Good for punishing players temporarily for whatever dumb shit they did while allowing them to come back after a short timeout.
 
 ```
 {
+    "ConfigVersion": "1.29.1", // Don't touch
     "KickBannedPlayerSecs": 60, // How long to leave the player online before kicking
     "BanTeleportX": 1000.0, // Optional location to teleport the player to (eg. you can place a prison with no exit using DayZ Editor)
     "BanTeleportY": 1000.0,
@@ -221,12 +226,15 @@ This file is for applying soft-bans. The player isn't really banned by CFTools o
 }
 ```
 
-# ServerContactConfig.JSON
+# Config - ServerContactConfig.JSON
+
+Config file: `profiles/Zenarchist/ServerGUI/ServerContactConfig.JSON`
 
 This file is for the optional in-game Discord contact feature. Place your webhook(s) in the list, MessageTitle is what gets sent to the Discord to identify it as a player message to the admins, and ResponseMessage is what gets sent back to the player when their report is successfully relayed.
 
 ```
 {
+    "ConfigVersion": "1.29.1", // Don't touch
     "DiscordWebhooks": [
 		"https://discord.com/api/webhooks/1379367614425595934/CnAf0y2HRag6vn0DyQ4SQhhWYSV6kM2e9kRA-Bz0xVDH7b1yXeuOzsc0Y8m-PamsTq"
 	],
@@ -234,3 +242,43 @@ This file is for the optional in-game Discord contact feature. Place your webhoo
     "ResponseMessage": "Thanks %playername%, your report has been received - an admin will investigate ASAP."
 }
 ```
+
+# Config - PollConfig.json
+
+Config file: `profiles/Zenarchist/ServerGUI/PollConfig.json`
+
+This file is for managing in-game polls.
+
+```
+{
+    "ConfigVersion": "1.29.1", // Don't touch
+    "ResetPollData": 0, // Set to 1 to reset a poll entirely
+    "PollPlayersOn": 0, // Set to 1 to enable the poll
+    "OpenOnLogin": 0, // Set to 1 to force-open poll options upon login
+    "ShowOnServerGUI": 1, // Set to 1 to display the POLL button on server GUI
+    "MinimumPlayerAgeSecs": 7200, // Minimum player age in seconds to participate in poll
+    "PollTitle": "", // Title of poll
+    "PollSubtitle": "", // Description of poll
+    "PollButtonText": "", // Poll button text (optional)
+    "PollButtonLink": "", // Link which opens when poll button is clicked
+    "PollSubmitText": "SUBMIT/CLOSE", // Submit text
+    "PollCancelText": "CANCEL", // Cancel text
+    "PollMultiChoice": 0, // Enable multiple options
+    "PollChoice1": "", // List of options for poll vote
+    "PollChoice2": "",
+    "PollChoice3": "",
+    "PollChoice4": "",
+    "SEPARATOR": "----------------------",
+    "PollNotifyTitle": "POLL", // Notification title & message:
+    "PollyNotifyMessage": "Your vote has been cast successfully. To check poll stats open Expansion book -> server info -> click the question mark.",
+    "PollExpiryText": "Poll Expires: 1/1/2023", // Expiry of poll (purely cosmetic - you have to disable poll manually)
+    "ShowPollResults": 1, // Enable/disable showing what other players have voted for AFTER voting
+    "PollVoteCountText": "Vote Count:", // Vote count
+    "PollChoice1Result": 0, // Number of votes for each option
+    "PollChoice2Result": 0,
+    "PollChoice3Result": 0,
+    "PollChoice4Result": 0
+}
+```
+
+Player votes are saved to `profiles/Zenarchist/ServerGUI/PollRecords.json`
