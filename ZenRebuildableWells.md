@@ -42,9 +42,31 @@ Here's an example using the lifetime config of a vanilla Fence (which means a ne
 
 ```
 {
-    "ConfigVersion": "1", // Don't touch
-    "DamageTool": 100, // Absolute damage to deal to tool (Sledge = 300hp, pickaxe = 250hp)
-    "RespawnRebuildableWells": 0, // Turn this on to respawn fresh rebuildable wells (best done AFTER running server with DeleteRebuildableWells: 1
-    "DeleteRebuildableWells": 0 // Deletes all built wells (clears all Zen_RebuiltWell_Spawn objects)
+    "ConfigVersion": "1.29.1", // Don't touch
+    "DumpAllObjects": 0, // Force a re-dump of all well locations on map
+    "SpawnMapGroupPosXML": 0, // Prints mapgrouppos.xml locations to profiles root folder
+    "SpawnObjects": 0, // Turn on/off spawning the wells (do not touch - this is handled automatically)
+    "SpawnHooks": [ // List of objects to "hook" onto to spawn these rebuildable well objects
+        {
+            "TargetObjectType": "misc_well.p3d",
+            "SpawnObjectType": "Zen_RebuildableWell",
+            "SpawnObjectScale": 1.0,
+            "OffsetPosition": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "OffsetOrientation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "ChanceOfSpawn": 1.0
+        }
+    ],
+    "DamageTool": 100, // How much to damage the build tool (sledgehammer)
+    "RespawnRebuildableWells": 1, // If true, then when a rebuilt well despawns, players can re-build it
+    "DeleteRebuildableWells": 0, // This will delete all rebuildable wells off the map
+    "AllowDismantleWell": 1 // Enable/disable destroying a rebuilt well with a sledgehammer
 }
 ```
