@@ -45,3 +45,5 @@ foreach (PlayerBase pb : players)
 	}
 }
 ```
+
+NOTE: The full source code to the plugin can be found in `ZenModPack/scripts/4_World/ZenModPack/Plugins/PluginBase/ZenRadioPlugin.c`
