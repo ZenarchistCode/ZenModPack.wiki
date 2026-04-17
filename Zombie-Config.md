@@ -2,13 +2,13 @@
 
 This mod allows adding simple loot spawns via JSON, and adding extra shock/bleed damage etc.
 
-# Config Explanation:
+# Config
 
 Config file: `profiles/Zenarchist/ZenZombieConfig.json`
 
 ```
 {
-    "ConfigVersion": "1",
+    "ConfigVersion": "1.29.1", // Don't touch
     "GlobalCrawlerChance": 0.0010000000474974514, // Chance of any zombie to spawn as a crawler
     "ZombieCarDamage": 1.2000000476837159, // Multiplier affects damage to car when running zeds over (faster = more damage, set as 0 to disable)
     "AllZombieLoot": [ // Config which affects ALL zombies
