@@ -22,16 +22,9 @@ Here is a description of what each setting does:
 
 ```
 {
-    "CONFIG_VERSION": "1",
-    "CountServerFPS": 1, // Turns on/off server FPS monitoring
-    "FpsChatCommand": "fps", // In-game text chat command for sending current FPS stats to players (usage: !fps)
-    "ServerFPSWarningMsg": "PERFORMANCE WARNING: Server FPS is currently %1. This is low and very bad for vehicle desync. Be careful if driving!",
-    "ServerFPSWarning": 20, // Triggers above warning message to be sent to players in cars
-    "ServerActionFPSDropWarningPct": 10, // If an action causes server FPS to drop below this number it prints an Error log flagging the action, might need optimizing
-    "ShouldLogLootCyclers": 1, // Not used yet but in future updates will log potential loot cyclers if enabled
+    "ConfigVersion": "1.29.2",
     "ShouldLogPVP": 1, // If enabled, the mod will log PVP activities to the PVP text file
     "ShouldLogDeathGear": 1, // If enabled, the mod will log all of a player's inventory items upon death
-    "ShouldDeleteGhostItems": 1, // If enabled, the mod will delete any items spawned at coords 0 0 0
     "ShouldLogItemCount": 1, // If enabled, the mod will log the number of items on your server listed in the below cfg
     "ItemTextContains": 1, // If disabled, the items below must match their item classnames EXACTLY or they won't be counted
     "LogItemTypes": [
