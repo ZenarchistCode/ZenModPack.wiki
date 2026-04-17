@@ -70,6 +70,7 @@ Mods which affect game mechanics:
 * [ZenRadioPlugin](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenRadioPlugin)
 * [ZenRebuildableWells](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenRebuildableWells)
 * [ZenRepairPumps](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Pumps)
+* [ZenRepairJSON](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenRepairJSON)
 * [ZenRepairWells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Wells)
 * [ZenServerGUI](https://github.com/ZenarchistCode/ZenModPack/wiki/Server-GUI)
 * [ZenShove](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Shove-Mod)
