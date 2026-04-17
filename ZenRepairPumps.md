@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenAlcohol` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 ![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/76707e45-a838-4a82-9f04-e427e03e7191)
 
 # What Is This?
@@ -20,8 +22,17 @@ When a player repairs a pump, `"Repaired"` will be set to 1 and all players can 
 
 Once the UNIX timestamp `"BreakTime"` expires, the pump will be set back to broken ("Repaired": 0) and players can no longer use the pump without repairing it first. Each pump's repaired status updates on server restarts, so the pump will not break again until the timer expires and the server restarts.
 
-An example JSON config is included in the mod folder.
+# Config
 
-# Master Config
+Config file: `profiles/Zenarchist/ZenRepairablePumpsConfig.json`
 
-To disable this mod set `"ZenRepairPumps": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
+```
+{
+    "ConfigVersion": "1.29.1", // Don't touch
+    "MessagePumpNotWork": "#zen_fuelpump_broken", // Message sent when using a broken pump
+    "MessageRepaired": "#zen_fuelpump_already_repaired", // Message sent when repairing a repaired pump
+    "DisablePumpsByDefault": 1, // Disable ALL pumps by default
+    "DamageTool": 50, // Damage wrench when repairing
+    "TimeToBreak": 1209600 // Time a repaired pump takes to break again (seconds)
+}
+```
