@@ -1,4 +1,4 @@
-_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenAlcohol` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenRepairPumps` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
 
 ![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/76707e45-a838-4a82-9f04-e427e03e7191)
 
@@ -34,5 +34,27 @@ Config file: `profiles/Zenarchist/ZenRepairablePumpsConfig.json`
     "DisablePumpsByDefault": 1, // Disable ALL pumps by default
     "DamageTool": 50, // Damage wrench when repairing
     "TimeToBreak": 1209600 // Time a repaired pump takes to break again (seconds)
+}
+```
+
+NOTE: The database file is saved to `mpmissions/map.name/storage_1/zenarchist/ZenRepairablePumpsDB.json`
+
+To make a pump never break (eg. in safezones etc), repair the pump in-game (to generate its config in this file) and change Invincible: 1
+
+```
+{
+    "ConfigVersion": "1.29.1",
+    "RepairablePumps": [
+        {
+            "Location": [
+                7152.9169921875,
+                294.758544921875,
+                7702.88134765625
+            ],
+            "Invincible": 1, // Change this
+            "Repaired": 1,
+            "BreakTime": 1777637771
+        }
+    ]
 }
 ```
