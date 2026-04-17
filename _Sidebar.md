@@ -105,7 +105,7 @@ Mods which add gear to the game:
 * [ZenSwissKnife](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Swiss-Knife)
 * [ZenTimeBomb](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Time-Bomb)
 * [ZenTireRack](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Tire-Rack)
-* [ZenTreasure](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treasure-Mod)
+* [ZenTreasure](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenTreasure)
 * [ZenTreehouse](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treehouse)
 * [ZenVikingAxe](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Viking-Axe)
 * [ZenZippoLighter](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zippo-Lighter)
