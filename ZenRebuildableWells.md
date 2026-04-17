@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenRebuildableWells` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 # Before & After:
 
 <img width="642" height="457" alt="wells" src="https://github.com/user-attachments/assets/1ba628c5-f3b4-464a-83ca-37e8c6fefb91" />
@@ -46,7 +48,3 @@ Here's an example using the lifetime config of a vanilla Fence (which means a ne
     "DeleteRebuildableWells": 0 // Deletes all built wells (clears all Zen_RebuiltWell_Spawn objects)
 }
 ```
-
-# Master Config
-
-To disable this mod set `"ZenRebuildableWells": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
