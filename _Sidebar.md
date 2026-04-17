@@ -68,6 +68,7 @@ Mods which affect game mechanics:
 * [ZenOpenCansRock](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenOpenCansRock)
 * [ZenPainting](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenPainting)
 * [ZenPimpMyRide](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenPimpMyRide)
+* [ZenRadioPlugin](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenRadioPlugin)
 * [ZenRebuildableWells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Rebuildable-Wells)
 * [ZenRepairPumps](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Pumps)
 * [ZenRepairWells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Wells)
