@@ -12,18 +12,20 @@ There is no master config for this mod - simply don't add it (or remove it) from
 
 # Types.xml
 
-<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">    &lt;!-- Viking axe --&gt;</span>
-<span class="line_wrapper">    &lt;type name="Zen_VikingAxe"&gt;</span>
-<span class="line_wrapper">        &lt;nominal&gt;20&lt;/nominal&gt;</span>
-<span class="line_wrapper">        &lt;lifetime&gt;14400&lt;/lifetime&gt;</span>
-<span class="line_wrapper">        &lt;restock&gt;0&lt;/restock&gt;</span>
-<span class="line_wrapper">        &lt;min&gt;12&lt;/min&gt;</span>
-<span class="line_wrapper">        &lt;quantmin&gt;-1&lt;/quantmin&gt;</span>
-<span class="line_wrapper">        &lt;quantmax&gt;-1&lt;/quantmax&gt;</span>
-<span class="line_wrapper">        &lt;cost&gt;100&lt;/cost&gt;</span>
-<span class="line_wrapper">        &lt;flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/&gt;</span>
-<span class="line_wrapper">        &lt;category name="tools"/&gt;</span>
-<span class="line_wrapper">        &lt;tag name="floor"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Farm"/&gt;</span>
-<span class="line_wrapper">        &lt;usage name="Village"/&gt;</span>
-<span class="line_wrapper">    &lt;/type&gt;</span></pre>
+```
+    <!-- Viking axe -->
+    <type name="Zen_VikingAxe">
+        <nominal>20</nominal>
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>12</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="tools"/>
+        <tag name="floor"/>
+        <usage name="Farm"/>
+        <usage name="Village"/>
+    </type>
+```
