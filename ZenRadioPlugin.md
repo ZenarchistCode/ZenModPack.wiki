@@ -21,12 +21,12 @@ For example I use it on my server for things like quests, survivor missions, and
 Here is an example of how to use it to 1) play a sound on all working radios, and 2) detect if a player has a working radio near them (or in their inventory):
 
 ```
-ZenRadioPlugin plugin = ZenRadioPlugin.Cast(GetPlugin(ZenRadioPlugin));
-if (!plugin)
+ZenRadioPlugin radioPlugin = ZenRadioPlugin.Cast(GetPlugin(ZenRadioPlugin));
+if (!radioPlugin)
 	return;
 
 // Play the given soundset on ALL working radios with batteries which are turned on
-plugin.PlaySoundset("yourSoundset");
+radioPlugin.PlaySoundset("yourSoundset");
 
 // Cycle through all players on the server and send notifications to any player standing within 10 meters of a radio
 array<Man> players = new array<Man>;
@@ -36,7 +36,7 @@ foreach (PlayerBase pb : players)
 {
 	if (pb && pb.IsAlive() && !pb.IsUnconscious() && !pb.IsPlayerDisconnected())
 	{
-		TransmitterBase radio = TransmitterBase.Cast(plugin.GetNearestWorkingRadio(pb.GetPosition()));
+		TransmitterBase radio = TransmitterBase.Cast(radioPlugin.GetNearestWorkingRadio(pb.GetPosition()));
 		if (!radio)
 			continue;
 		
