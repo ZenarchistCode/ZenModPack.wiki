@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenZombieDoors` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 ![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/d3249ab1-b31e-4c37-b5d2-26a712851b3a)
 
 # What Is This?
@@ -28,30 +30,28 @@ I've only noticed it on a single door in a couple of buildings so it's no big de
 
 There may be other bugs, but after running this on my servers for several months I haven't noticed any. I've done my best to make it as performance-friendly as possible, so there shouldn't be any significant effect on server FPS. I haven't noticed any FPS issues on my servers.
 
-# ZombieDoorsConfig.json Config
+# Config
 
-`%server_profile/Zenarchist/ZombieDoorsConfig.json`
+Config file: `profiles/Zenarchist/ZenZombieDoorsConfig.json`
 
-<pre class="code_syntax" style="color:#d1d1d1;background:#000000;"><span class="line_wrapper">{</span>
-<span class="line_wrapper">    "ConfigVersion": "3", // Don't touch this</span>
-<span class="line_wrapper">    "KnockDownDoors": 1, // Enable/disable this entire mod</span>
-<span class="line_wrapper">    "KnockDownLockedDoors": 0, // Enable/disable the ability to knock down locked doors with lockpick</span>
-<span class="line_wrapper">    "OrientateToDoor": 1, // (Experimental) force zombie to face the door they're banging</span>
-<span class="line_wrapper">    "DoorHitCount": 6, // "Door health" - required amount of hits to open the door</span>
-<span class="line_wrapper">    "DoorHitLockedCount": 12, // "Locked door health" - required amount of hits to open a locked door</span>
-<span class="line_wrapper">    "DoorHitCounterTimerSecs": 45.0, // If the door is not hit after this many seconds, reset its counter</span>
-<span class="line_wrapper">    "HitDoorDelaySecs": 2.0, // Minimum delay between analyzing door hits</span>
-<span class="line_wrapper">    "ZombieData": [ // List of zombie-specific door config</span>
-<span class="line_wrapper">        {</span>
-<span class="line_wrapper">            "ClassName": "ZmbM_Soldier", // Classname of zombie (can be partial classname to cover multiple zeds)</span>
-<span class="line_wrapper">            "KnockDownDoors": 1, // Enable/disable this zed type's ability to knock down doors</span>
-<span class="line_wrapper">            "KnockDownLockedDoors": 1, // Enable/disable this zed type's ability to known down locked doors (overrides master cfg)</span>
-<span class="line_wrapper">            "DoorHitCount": 6, // Same as above; overrides master cfg</span>
-<span class="line_wrapper">            "DoorHitLockedCount": 12 // Same as above; overrides master cfg</span>
-<span class="line_wrapper">        }</span>
-<span class="line_wrapper">    ]</span>
-<span class="line_wrapper">}</span></pre>
-
-# Master Config
-
-To disable this mod set `"ZenZombieDoors": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
+```
+{
+    "ConfigVersion": "3", // Don't touch this
+    "KnockDownDoors": 1, // Enable/disable this entire mod
+    "KnockDownLockedDoors": 0, // Enable/disable the ability to knock down locked doors with lockpick
+    "OrientateToDoor": 1, // (Experimental) force zombie to face the door they're banging
+    "DoorHitCount": 6, // "Door health" - required amount of hits to open the door
+    "DoorHitLockedCount": 12, // "Locked door health" - required amount of hits to open a locked door
+    "DoorHitCounterTimerSecs": 45.0, // If the door is not hit after this many seconds, reset its counter
+    "HitDoorDelaySecs": 2.0, // Minimum delay between analyzing door hits
+    "ZombieData": [ // List of zombie-specific door config
+        {
+            "ClassName": "ZmbM_Soldier", // Classname of zombie (can be partial classname to cover multiple zeds)
+            "KnockDownDoors": 1, // Enable/disable this zed type's ability to knock down doors
+            "KnockDownLockedDoors": 1, // Enable/disable this zed type's ability to known down locked doors (overrides master cfg)
+            "DoorHitCount": 6, // Same as above; overrides master cfg
+            "DoorHitLockedCount": 12 // Same as above; overrides master cfg
+        }
+    ]
+}
+```
