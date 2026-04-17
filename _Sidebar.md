@@ -79,6 +79,7 @@ Mods which affect game mechanics:
 * [ZenStaminaSlope](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenStaminaSlope)
 * [ZenTerritories](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Territories)
 * [ZenWeaponEngrave](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Weapon-Engraving)
+* [ZenWoodHealth](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenWoodHealth)
 * [ZenZombieDoors](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zombie-Door-Bangers)
 
 # Gear / Objects
