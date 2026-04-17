@@ -10,9 +10,11 @@ Click here to view a video guide of how to set the raid alarm up: https://youtu.
 
 It was obviously inspired by Daemonforge's Raid Alarm mod, but this mod was built from scratch and does not use any of his code or his Universal API - it's purely standalone.
 
-# Installation
+# Requirements
 
 Note: this mod requires [Zens Core Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3702420204) to run.
+
+My core mod contains the Discord API code. You can adjust your server's name, Izurvive Map Link, and optional kill feed settings in the core mod's config - [click here](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Core-Mod-Guide) to read my core mod wiki guide.
 
 # Config
 
@@ -35,6 +37,7 @@ Config file: `profiles/Zenarchist/ZenRaidAlarmConfig.json`
     "RaidPlaySound": 1, // Turn on/off raid sound (0/1)
     "RaidDiscordAlertRequiresRadar": 1, // If set to 0, then raid alarms are sent to player discord without a radar dish attached
     "RaidDiscordAlertCooldownSecs": 1, // This is the minimum time in seconds between player discord alerts (prevents spamming on/off etc)
+    "RaidRemoveWebhookFailCount": 5, // If a webhook fails this many times to send, then delete the webhook URL from the alarm
     "RaidAlarmMessageTitle": "RAID ALARM", // This gets sent to player discord
     "RaidAlarmAttackMessage": "Your base is under attack!", // This gets sent to player discord
     "RaidAlarmWebhookUpdate": "Raid alarm configuration has been changed.", // This gets sent to player discord
@@ -47,7 +50,15 @@ Config file: `profiles/Zenarchist/ZenRaidAlarmConfig.json`
     "BaseDismantleTriggersRaidAlert": 1, // Enable/disable non-territory members dismantling BasebuildingBase objects triggering raid alarm
     "ItemDamageTriggersRaidAlert": 1, // Enable/disable to detect ItemBase damage as well as BasebuildingBase damage (mod compatibility etc)
     "ItemsDamagedDetect": [ // Any item type here which gets damaged/destroyed will trigger alarm (exact type match or IsKindOf inheritance)
-        "BaseBuilding" // RA Basebuilding
+        "BaseBuilding" // RA Basebuilding example
+    ],
+    "RaidAlarmBuildTools": [ // List of items allowed to build a raid alarm with field transceiver (remove "hands" to force players to use a tool)
+        "hands",
+        "screwdriver"
+    ],
+    "RaidAlarmDismantleTools": [ // List of items allowed to unlock the field transceiver from the station
+        "hands",
+        "screwdriver"
     ],
     "ItemsDeployedTriggerRaidAlert": [ // If any of these items are deployed it will trigger the raid alarm (MUST match classname or base type, case doesn't matter)
         "HDSN_BreachingChargeBase",
@@ -58,10 +69,8 @@ Config file: `profiles/Zenarchist/ZenRaidAlarmConfig.json`
     "ItemsRequiredForIngameAlert": {
         "itempda": 1,
         "baseradio": 1,
-        "personalradio": 1
-    },
-    "PlayerWatchlist": { // A watchlist of player IDs to be notified in admin discord when they log in to your server
-        "4s_12UDE-PKYemc7adlZyKGVSrwzIMW0T3Q69CerkE=": "Example reason they're on watchlist - potential cheater, accused by multiple players etc"
+        "personalradio": 1,
+        "zenwatchgps": 1
     }
 }
 ```
@@ -69,7 +78,7 @@ Config file: `profiles/Zenarchist/ZenRaidAlarmConfig.json`
 # Types.xml
 
 ```
-    <!-- Discord raid alarm -->
+    <!-- Discord raid alarm items -->
     <type name="Zen_RaidAlarmStation">
         <lifetime>1209600</lifetime>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
