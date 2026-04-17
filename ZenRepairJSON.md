@@ -10,7 +10,7 @@ Config file: `profiles/Zenarchist/ZenRepairViaJSONConfig.json`
 
 ```
 {
-    "ConfigVersion": "1.29.1",
+    "ConfigVersion": "1.29.1", // Don't touch
     "RepairConfig": {
         "AviatorGlasses": { // Item to repair
             "RepairKitConsumeQuantity": {
