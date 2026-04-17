@@ -80,7 +80,7 @@ Copy & paste into Notepad++ with line wrap enabled and save as .JSON for better 
 
 ```
 {
-    "CONFIG_VERSION": "1",
+    "ConfigVersion": "1.29.1", // Don't touch
     "ServerConfig": {
         "DebugJumpEXP": 500, // How much EXP to randomly reward a player when they jump in-game in debug mode
         "AutoSaveTimerSecs": 900, // Timer for saving player DB (player-specific and triggered upon login to stagger file writes)
@@ -134,7 +134,7 @@ Copy & paste into Notepad++ with line wrap enabled and save as .JSON for better 
 
 ```
 {
-    "CONFIG_VERSION": "1",
+    "ConfigVersion": "1.29.1",
     "ExpNerfConfig": {
         "GlobalExpMultiplier": 1.0, // Global modifier for all EXP gained (eg. 2.0 = 2x EXP gain)
         "EnableExpNerf": 1, // Enable/disable the repeated action nerf
@@ -167,7 +167,7 @@ Copy & paste into Notepad++ with line wrap enabled and save as .JSON for better 
 
 ```
 {
-    "CONFIG_VERSION": "1",
+    "ConfigVersion": "1.29.1",
     "ExpDefs": {
         "survival": { // Skill key
             "ExpDefs": {
