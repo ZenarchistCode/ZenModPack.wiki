@@ -1,3 +1,5 @@
+_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenTerritories` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
+
 # What Is This?
 
 This mod adds a basic territory management feature to the game.
@@ -14,7 +16,7 @@ They are also a way for server admins to moderate how many base items/cargo item
 
 To prevent certain actions within a territory, turn DebugOn in the config and load up a test server - any actions you perform will display their classname in the action GUI (where your cursor is).
 
-# Config Explanation:
+# Config
 
 Config file: `profiles/Zenarchist/ZenTerritoriesConfig.json`
 
@@ -84,7 +86,3 @@ Config file: `profiles/Zenarchist/ZenTerritoriesConfig.json`
     ]
 }
 ```
-
-# Master Config
-
-To disable this mod set `"ZenTerritories": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
