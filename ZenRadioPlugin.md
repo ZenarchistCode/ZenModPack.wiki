@@ -28,7 +28,7 @@ if (!plugin)
 // Play the given soundset on ALL working radios with batteries which are turned on
 plugin.PlaySoundset("yourSoundset");
 
-// Cycle through all players on the server and send notifications to any player standing within 10 meters of a working radio
+// Cycle through all players on the server and send notifications to any player standing within 10 meters of a radio
 array<Man> players = new array<Man>;
 g_Game.GetWorld().GetPlayerList(players);
 
