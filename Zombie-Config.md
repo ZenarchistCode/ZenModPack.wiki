@@ -156,7 +156,3 @@ Config file: `profiles/Zenarchist/ZenZombieConfig.json`
     ]
 }
 ```
-
-# Master Config
-
-To disable this mod set `"ZenZombieConfig": 0` in `%server_profile/Zenarchist/Utilities/ZenModPackConfig.json`
