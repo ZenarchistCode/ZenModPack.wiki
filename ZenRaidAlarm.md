@@ -2,95 +2,29 @@
 
 # What Is This?
 
-This mod includes a whole bunch of Discord integration functionality - ranging from a Raid Alarm for players to use, to kill feeds and admin tools for moderators to use.
+This mod adds a Discord webhook raid alarm to the game.
 
-The raid alarm can be built and managed by players in-game to send Webhook messages to their own Discord channels.
+The raid alarm can be built and managed by players in-game to send Webhook messages to their own Discord channels when their base is under attack.
 
 Click here to view a video guide of how to set the raid alarm up: https://youtu.be/fgJRFBte8SQ
 
 It was obviously inspired by Daemonforge's Raid Alarm mod, but this mod was built from scratch and does not use any of his code or his Universal API - it's purely standalone.
 
-It comes with some basic chat commands as well - such as `!admin` to send a Discord message to the server's Discord to notify admins of a request for help (or bug report / player report etc - any text after "!admin Example text message" will be relayed to Discord), as well as a `!tele X Y` command to teleport the admins to a location on the map.
+# Installation
 
-The chat commands are easily moddable by overriding this class:
+Note: this mod requires [Zens Core Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3702420204) to run.
 
-```
-modded class ZenAdminMessagePlugin
-{
-    // Process regular civilian commands
-    override bool ProcessCommand(notnull PlayerBase player, string command, string text, array<string> params)
-    {
-        if (command == "example")
-        {
-            // do something
-            Print(params.Get(0)); // Print the first parameter the player sent (each space represents a new parameter)
-            Print(text); // Print the text sent by the player (includes ALL parameters as one text string)
-            return true; // Tell the game we handled this command - don't relay it back to regular public chat!
-        }
+# Config
 
-        return false;
-    }
-
-    // Process admin commands
-    override bool ProcessAdminCommand(notnull PlayerBase player, string command, string text, array<string> params)
-    {
-        // Works the same as above, but only admin commands are handled by this method (admin IDs defined in the JSON config)
-    }
-}
-```
-
-# Discord API
-
-The mod comes with a rudimentary discord API built into it which makes it really easy for you to send Discord messages to a list of webhook(s) whenever you want, using a simple-to-use JSON object builder.
-
-Here is an example of how to build your own Discord message with your own mods (obviously doing this will require this `@ZenDiscordAPI` or `@ZenModPack` mod as a dependency):
-
-```
-ZenDiscordMessage msg = new ZenDiscordMessage("Webhook Username");
-msg.SetTitle("Message Title");
-msg.SetMessage("Text to send - [add links](www.likethis.com)");
-msg.SetFooter("Some footer to put at bottom of message");
-msg.SetColor(255, 0, 0); // Color (Red, Green, Blue 0-255)
-msg.AddWebhooks(GetZenDiscordConfig().AdminWebhooks); // A TStringArray/array<string> of webhooks
-GetZenDiscordAPI().SendMessage(msg); // Send the built message to the webhooks
-```
-
-# JSON Config
-
-This mod comes with a detailed JSON config which will be automatically created in `%server_profile%/Zenarchist/Utilities/ZenDiscordConfig.json`
-
-I included a bunch of text options for multi-language support - just replace the English messages with your language.
+Config file: `profiles/Zenarchist/ZenRaidAlarmConfig.json`
 
 ```
 {
-    "CONFIG_VERSION": "1", // Don't touch
-    "AdminUIDs": [ // Admin UIDs in here
-        "4s_12UDE-PKYemc7alZyKGVSrwzIMW0T32Q69CerkE="
-    ],
+    "CONFIG_VERSION": "1.29.1", // Don't touch
     "AdminWebhooks": [ // Admin discord channel webhooks go here (multiple allowed)
-        "https://discord.com/api/webhooks/1263661792194728040/AEWqPnfHW8h8sIJuFBKsjW1mtHFANXtWQVh3oquwcevG0aO2CyowmP4IQuKLqOFHJno"
+        "https://discord.com/api/webhooks/1263661792194728040/AEWqPnfHW8h8sIJuFBKsjW1mtHFANXtWQVh3oquwcevG0a2CyowmP4IQuKLqOFHJno"
     ],
-    "KillFeedWebhooks": [ // Kill feed webhooks go here (multiple allowed)
-        "https://discord.com/api/webhooks/1263661792194728040/AEWqPnfHW8h8sIJuFBKsjW1mtOHFNXtWQVh3oquwcevG0aO2CyowmP4IQuKLqOFHJno"
-    ],
-    "ServerName": "HardcoreDayZ", // Your server name
-    "PingAdminCommand": "admin", // The command to ping an admin in-game (type "!admin" in chat)
-    "MessageReceived": "Your message has been successfully relayed to the admins. Please be patient for their response.", // The message sent to the player when using PingAdminCommand
-    "JustLoggedIn": "just logged in to", // Used for admin discord
-    "Explanation": "A player on your watchlist just connected.", // Used for admin discord
-    "KillFeed": "Killfeed", // Used for kill feed
-    "Killed": "killed", // Used for kill feed
-    "With": "with", // Used for kill feed
-    "Melee": "melee", // Used for kill feed
-    "KillerAge": "Killer Age", // Used for kill feed
-    "VictimAge": "Victim Age", // Used for kill feed
-    "Minutes": "minutes", // Used for kill feed
-    "Hours": "hours", // Used for kill feed
-    "EnableDiscordKillFeed": 1, // Used for kill feed
-    "DisplayKillLocation": 1, // Used for kill feed
-    "DisplayPlayerSteamID": 1, // Used for kill feed
     "TriggerAdminRaidAlert": 1, // Trigger a message to admin discord whenever a raid is detected
-    "MapURL": "https://www.izurvive.com/livoniaSat/", // The Map url for your world (includes link to position in discord messages)
     "RaidAlarmRequiresTerritory": 1, // Setting up raid alarms requires a territory? 0/1
     "RaidStationInvincible": 1, // Raid stations are invulnerable? 0/1
     "RaidRadarDishInvincible": 0, // Radar dishes are invulnerable? 0/1
