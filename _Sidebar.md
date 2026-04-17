@@ -113,7 +113,7 @@ Mods which run purely server-side:
 * [ZenCampSites](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCampSites)
 * [ZenDynamicZoneLoot](https://github.com/ZenarchistCode/ZenModPack/wiki/Dynamic-Contaminated-Zone-Loot)
 * [ZenNightConfig](https://github.com/ZenarchistCode/ZenModPack/wiki/Night-Lighting-Config)
-* [ZenPersistentTrees](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Persistent-Trees)
+* [ZenPersistentTrees](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenPersistentTrees)
 * [ZenShelterCargo](https://github.com/ZenarchistCode/ZenModPack/wiki/Shelter-Cargo)
 * [ZenTreesplosions](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Treesplosions)
 * [ZenZombieController](https://github.com/ZenarchistCode/ZenModPack/wiki/Zombie-Controller)
