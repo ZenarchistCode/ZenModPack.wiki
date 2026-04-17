@@ -67,7 +67,7 @@ Mods which affect game mechanics:
 * [ZenNotifications](https://github.com/ZenarchistCode/ZenModPack/wiki/NotificationAudio)
 * [ZenOpenCansRock](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenOpenCansRock)
 * [ZenPainting](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenPainting)
-* [ZenPimpMyRide](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Pimp-My-Ride)
+* [ZenPimpMyRide](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenPimpMyRide)
 * [ZenRebuildableWells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Rebuildable-Wells)
 * [ZenRepairPumps](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Pumps)
 * [ZenRepairWells](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Repair-Wells)
