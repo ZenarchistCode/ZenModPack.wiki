@@ -120,6 +120,8 @@ Here is my list of spawn locations for Chernarus and Livonia - note: THESE SHOUL
 	SpawnObject("Zen_TireRack_Static", "4729.373535 281.682465 6387.701172", "-19.799997 0.000000 0.000000", 1);
 ```
 
+# LIVONIA SPAWN CONFIG
+
 ```
 	// Livonia spawn code
 	SpawnObject("Zen_CarWorkbench_Static", "1970.470581 206.977448 7370.503418", "-14.399999 0.000000 0.000000", 1);
