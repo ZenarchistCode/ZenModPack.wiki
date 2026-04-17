@@ -76,6 +76,7 @@ Mods which affect game mechanics:
 * [ZenShove](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Shove-Mod)
 * [ZenSplitUI](https://github.com/ZenarchistCode/ZenModPack/wiki/SplitUI)
 * [ZenSleep](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Sleeping-Mod)
+* [ZenStaminaSlope](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenStaminaSlope)
 * [ZenTerritories](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Territories)
 * [ZenWeaponEngrave](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Weapon-Engraving)
 * [ZenZombieDoors](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Zombie-Door-Bangers)
