@@ -100,7 +100,7 @@ Here's a description of each setting:
 
 `TreasureStashPersistenceSecs`: This sets how long the buried stash lasts once it is spawned. Remember, stashes are only spawned when a player enters the trigger near the spawn location. So by default this is set to 3600 secs (1 hour) - if the player leaves and doesn't dig up the stash with this time then it will be cleaned up (ie. despawned) by the loot economy within an hour.
 
-`UseWinterPhotoTexture`: If you want to swap between summer/winter textures, just remember to set this to `1` to force the mod to load the `photo##_winter.paa` version of your treasure photos. Note: you must create the winter texture yourself if you're using this feature on custom-added photos!
+`UseWinterPhotoTexture`: If you want to swap between summer/winter textures, just remember to set this to `1` to force the mod to load the `photo##_winter.paa` version of your treasure photos. Note: only Winter Livonia is supported with the my default photos - you must create the winter texture yourself if you're using this feature on custom-added photos or any other map!
 
 `SpawnPhotosOnZombiesChance`: This is a % chance for a random photo to spawn on zombies as loot. It's a value between 0 and 1. So for example, 0.01 would mean a 1% chance of a random photo spawning on ANY zombie in-game. Just a convenient way to spawn all photo types on zombies without screwing with `cfgspawnabletypes.xml`, if you don't want to use this feature just set this value to 0.
 
