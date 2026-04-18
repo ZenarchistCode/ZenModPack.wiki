@@ -82,9 +82,9 @@ In that example, the keyword `TREASURETYPE` would be replaced with `valuable` (a
 
 These entries MUST be placed inside `ZenTreasure.pbo's config.cpp` file in order to be handled appropriately by the scripting side of this mod, so some knowledge and experience of how to repack mods will be required to add new photos. If you're not experienced, find someone to help you in the [DayZ Modder's discord](https://discord.com/invite/NEX27Gx).
 
-# ZenTreasureConfig.json
+# Config
 
-Inside your `%server_profile/Zenarchist` folder will be a config file called `ZenTreasure.json`. This is where you set up your loot config.
+Config file: `profiles/Zenarchist/ZenTreasureConfig.json`
 
 Here's a description of each setting:
 
@@ -94,7 +94,9 @@ Here's a description of each setting:
 
 `DebugAlwaysSpawnStashID`: Again for debug/making new stashes. This will force the stash type to be the specified index from `TreasureTypes` array list further down the file. For example, setting it to zero will force any photo you read to spawn the first loot config type in the list, 1 will be the second config, and so on.
 
-`TreasurePersistenceSecs`: This sets how long the buried stash lasts once spawned. Remember, stashes are only spawned when a player enters the trigger near the spawn location. So by default this is set to 3600 secs (1 hour) - if the player leaves and doesn't dig up the stash then it will be cleaned up by the loot economy within an hour.
+`TreasureTriggerPersistenceSecs`: This sets how long the trigger to spawn a stash lasts after a player has read the photo. When they "read" a photo, it spawns a 50 meter radius trigger near the stash. The player must then go inside this area to actually trigger the stash to spawn on the server. If they do not get there within this set time (2 weeks by default), then the trigger is deleted and they cannot spawn the stash anymore even if they go near it.
+
+`TreasureStashPersistenceSecs`: This sets how long the buried stash lasts once it is spawned. Remember, stashes are only spawned when a player enters the trigger near the spawn location. So by default this is set to 3600 secs (1 hour) - if the player leaves and doesn't dig up the stash with this time then it will be cleaned up (ie. despawned) by the loot economy within an hour.
 
 `IsWinterMap`: This is an alternative to my `#ifdef WINTER` system. If you don't want to use that system, but you want to swap between summer/winter, just remember to set this to `1` to force the mod to load the `photo##_winter.paa` version of your treasure photos.
 
