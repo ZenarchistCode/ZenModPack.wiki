@@ -10,6 +10,8 @@ But this mod does come with some optional admin config setting features which I'
 
 When you first run your server with this mod installed it will automatically create a `ZenModCoreConfig.json` config file in `server_profiles/Zenarchist/Core`
 
+The core mod also comes with some hard-coded commands, the most useful one is `!reload` and `!reload <json filename>` - these commands will force-reload any of my compatible mod's JSON configs on the server and re-sync them to all clients immediately, which is fantastic for debugging mod configs (just don't forget to add your personal admin BattlEye ID to the `AdminIDs` admin list in the Core config).
+
 Below is an explanation of the settings.
 
 # ZenModCoreConfig.json Example
