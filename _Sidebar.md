@@ -8,11 +8,17 @@
 * [General Setup Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/General-Setup)
 * [Core Mod Setup Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Core-Mod-Guide)
 * [Master ZenModPack Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config)
-* [Utilities / Logger](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Utilities)
 * [Various Info](https://github.com/ZenarchistCode/ZenModPack/wiki/Various-Items)
 * [Known Bugs & Issues](https://github.com/ZenarchistCode/ZenModPack/wiki/Known-Issues)
 * [Report Bug](https://github.com/ZenarchistCode/ZenModPack/issues)
 ***
+
+# Utilities
+***
+* [ZenClientCrashReporter](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenClientCrashReporter)
+* [ZenLogsDeleter](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenLogsDeleter)
+* [ZenMicCheck](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenMicCheck)
+* [Utilities / Logger](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Utilities)
 
 # Game Mechanics
 Mods which affect game mechanics:
