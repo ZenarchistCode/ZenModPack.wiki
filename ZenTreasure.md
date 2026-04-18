@@ -156,9 +156,16 @@ The first two stash types `Generic_Small` and `Generic_Large` will spawn their l
                 }
 ```
 
-# Master Config
+`TreasureLocationOverrides`: This is a list of treasure location overrides which take precedence over the `.cpp` file config for each photo. It is a `map<string, position>` which means you need to set the classname and then the map coordinates for the treasure location. Here is an example config, where we specify treasure photo 26's stash location via JSON (height coordinate is ignored):
 
-To disable this mod set `"ZenTreasure": 0` in `%server_profile/Zenarchist/ZenModPackConfig.json`
+```
+    "TreasureLocationOverrides": {
+        "ZenTreasure_Photo26": {
+            "StashX": 4902.39453125,
+            "StashZ": 2619.710205078125
+        }
+    }
+```
 
 # Types.xml
 
