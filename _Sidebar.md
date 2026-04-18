@@ -14,7 +14,6 @@
 ***
 
 # Utilities
-***
 * [ZenClientCrashReporter](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenClientCrashReporter)
 * [ZenLogsDeleter](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenLogsDeleter)
 * [ZenMicCheck](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenMicCheck)
