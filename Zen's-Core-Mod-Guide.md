@@ -28,7 +28,7 @@ Config file: `profiles/Zenarchist/Core/ZenModCoreConfig.json`
         "AdminIDs": [
             "4s_12UDE-PKYemc7adlZyKGVSrwzIMW0T69Q39CerkE=" // A list of admins with admin privileges
         ],
-        "ModeratorIDs": [], // A list of moderators (currently unused - mainly for modders)
+        "ModeratorIDs": [], // A list of moderators (currently unused - mainly for modders to add lower auth staff commands etc)
         "CommandURLs": { // A command list of eg. !link <Open_URL>
             "wiki": "https://github.com/TerjeBruoygard/TerjeMods/tree/master/WIKI/en",
 			"zen": "https://github.com/ZenarchistCode/ZenModPack/wiki",
