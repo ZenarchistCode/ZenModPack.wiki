@@ -6,6 +6,8 @@ The purpose of this mod is to allow advanced server admins to debug their own mo
 
 Usually, these client-side crash logs are invisible to the server admin and you would need to manually dig through the files to send the relevant ones to the server admin to help them diagnose and fix issues with their modlist.
 
+It's probably not necessary to always have this mod active, and for many servers it will be useless - it's mainly useful for occasional mod cleanup for admins who know how to code and make their own mods.
+
 To opt in on the client-side, players can Enable the CRASH REPORTER in the GAME SETTINGS under MOD: ZENARCHIST'S SETTINGS.
 
 To enable this feature on the server-side, the server admin must open the config file and enable the mod to receive reports.
