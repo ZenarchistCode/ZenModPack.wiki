@@ -14,7 +14,9 @@ The core mod also comes with some hard-coded chat commands, the most useful one 
 
 Below is an explanation of the settings.
 
-# ZenModCoreConfig.json Example
+# Config
+
+Config file: `profiles/Zenarchist/Core/ZenModCoreConfig.json`
 
 ```
 {
