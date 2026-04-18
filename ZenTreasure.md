@@ -88,6 +88,8 @@ Config file: `profiles/Zenarchist/ZenTreasureConfig.json`
 
 Here's a description of each setting:
 
+`ConfigVersion`: Don't touch this or it will reset your config.
+
 `DebugZenMapCompatibility`: If enabled, then the map markers will show up in-game on the vanilla map. This will show markers for ALL spawn points of all treasure photos added to your modpack, so don't leave this enabled on your live server - this is just for debugging and seeing where all your photo spawn points are. Requires my ZenMap mod to work: https://steamcommunity.com/sharedfiles/filedetails/?id=3483440991
 
 `DebugTeleportToPhoto`: If enabled, when you read a photo it will automatically teleport you to the stash location (used for setting up new photos - don't leave this enabled on your live server!!)
@@ -98,7 +100,7 @@ Here's a description of each setting:
 
 `TreasureStashPersistenceSecs`: This sets how long the buried stash lasts once it is spawned. Remember, stashes are only spawned when a player enters the trigger near the spawn location. So by default this is set to 3600 secs (1 hour) - if the player leaves and doesn't dig up the stash with this time then it will be cleaned up (ie. despawned) by the loot economy within an hour.
 
-`IsWinterMap`: This is an alternative to my `#ifdef WINTER` system. If you don't want to use that system, but you want to swap between summer/winter, just remember to set this to `1` to force the mod to load the `photo##_winter.paa` version of your treasure photos.
+`UseWinterPhotoTexture`: If you want to swap between summer/winter textures, just remember to set this to `1` to force the mod to load the `photo##_winter.paa` version of your treasure photos. Note: you must create the winter texture yourself if you're using this feature on custom-added photos!
 
 `SpawnPhotosOnZombiesChance`: This is a % chance for a random photo to spawn on zombies as loot. It's a value between 0 and 1. So for example, 0.01 would mean a 1% chance of a random photo spawning on ANY zombie in-game. Just a convenient way to spawn all photo types on zombies without screwing with `cfgspawnabletypes.xml`, if you don't want to use this feature just set this value to 0.
 
