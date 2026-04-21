@@ -28,7 +28,7 @@ Config file: `profiles/Zenarchist/ZenHints.json`
         {
             "m_Headline": "Example Headline", // Hint title
             "m_Description": "Example hint description.", // Hint message
-            "m_ImagePath": "" // Hint icon (default = light bulb icon)
+            "m_ImagePath": "set:dayz_gui image:iconSkull" // Hint icon (blank = default light bulb icon)
         }
     ]
 }
