@@ -1,3 +1,5 @@
+Source: https://github.com/ZenarchistCode/ZenTreesplosions
+
 _**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenTreesplosions` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
 
 ![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/0e6b570a-586b-42a9-8267-9bfe71540b3f)
