@@ -1,3 +1,5 @@
+Source: https://github.com/ZenarchistCode/ZenClientCrashReporter
+
 This mod is a server + client relay mod which allows players to voluntarily opt-in to send their client-side crash and error reports to the server whenever they login to the server.
 
 It does not send any personal information - just error logs relevant to the server you are playing on.
