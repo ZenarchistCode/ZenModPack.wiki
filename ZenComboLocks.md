@@ -1,3 +1,5 @@
+Source: https://github.com/ZenarchistCode/ZenComboLocks
+
 _**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenComboLocks` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
 
 ![image](https://github.com/user-attachments/assets/b534cd37-9b73-453a-8337-f459e280cb0f)
