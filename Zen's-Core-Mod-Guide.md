@@ -1,3 +1,5 @@
+ZenModCore Source: https://github.com/ZenarchistCode/ZenModCore
+
 # Zen's Core Mod
 
 Many of my mods (including my modpack) require my [Zen's Core Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3702420204) to run.
