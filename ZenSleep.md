@@ -1,3 +1,5 @@
+Source: https://github.com/ZenarchistCode/ZenSleepV2
+
 _**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenSleep` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
 
 ![modicon](https://github.com/user-attachments/assets/829b0ddd-94ed-4aa5-abed-755730a6227f)
