@@ -1,3 +1,5 @@
+Source: https://github.com/ZenarchistCode/ZenBloodDrips
+
 _**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenBloodDrips` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
 
 ![image](https://github.com/user-attachments/assets/178bc157-c5d8-4383-b29c-a935599b655c)
