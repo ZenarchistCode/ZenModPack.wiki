@@ -7,7 +7,7 @@
 # General Information
 * [General Setup Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/General-Setup)
 * [Core Mod Setup Guide](https://github.com/ZenarchistCode/ZenModPack/wiki/Zen's-Core-Mod-Guide)
-* [Master ZenModPack Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config)
+* [ZenModPack Master Config](https://github.com/ZenarchistCode/ZenModPack/wiki/Master-Config)
 * [Various Info](https://github.com/ZenarchistCode/ZenModPack/wiki/Various-Items)
 * [Known Bugs & Issues](https://github.com/ZenarchistCode/ZenModPack/wiki/Known-Issues)
 * [Report Bug](https://github.com/ZenarchistCode/ZenModPack/issues)
