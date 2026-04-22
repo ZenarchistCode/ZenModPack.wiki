@@ -133,4 +133,5 @@ Mods which run purely server-side:
 
 # Mods Not In Modpack
 My standalone mods
-* [Skill Tree Mod](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenSkills)
+* [ZenSkills](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenSkills)
+* [ZenCOT](https://github.com/ZenarchistCode/ZensCOT)
