@@ -1,3 +1,5 @@
+ZenModPack Source: https://github.com/ZenarchistCode/ZenModPack
+
 # ZenModPackConfig.json
 
 When you start the server for the first time it will generate a shitload of JSON config files in the `profiles/Zenarchist/` folder.
