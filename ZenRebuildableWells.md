@@ -1,3 +1,5 @@
+Source: https://github.com/ZenarchistCode/ZenRebuildableWells
+
 _**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenRebuildableWells` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
 
 # Before & After:
