@@ -1,3 +1,5 @@
+Source: https://github.com/ZenarchistCode/ZenNotes
+
 _**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenNotes` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
 
 ![download (1)](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/864fb02c-7d87-490d-bb75-aa8618017ae9)
