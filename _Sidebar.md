@@ -133,5 +133,6 @@ Mods which run purely server-side:
 
 # Mods Not In Modpack
 My standalone mods
-* [ZenSkills](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenSkills)
 * [ZenCOT](https://github.com/ZenarchistCode/ZensCOT)
+* [ZenSkills](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenSkills)
+* [ZenVeganism](https://github.com/ZenarchistCode/ZenVeganism)
