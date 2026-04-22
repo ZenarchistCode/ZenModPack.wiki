@@ -1,3 +1,5 @@
+Source: https://github.com/ZenarchistCode/ZenLogsDeleter
+
 This is a client-side mod which allows the player to automatically delete any old logs contained in their client-side crash logs folder which is usually found in `C:\Users\user_name\AppData\Local\DayZ`
 
 The files in this folder can accumulate over time and can potentially take up a massive amount of hard drive space depending on how many logs are generated and if a mod is spamming errors on the client-side.
