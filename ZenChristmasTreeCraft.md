@@ -1,6 +1,6 @@
 Source: https://github.com/ZenarchistCode/ZenChristmasTree
 
-_**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenChristmasTreeCraft` in [ZenModPackConfig.json]
+**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenChristmasTreeCraft` in [ZenModPackConfig.json]
 
 (https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
 
