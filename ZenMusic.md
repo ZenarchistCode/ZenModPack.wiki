@@ -2,6 +2,8 @@ Source: https://github.com/ZenarchistCode/ZenMusic
 
 _**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenMusic` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
 
+If you like any of my music, you can find my full album here: https://www.youtube.com/watch?v=z5UxjL1RK4w
+
 ![music](https://github.com/user-attachments/assets/fae5e386-25a4-4574-bd63-d75bc10ff662)
 
 # What Is This?
