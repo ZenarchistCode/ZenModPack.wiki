@@ -12,7 +12,7 @@ The shelter only has 40 storage slots but also has a bag slot and a weapon slot 
 
 # Types.xml
 
-```
+```xml
     <!-- Camo net shelter -->
     <type name="Zen_ImprovisedShelter">
         <lifetime>1209600</lifetime>
