@@ -20,7 +20,7 @@ To prevent certain actions within a territory, turn DebugOn in the config and lo
 
 Config file: `profiles/Zenarchist/ZenTerritoriesConfig.json`
 
-```
+```c
 {
     "DebugOn": 0, // Enable/disable debug messages for admins and also debug action/recipe names for the action blacklists
     "CanCutFlagWhileAttachedToPole": 0, // Disables the ability to cut flags into armbands/rags off a pole directly
