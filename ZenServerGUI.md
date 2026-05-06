@@ -10,7 +10,7 @@ This mod currently depends on my ModPack as a dependency due to its requirement 
 
 # Config - ServerInfoConfig.json
 
-Config file: `profiles/Zenarchist/ServerGUI/ServerInfoConfig.json`
+Config file: `profiles/Zenarchist/ServerGUI/ZenServerInfoConfig.json`
 
 ```json
 {
@@ -196,7 +196,7 @@ Config file: `profiles/Zenarchist/ServerGUI/ServerInfoConfig.json`
 
 # Config - ServerContactConfig.JSON
 
-Config file: `profiles/Zenarchist/ServerGUI/ServerContactConfig.JSON`
+Config file: `profiles/Zenarchist/ServerGUI/ZenServerContactConfig.JSON`
 
 This file is for the optional in-game Discord contact feature. Place your webhook(s) in the list, MessageTitle is what gets sent to the Discord to identify it as a player message to the admins, and ResponseMessage is what gets sent back to the player when their report is successfully relayed.
 
@@ -213,7 +213,7 @@ This file is for the optional in-game Discord contact feature. Place your webhoo
 
 # Config - PollConfig.json
 
-Config file: `profiles/Zenarchist/ServerGUI/PollConfig.json`
+Config file: `profiles/Zenarchist/ServerGUI/ZenPollConfig.json`
 
 This file is for managing in-game polls.
 
@@ -249,4 +249,4 @@ This file is for managing in-game polls.
 }
 ```
 
-Player votes are saved to `profiles/Zenarchist/ServerGUI/PollRecords.json`
+Player votes are saved to `profiles/Zenarchist/ServerGUI/ZenPollRecordsDB.json`
