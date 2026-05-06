@@ -34,7 +34,7 @@ Only catch is you can no longer use cut-down trees or bushes to track players, b
 
 Config file: `profiles/Zenarchist/ZenPersistentTreesConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "TimeToRespawn": 259200, // Time in seconds until a tree respawns
