@@ -34,7 +34,7 @@ There may be other bugs, but after running this on my servers for several months
 
 Config file: `profiles/Zenarchist/ZenZombieDoorsConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "3", // Don't touch this
     "KnockDownDoors": 1, // Enable/disable this entire mod
