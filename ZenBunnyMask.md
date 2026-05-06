@@ -6,7 +6,7 @@ This mod just adds a new rabbit face mask for Easter holiday events.
 
 # Types.xml
 
-```
+```xml
     <!-- Rabbit mask -->
     <type name="EyeMask_ZenRabbit_Black">
         <nominal>0</nominal>
