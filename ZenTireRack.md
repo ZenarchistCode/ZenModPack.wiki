@@ -1,5 +1,7 @@
 _**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenTireRack` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
 
+Disabling it in my master config simply prevents the crafting recipe from working.
+
 ![download](https://github.com/ZenarchistCode/ZenModPack/assets/103560182/f1b0e0b7-8797-4043-af8e-86176f4e8820)
 
 # What Is This?
@@ -10,7 +12,7 @@ The tire rack stores 8 wheels (all vanilla wheels except for double truck wheels
 
 # Types.xml
 
-```
+```xml
 <types>
     <!-- Tire rack -->
     <type name="Zen_TireRack">
