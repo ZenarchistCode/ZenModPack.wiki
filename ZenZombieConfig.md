@@ -8,7 +8,7 @@ This mod allows adding simple loot spawns via JSON, and adding extra shock/bleed
 
 Config file: `profiles/Zenarchist/ZenZombieConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "GlobalCrawlerChance": 0.0010000000474974514, // Chance of any zombie to spawn as a crawler
