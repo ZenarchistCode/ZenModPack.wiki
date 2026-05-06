@@ -18,6 +18,7 @@ My utility style mods for debugging etc.
 * [ZenClientCrashReporter](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenClientCrashReporter)
 * [ZenLogsDeleter](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenLogsDeleter)
 * [ZenMicCheck](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenMicCheck)
+* [ZenPlayerBanConfig](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenPlayerBanConfig)
 
 # Game Mechanics
 Mods which affect game mechanics:
