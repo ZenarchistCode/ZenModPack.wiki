@@ -20,7 +20,7 @@ For example I use it on my server for things like quests, survivor missions, and
 
 Here is an example of how to use it to 1) play a sound on all working radios, and 2) detect if a player has a working radio near them (or in their inventory):
 
-```
+```c
 ZenRadioPlugin radioPlugin = ZenRadioPlugin.Cast(GetPlugin(ZenRadioPlugin));
 if (!radioPlugin)
 	return;
