@@ -28,7 +28,7 @@ If disabled, then all my `ZenPetrolLighter` items will automatically be converte
 
 # Types.xml
 
-```
+```xml
     <!-- Zippo -->
     <type name="ZenZippoLighter">
         <nominal>2</nominal>
