@@ -16,6 +16,12 @@ Don't forget to add a comma after the } when adding a new hint, but not on the f
 
 After installation, run the server and the JSON config file will be automatically created.
 
+Note: in my most recent update (April 2026) I added the ability to use image icons to replace the lightbulb icon on the loading screen. To use this feature you will need to pass in a `.edds` or `.paa` filepath, or an imageset. 
+
+If you open the DayZ Workbench via DayZ Tools and open `DZ/gui/imagesets/dayz_inventory.imageset` or `DZ/gui/imagesets/dayz_gui.imageset` you can see a bunch of common vanilla icons to use if you don't want to create your own. A simple vanilla icon example is provided below (`set:dayz_gui image:iconSkull`).
+
+If you _do_ want to create your own but don't know how - check out my YouTube guide tutorial on imagesets here: https://www.youtube.com/watch?v=m7ftKAwCk4g
+
 # Config
 
 Config file: `profiles/Zenarchist/ZenHints.json`
