@@ -22,10 +22,64 @@ And here's a video guide on how to add/change fonts: https://youtu.be/KSwArPgOcw
 
 # Types.xml
 
-```
+```xml
     <!-- Written notes -->
     <type name="ZenNote">
         <lifetime>5260000</lifetime>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
     </type>
+```
+
+# Config
+
+Config file: `profiles/Zenarchist/ZenNotesConfig.json`
+
+```json
+{
+    "ConfigVersion": "1.29.1", // Don't touch
+    "AllowChangingFonts": 1, // Enable/disable the ability to change fonts
+    "PenConsumeQuantity": 3, // How much pen to consume when a note is written
+    "NoteDateFormat": {
+        "Format": 6, // Check below for date format examples
+        "DaySuffix": [ // For non-english translations
+            "st",
+            "nd",
+            "rd",
+            "th"
+        ],
+        "MonthName": [ // For non-english translations
+            "January",
+            "February",
+            "March",
+            "April",
+            "May",
+            "June",
+            "July",
+            "August",
+            "September",
+            "October",
+            "November",
+            "December"
+        ]
+    },
+    "WordBlacklist": [ // A list of words that will not be allowed to write
+        "REALLY_NASTY_WORDS_THAT",
+        "YOU_DONT_WANT_WRITTEN"
+    ],
+    "SendPlayerWarning": "We don't tolerate that sort of language on our server. Your note has been logged and any repeat offenses may result in a permanent ban.",
+    "DeleteAllNotes": 0, // If enabled, when the servers boots up next, all existing notes will be deleted
+    "BlacklistMessage": "", // Optional message to send to blacklisted players
+    "SteamIDsBlacklist": [] // A list of players who are banned from writing notes (SteamID or BattlEyeID)
+}
+```
+
+# Date Format IDs
+
+```
+1 // eg. 23rd September, 2022
+2 // eg. 23/09/2022
+3 // eg. 3/6/2022
+4 // eg. 09/23/22
+5 // eg. 12/9/22
+6 // eg. 23rd September
 ```
