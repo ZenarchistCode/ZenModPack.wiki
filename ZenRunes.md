@@ -8,7 +8,7 @@ It's just a bit of fun, purely a cosmetic item intended for use in Expansion que
 
 # Types.xml
 
-```
+```xml
     <!-- Runes -->
     <type name="ZenRune_Air">
         <lifetime>28800</lifetime>
