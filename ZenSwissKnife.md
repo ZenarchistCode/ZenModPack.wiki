@@ -31,7 +31,7 @@ Once a tool is ruined it cannot be used anymore - but the other tools can still 
 
 # Types.xml
 
-```
+```xml
     <!-- Swiss knife -->
     <type name="ZenSwissKnife">
         <nominal>3</nominal>
