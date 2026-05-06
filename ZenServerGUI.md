@@ -15,7 +15,8 @@ Config file: `profiles/Zenarchist/ServerGUI/ServerInfoConfig.json`
 ```
 {
     "ConfigVersion": "1.29.1", // Don't touch
-    "AllowServerGUI": 1, // Enable/disable server GUI in-game hotkey
+    "SyncVersion": "2", // DO touch this - if you want the config to re-sync to the client, update this number when you make changes
+    "AllowServerGUI": 1, // Enable/disable the server GUI in-game hotkey
 	"SpawnServerGuideOnNewPlayer": 1, // Whether or not freshies spawn with a "server guide" item in inventory to encourage them to check rules
     "SERVERTITLE": "Zenarchist.com | Chernarus",
     "SERVER_MOTD": "Welcome, survivor! | Last Server Wipe: June 2025",
