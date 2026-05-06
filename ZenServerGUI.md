@@ -12,7 +12,7 @@ This mod currently depends on my ModPack as a dependency due to its requirement 
 
 Config file: `profiles/Zenarchist/ServerGUI/ServerInfoConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "SyncVersion": "2", // DO touch this - if you want the config to re-sync to the client, update this number when you make changes
