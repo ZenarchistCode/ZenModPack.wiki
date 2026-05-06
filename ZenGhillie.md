@@ -39,7 +39,7 @@ To disable this mod set `"ZenGhillie": 0` in `ZenModPackConfig.json`
 
 # Types.xml
 
-```
+```xml
     <!-- Camonet ghillie -->
     <type name="Zen_CamoNet_GhillieSuit">
         <nominal>0</nominal>
