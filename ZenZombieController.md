@@ -41,7 +41,7 @@ void SetZenZombieWanderRange(float radius = 0, vector homePos = vector.Zero, flo
 
 Config file: `profiles/Zenarchist/ZenZombieController.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "EnableScriptedZombieWanderLimit": 1, // Forces zombies spawned via scripts (eg. airdrops) to stay in MaxWanderRange perimeter
