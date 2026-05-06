@@ -26,7 +26,7 @@ There are 3 steps to the mod's functionality, it's complicated to explain in pla
 
 Here's an example using the lifetime config of a vanilla Fence (which means a nearby territory flag WILL keep it alive):
 
-```
+```xml
     <type name="Zen_RebuildableWell">
         <nominal>0</nominal>
         <lifetime>3888000</lifetime>
@@ -42,7 +42,9 @@ Here's an example using the lifetime config of a vanilla Fence (which means a ne
 
 # JSON Config
 
-```
+Config file: `profiles/Zenarchist/ZenRebuildableWellsConfig.json`
+
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "DumpAllObjects": 0, // Force a re-dump of all well locations on map
