@@ -10,7 +10,7 @@ There are two options: one is random on each restart, the other is dependent on 
 
 Config file: `profiles/Zenarchist/ZenNightConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "OvercastToTriggerDarkNights": 0.6, // Overcast level between 0-1 to trigger a super dark night when night falls
