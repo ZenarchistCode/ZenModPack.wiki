@@ -34,7 +34,7 @@ However, I do not recommend _removing_ my modpack without wiping the server too,
 
 Here is an example of the default config (may change as mods are added over time):
 
-```
+```json
 {
     "ConfigVersion": "1.29.1",
     "ModEnabled": {
