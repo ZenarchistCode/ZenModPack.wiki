@@ -26,7 +26,7 @@ If you _do_ want to create your own but don't know how - check out my YouTube gu
 
 Config file: `profiles/Zenarchist/ZenHints.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "SyncVersion": "Edit this text to force client re-sync", // Whenever this mismatches client, a resync occurs
