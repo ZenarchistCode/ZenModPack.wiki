@@ -16,7 +16,7 @@ Note: this mod does not have a master config to enable/disable the mod. To disab
 
 `profiles/Zenarchist/ZenArtilleryConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch this 
     "DestroyTrees": 1, // Enable/disable the destruction of trees (Treesplosions compatibility)
@@ -65,7 +65,7 @@ Note: this mod does not have a master config to enable/disable the mod. To disab
 
 # Types.xml
 
-```
+```xml
     <!-- Artillery strike grenade -->
     <type name="Zen_ArtillerySmokeGrenade">
         <nominal>2</nominal>
