@@ -35,7 +35,7 @@ Classnames:
 
 There is a JSON config file in `profiles/Zenarchist/ZenCannabisConfig.json` to allow control over grow/spoil speeds etc - here is an explanation:
 
-```
+```json
 {
     "CONFIG_VERSION": "1",
     "CannabisGardenPlotLifetime": 604800,    // 1 week	| For how long in seconds the garden plot the cannabis is planted in lasts
@@ -141,7 +141,8 @@ Enabling this will make players consume more stamina and recharge it much slower
 
 This mod allows players to clear rocks, tree stumps and fallen trees for very long periods of time (configurable times set in the JSON file ZenGroundCleaningConfig.JSON). Enable/disable this mod in `ZenModPackConfig.json` by setting `ZenGroundCleaningConfig: 0`
 
-```{
+```json
+{
     "ConfigVersion": "1",
     "Enabled": 1,
     "TimeToRespawn": { // Time in seconds before the object affected by the action respawns
