@@ -18,7 +18,7 @@ To add the glovebox to modded cars you'll need to add custom `cpp` config.
 
 Here is an example `*.cpp` file config for adding it to an Expansion land rover:
 
-```
+```cpp
     // Expansion 
     class Expansion_Landrover_Base: CarScript
     {
