@@ -14,7 +14,7 @@ Combination locks will now remember the players who enter the code - much like t
 
 Config file: `profiles/Zenarchist/ZenComboLocksConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1",
     "ServerConfig": {
