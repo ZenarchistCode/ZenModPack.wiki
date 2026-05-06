@@ -14,7 +14,7 @@ The causes are configurable in the server-side json file (for changing the text/
 
 Config File: `profiles/Zenarchist/ZenCauseOfDeathConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "CauseOfDeathPrefix": "#STR_ZenCOD_Text0", // It appears this person's cause of death was
