@@ -25,7 +25,7 @@ You can theoretically use any spraycan which inherits from vanilla Spraycans, bu
 
 Config file: `profiles/Zenarchist/ZenPaintingConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "PaintCfg": {
