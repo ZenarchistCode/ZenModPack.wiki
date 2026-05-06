@@ -26,7 +26,7 @@ Once the UNIX timestamp "BreakTime" expires, the well will be set back to broken
 
 Config file: `profiles/Zenarchist/ZenRepairableWellsConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "MessageNotDrink": "#zen_well_broken", // Message sent when using a broken well
@@ -41,7 +41,7 @@ NOTE: The database file is saved to `mpmissions/map.name/storage_1/zenarchist/Ze
 
 To make a well never break (eg. in safezones etc), repair the well in-game (to generate its config in this file) and change Invincible: 1
 
-```
+```json
 {
     "ConfigVersion": "1.29.1",
     "RepairableWells": [
