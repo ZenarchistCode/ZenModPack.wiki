@@ -16,7 +16,7 @@ If you have my ZenModPack installed you can disable the crafting recipe via `Zen
 
 # Types
 
-```
+```xml
 	<type name="Zen_ChristmasTree_Green_Kit">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
