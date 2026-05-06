@@ -194,45 +194,13 @@ Config file: `profiles/Zenarchist/ServerGUI/ServerInfoConfig.json`
 }
 ```
 
-# Config - PlayerBanConfig.json
-
-Config file: `profiles/Zenarchist/ServerGUI/PlayerBanConfig.json`
-
-This file is for applying soft-bans. The player isn't really banned by CFTools or BattlEye, they're just kicked from the server when they login and notified of why. Good for punishing players temporarily for whatever dumb shit they did while allowing them to come back after a short timeout.
-
-```
-{
-    "ConfigVersion": "1.29.1", // Don't touch
-    "KickBannedPlayerSecs": 60, // How long to leave the player online before kicking
-    "BanTeleportX": 1000.0, // Optional location to teleport the player to (eg. you can place a prison with no exit using DayZ Editor)
-    "BanTeleportY": 1000.0,
-    "UnbanTeleportX": 0.0, // Where the player will be teleported to when they're unbanned
-    "UnbanTeleportY": 0.0,
-    "UnbanMessage": "Your ban has been lifted. Please review our rules, as any further offences could result in a permanent ban - not just from our servers, but potentially all regional servers.",
-    "PlayerBans": [
-        {
-            "SteamID": "example123",
-            "Message": "exampleMsg",
-            "Year": 2023, // Unban time date
-            "Month": 6,
-            "Day": 7,
-            "UnbanTeleportX": 0.0, // Optional override for specific players to be teleported after unban
-            "UnbanTeleportY": 0.0,
-            "KillOnUnban": 0, // Enable/disable forcing the player to respawn when they're unbanned
-            "UnbanMessage": "", // Optional override for generic unban message
-            "Unbanned": 0 // Don't touch this unless you want to force an unban - the mod uses this to tell if it's time to unban the player or not
-        }
-    ]
-}
-```
-
 # Config - ServerContactConfig.JSON
 
 Config file: `profiles/Zenarchist/ServerGUI/ServerContactConfig.JSON`
 
 This file is for the optional in-game Discord contact feature. Place your webhook(s) in the list, MessageTitle is what gets sent to the Discord to identify it as a player message to the admins, and ResponseMessage is what gets sent back to the player when their report is successfully relayed.
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "DiscordWebhooks": [
@@ -249,7 +217,7 @@ Config file: `profiles/Zenarchist/ServerGUI/PollConfig.json`
 
 This file is for managing in-game polls.
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "ResetPollData": 0, // Set to 1 to reset a poll entirely
