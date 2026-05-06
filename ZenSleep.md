@@ -86,7 +86,7 @@ Or ideally if you are not experienced with JSON files then simply use [JSON Lint
 
 The text below might be hard to read here on GitHub so just click the little button below and to the right to copy it to your clipboard and then paste it into your preferred text editor if you can't read it easily here:
 
-```
+```c
 
 GeneralConfig
 {
