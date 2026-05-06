@@ -24,7 +24,7 @@ My core mod contains the Discord API code. You can adjust your server's name, Iz
 
 Config file: `profiles/Zenarchist/ZenRaidAlarmConfig.json`
 
-```
+```json
 {
     "CONFIG_VERSION": "1.29.1", // Don't touch
     "AdminWebhooks": [ // Admin discord channel webhooks go here (multiple allowed)
@@ -81,7 +81,7 @@ Config file: `profiles/Zenarchist/ZenRaidAlarmConfig.json`
 
 # Types.xml
 
-```
+```xml
     <!-- Discord raid alarm items -->
     <type name="Zen_RaidAlarmStation">
         <lifetime>1209600</lifetime>
