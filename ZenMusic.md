@@ -18,7 +18,7 @@ The good news is this is pretty easy to do - there is a guide below.
 
 Playing music will sync to all clients (so if you drive up to a player or a player logs in mid-song, they'll hear what you're hearing).
 
-THere are a bunch of `types.xml` entries you can add - check inside the mod folder for a full list of cassettes and music devices.
+There are a bunch of `types.xml` entries you need to add to make the items spawn in-game - check inside the mod folder for a full list of cassettes and music devices.
 
 # Config
 
