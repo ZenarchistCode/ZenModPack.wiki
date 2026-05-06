@@ -20,7 +20,7 @@ Received reports go into `profiles/Zenarchist/Logs/ClientCrashLogs/` and are org
 
 Config file: `profiles/Zenarchist/Utilities/ZenClientCrashReporterConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "EnableClientReports": 1, // Set to 1 to enable receiving reports
