@@ -12,6 +12,8 @@ There is also a flask item added which contains whisky (`ZenFlask`) - when empti
 
 # Drunkenness
 
+The following only applies if `ZenAlcohol` is enabled in `ZenModPackConfig`.
+
 If a player drinks too much whisky they will get stomach illness and/or fall unconscious.
 
 When a player consumes these alcoholic items, the alcohol accumulates in their system. It takes time for the alcohol to drain from their system. 
