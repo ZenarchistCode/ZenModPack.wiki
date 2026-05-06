@@ -162,4 +162,5 @@ This mod allows players to clear rocks, tree stumps and fallen trees for very lo
         "Land_Castle_Stairs": 50
     },
     "GenericObjectToolDamage": 100 // How much damage to deal the sledgehammer when you destroy a generic object.
-}```
+}
+```
