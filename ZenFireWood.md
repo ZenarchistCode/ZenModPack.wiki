@@ -38,7 +38,7 @@ So check out the source code if you're wanting to add dynamic interactions to ot
 
 Config file: `profiles/Zenarchist/ZenFirewoodPilesConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "DumpAllObjects": 0, // Set to 1 to force a new object scan & position dump
