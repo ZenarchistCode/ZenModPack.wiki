@@ -42,7 +42,7 @@ DamageGloves is how much damage to deal to gloves if they are worn (there is no 
 
 `profiles/Zenarchist/ZenChickenCoopsConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "DumpAllObjects": 0, // Set to 1 to force a new object scan & position dump
