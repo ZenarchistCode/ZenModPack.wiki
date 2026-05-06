@@ -26,10 +26,6 @@ The point of this is to make it so if you are red thirsty but find some booze, s
 
 To enable/disable these alcoholic items simply don't add their `types.xml` entries to your loot.
 
-# Persistence
-
-If you enable `ZenAlcohol` then the effect of the alcohol saves to the player between logouts.
-
 # Types
 
 ```xml
