@@ -34,7 +34,7 @@ Original Model: [https://sketchfab.com/3d-models/wooden-chess-set-90151fb0fb294e
 
 # Types.xml
 
-```
+```xml
     <!-- Chess -->
     <type name="Zen_ChessBoard">
         <nominal>3</nominal>
