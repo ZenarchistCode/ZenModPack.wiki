@@ -20,7 +20,7 @@ Below is an explanation of the settings.
 
 Config file: `profiles/Zenarchist/Core/ZenModCoreConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.2", // Don't touch
     "MapIzurviveURL": "https://www.izurvive.com/sakhal/", // Used for generating map links
