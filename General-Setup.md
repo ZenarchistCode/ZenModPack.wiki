@@ -20,7 +20,7 @@ The way to do this is easy, just open this file:
 
 And add this code to it underneath the `</defaults>` tag:
 
-```    
+```xml
     <ce folder="db/Zenarchist">
         <file name="types.xml" type="types" />
         <file name="events.xml" type="events" />
@@ -73,7 +73,7 @@ Area and usage tags differ from map to map - my recommendation is to look throug
 
 These tags can differ from map to map and some types might not exist on the map you are setting up (including Tiers) - so always check vanilla config for examples:
 
-```
+```xml
 <category name="x"/>
 <usage name="x"/>
 <tag name="x"/>
