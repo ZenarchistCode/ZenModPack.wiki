@@ -18,7 +18,7 @@ It also includes some basic no-build-zone restriction config.
 
 Config file: `profiles/Zenarchist/ZenBasebuildingConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1",
     "DebugOn": 0,
