@@ -65,7 +65,7 @@ It can also optionally add interactions to all the static maps around the game (
 
 To add or remove a map marker using script code, you can do this:
 
-```
+```c
 // Generate map markers 
 PluginZenMapMarkers mapPlugin = PluginZenMapMarkers.Cast(GetPlugin(PluginZenMapMarkers));
 if (mapPlugin)
