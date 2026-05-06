@@ -10,7 +10,7 @@ Config file: `profiles/Zenarchist/ZenFishingConfig.json`
 
 Note: the values in this default generated JSON file are all taken from the vanilla fish config for all vanilla maps as of 1.29 - the main purpose of this file is to give more control over adding modded fish to the catch list and/or adjusting the junk items which can be caught.
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "FishingJunk": { // The list of junk items which can be caught, and their % weightings
