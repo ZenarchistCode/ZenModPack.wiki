@@ -12,7 +12,7 @@ There is no master config for this mod - simply don't add it (or remove it) from
 
 # Types.xml
 
-```
+```xml
     <!-- Viking axe -->
     <type name="Zen_VikingAxe">
         <nominal>20</nominal>
