@@ -6,7 +6,7 @@ This mod adds wearable ray-ban sunglasses to the game.
 
 # Types.xml
 
-```
+```xml
     <!-- Raybans -->
     <type name="ZenRaybans_Black">
         <nominal>6</nominal>
