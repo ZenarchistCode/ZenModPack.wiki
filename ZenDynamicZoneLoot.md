@@ -8,7 +8,7 @@ If this mod is enabled, then server admins can specify what type of loot can ran
 
 Config file: `profiles/Zenarchist/ZenContaminatedZoneLootConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "ItemLifetime": -1, // If -1 then items will despawn when gas zone despawns
