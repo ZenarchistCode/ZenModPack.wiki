@@ -12,7 +12,7 @@ With the default config a territory is required to do this. Currently the only T
 
 Config file: `profiles/Zenarchist/ZenGroundCleaningConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "Enabled": 1, // Turn ground cleaning on/off
