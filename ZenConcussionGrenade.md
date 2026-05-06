@@ -14,7 +14,7 @@ Note: There is no master config for this mod - simply don't add it (or remove it
 
 Config file: `profiles/Zenarchist/ZenConcussionGrenadeConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch this
     "UnconMinTime": 120, // Minimum seconds uncon
@@ -25,7 +25,7 @@ Config file: `profiles/Zenarchist/ZenConcussionGrenadeConfig.json`
 
 # Types.xml
 
-```
+```xml
     <!-- Concussion grenade -->
     <type name="Zen_ConcussionGrenade">
         <nominal>10</nominal>
