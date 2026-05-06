@@ -8,7 +8,7 @@ This mod allows you to specify which items can be combined together to restore t
 
 Config file: `profiles/Zenarchist/ZenCombineViaJSONConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "CanBeCombined": [ // List of items which the player can combine
