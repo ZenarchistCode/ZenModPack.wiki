@@ -60,7 +60,7 @@ The messages are stringtable'd and translated to all languages, but if the langu
 
 Config file: `profiles/Zenarchist/ZenAntiCombatLogoutConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "CombatLogoutSecs": 300, // Seconds til player character disconnects if logging out after combat
