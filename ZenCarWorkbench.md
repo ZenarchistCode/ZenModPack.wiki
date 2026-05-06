@@ -43,7 +43,7 @@ The 3D models were free on Sketchfab under the CC Attribution license.
 
 # Types.xml
 
-```
+```xml
     <!-- Car Workbench -->
     <type name="Zen_CarWorkbench">
         <lifetime>1209600</lifetime>
