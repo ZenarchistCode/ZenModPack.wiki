@@ -26,7 +26,7 @@ Once the UNIX timestamp `"BreakTime"` expires, the pump will be set back to brok
 
 Config file: `profiles/Zenarchist/ZenRepairablePumpsConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "MessagePumpNotWork": "#zen_fuelpump_broken", // Message sent when using a broken pump
@@ -41,7 +41,7 @@ NOTE: The database file is saved to `mpmissions/map.name/storage_1/zenarchist/Ze
 
 To make a pump never break (eg. in safezones etc), repair the pump in-game (to generate its config in this file) and change Invincible: 1
 
-```
+```json
 {
     "ConfigVersion": "1.29.1",
     "RepairablePumps": [
