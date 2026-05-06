@@ -8,7 +8,7 @@ This mod adds the ability for server admins to configure what items can be repai
 
 Config file: `profiles/Zenarchist/ZenRepairViaJSONConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "RepairConfig": {
