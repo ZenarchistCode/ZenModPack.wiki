@@ -14,7 +14,9 @@ The chance of blood drips and the time persistence of them is configurable.
 
 # Config Example:
 
-```
+Config file: `profiles/Zenarchist/ZenBloodDripsConfig.json`
+
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "EnablePlayerBloodDrops": 1, // Enable/disable blood drops for this entity
