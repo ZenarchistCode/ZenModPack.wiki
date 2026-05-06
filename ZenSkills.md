@@ -80,7 +80,7 @@ Enjoy
 
 Copy & paste into Notepad++ with line wrap enabled and save as .JSON for better readability.
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "ServerConfig": {
@@ -134,7 +134,7 @@ Copy & paste into Notepad++ with line wrap enabled and save as .JSON for better 
 
 Copy & paste into Notepad++ with line wrap enabled and save as .JSON for better readability.
 
-```
+```json
 {
     "ConfigVersion": "1.29.1",
     "ExpNerfConfig": {
@@ -167,7 +167,7 @@ Copy & paste into Notepad++ with line wrap enabled and save as .JSON for better 
 
 Copy & paste into Notepad++ with line wrap enabled and save as .JSON for better readability.
 
-```
+```json
 {
     "ConfigVersion": "1.29.1",
     "ExpDefs": {
