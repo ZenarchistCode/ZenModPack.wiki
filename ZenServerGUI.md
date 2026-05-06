@@ -27,7 +27,6 @@ Config file: `profiles/Zenarchist/ServerGUI/ServerInfoConfig.json`
     "BUTTON3LINK": "report", // If you make this link "report" then when a player clicks the button it will open a Discord message GUI for them
     "DONATIONURL": "", // Optional PayPal button donation link (will hide the paypal button if this is blank)
     "BUTTONPOLL": "View Poll", // Not sure if this is currently functional
-    "SHOWPOLLBTN": 0,
     "ServerTabs": [ // These are the tabs for server info - maximum of 5 tabs.
         "GENERAL INFO",
 		"BASEBUILDING",
