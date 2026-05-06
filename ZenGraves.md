@@ -18,7 +18,7 @@ So if the body despawns due to no one being nearby, or it despawns during the se
 
 Config file: `profiles/Zenarchist/ZenGravesConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch this
     "DebugOn": 0, // Turns on/off debug text log printing
