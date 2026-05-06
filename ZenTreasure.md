@@ -42,7 +42,7 @@ I've included a Git repository for an example treasure config - [click here](htt
 
 That means you can define new photos very quickly - here are some config examples (make sure to read the next section to learn how to set up loot config):
 
-```
+```cpp
     //! LIVONIA PHOTO CONFIG:
     class ZenTreasure_Photo01 : ZenTreasure_PhotoBase
     {
@@ -112,7 +112,7 @@ Here's a description of each setting:
 
 `PredefinedTypes`: This is a list of predefined loot types - for example, gun configs that include attachments etc. The `ConfigName` is what you put into your loot config to include this predefined loot type. Here's a detailed explanation:
 
-```
+```json
     "PredefinedTypes": [
         {
             "ConfigName": "Predef_SVD", // Config name for placing this into loot types later
@@ -137,7 +137,8 @@ Here's a description of each setting:
 
 The first two stash types `Generic_Small` and `Generic_Large` will spawn their loot completely random based on the loot included in ALL stashes. So it's just a random mashup of all possible loot types.
 
-```     {
+```json
+     {
             "ConfigName": "HuntingLoot_Small", // Config name for your reference
             "Description": "hunting", // Description (is included in photo text)
             "ContainerType": "ZenTreasure_WoodenCrate", // Container type (can be anything)
@@ -162,7 +163,7 @@ The first two stash types `Generic_Small` and `Generic_Large` will spawn their l
 
 `TreasureLocationOverrides`: This is a list of treasure location overrides which take precedence over the `.cpp` file config for each photo. It is a `map<string, position>` which means you need to set the classname and then the map coordinates for the treasure location. Here is an example config, where we specify treasure photo 26's stash location via JSON (height coordinate is ignored):
 
-```
+```json
     "TreasureLocationOverrides": {
         "ZenTreasure_Photo26": {
             "StashX": 4902.39453125,
@@ -181,7 +182,7 @@ If you have a lot of photos, I recommend not spawning all of them but instead ha
 
 Do not add the `ZenTreasure_RandomPhoto` item as a spawn into the types.xml however, because it will continuously respawn since the item `ZenTreasure_RandomPhoto` actually deletes itself the moment it appears and converts into a different photo item, so the game will constantly respawn it if it's included in `types.xml`.
 
-```
+```xml
  <type name="ZenTreasure_Photo01">
         <nominal>1</nominal>
         <lifetime>7200</lifetime>
