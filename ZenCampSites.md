@@ -22,9 +22,9 @@ The camps will despawn after a while if no one finds them.
 
 # ZenCampSitesConfig.json
 
-```
+```json
 {
-    "ConfigVersion": "129.1", // Don't touch this
+    "ConfigVersion": "1.29.1", // Don't touch this
     "LogsOn": 0, // Turns on/off server text logs (used for debugging etc)
     "DebugOn": 0, // Turns on/off debug mode (will display in-game messages + teleport player to camps when they spawn
     "SpawnSecs": 2700, // Seconds between spawning a new camp
