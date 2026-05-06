@@ -18,11 +18,13 @@ The good news is this is pretty easy to do - there is a guide below.
 
 Playing music will sync to all clients (so if you drive up to a player or a player logs in mid-song, they'll hear what you're hearing).
 
+THere are a bunch of `types.xml` entries you can add - check inside the mod folder for a full list of cassettes and music devices.
+
 # Config
 
 Config file: `profiles/Zenarchist/ZenMusic.json`
 
-```
+```json
 {
     "CONFIG_VERSION": "1.29.1",
     "AllowCarInventory": 0, // Turn on/off the ability to open inventory while in cars to switch tapes
@@ -80,7 +82,7 @@ I've included a Git repository for an example config - [click here](https://gith
 
 Here is an example config of how to do this in raw `*.cpp` code, but check the ZenMusic.pbo file in my official Steam workshop modpack for a more detailed example:
 
-```
+```cpp
 class CfgPatches
 {
     class ZenMusic
