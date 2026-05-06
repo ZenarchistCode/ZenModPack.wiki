@@ -49,7 +49,7 @@ Zen_Decal_Mural_Repent
 
 To create your own murals/decals, you need a 2D image texture and add it to your config.cpp like so:
 
-```
+```cpp
 class Zen_Decal_Mural_Base;
 class Zen_Decal_Mural_Repent: Zen_Decal_Mural_Base
 {
@@ -85,7 +85,7 @@ Here is my list of spawn locations for Chernarus and Livonia - note: THESE SHOUL
 
 # CHERNARUS SPAWN CONFIG
 
-```
+```c
 	// Chernarus spawn code
 	SpawnObject("Zen_CarWorkbench_Static", "7714.907227 360.984497 14826.354492", "-88.199959 0.000000 0.000000", 1);
 	SpawnObject("Zen_TireRack_Static", "4961.850586 9.514892 2431.284180", "-41.399979 0.000000 0.000000", 1);
@@ -122,7 +122,7 @@ Here is my list of spawn locations for Chernarus and Livonia - note: THESE SHOUL
 
 # LIVONIA SPAWN CONFIG
 
-```
+```c
 	// Livonia spawn code
 	SpawnObject("Zen_CarWorkbench_Static", "1970.470581 206.977448 7370.503418", "-14.399999 0.000000 0.000000", 1);
 	SpawnObject("Zen_CarWorkbench_Static", "1087.804321 196.906708 7257.991699", "-71.999977 0.000000 0.000000", 1);
