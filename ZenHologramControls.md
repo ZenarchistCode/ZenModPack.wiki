@@ -10,7 +10,7 @@ The distance objects are allowed to move is handled by the config file.
 
 Config file: `profiles/Zenarchist/ZenHologramControlsConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "VerticalAllowanceMeters": 0.10000000149011612, // Max allowed vertical movement
