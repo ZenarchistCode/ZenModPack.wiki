@@ -8,7 +8,7 @@ The mod will automatically create a folder full of config files in `profiles/Zen
 
 This mod currently depends on my ModPack as a dependency due to its requirement for the Discord API.
 
-# Config - ServerInfoConfig.json
+# Config - ZenServerInfoConfig
 
 Config file: `profiles/Zenarchist/ServerGUI/ZenServerInfoConfig.json`
 
@@ -194,7 +194,7 @@ Config file: `profiles/Zenarchist/ServerGUI/ZenServerInfoConfig.json`
 }
 ```
 
-# Config - ServerContactConfig.JSON
+# Config - ZenServerContactConfig
 
 Config file: `profiles/Zenarchist/ServerGUI/ZenServerContactConfig.JSON`
 
@@ -211,7 +211,7 @@ This file is for the optional in-game Discord contact feature. Place your webhoo
 }
 ```
 
-# Config - PollConfig.json
+# Config - ZenPollConfig
 
 Config file: `profiles/Zenarchist/ServerGUI/ZenPollConfig.json`
 
@@ -249,4 +249,4 @@ This file is for managing in-game polls.
 }
 ```
 
-Player votes are saved to `profiles/Zenarchist/ServerGUI/ZenPollRecordsDB.json`
+Specific player votes are saved to a separate file in `profiles/Zenarchist/ServerGUI/ZenPollRecordsDB.json`
