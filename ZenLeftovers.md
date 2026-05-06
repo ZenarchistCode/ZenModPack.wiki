@@ -32,7 +32,7 @@ Keep in mind that any modded items will only drop empty versions of themselves a
 
 Config file: `profiles/Zenarchist/ZenLeftoversConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch this
     "CraftJunkHookHP": 10, // Health for hooks crafted out of cans
