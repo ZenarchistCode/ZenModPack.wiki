@@ -12,7 +12,7 @@ All vanilla vehicles are supported, but modded vehicles require their own config
 
 Config file: `profiles/Zenarchist/ZenCarCompassConfig.json`
 
-```
+```json
 {
     "ConfigVersion": "1.29.1", // Don't touch
     "CarConfig": [
