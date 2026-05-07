@@ -2,6 +2,8 @@
 
 _This wiki is a constant work-in-progress: check back regularly if needed. To contact me you can send me a message on here to get in touch: https://buymeacoffee.com/zenarchist - I get an insane amount of messages so it's the best way for me to filter out the noise and focus on people who are willing to support my work with a coffee first._
 
+<img width="300" height="300" alt="zenmodpackthumb" src="https://github.com/user-attachments/assets/b9de8e90-7d19-4c22-b378-1aa7051bd9e8" />
+
 # Zenarchist's Enormous Package (ZenModPack) - What is this?
 
 This is a mod pack containing 80+ of Zenarchist's stable and up-to-date mods (~350MB as of April 2026).
