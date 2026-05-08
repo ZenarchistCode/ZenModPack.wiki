@@ -161,13 +161,27 @@ The first two stash types `Generic_Small` and `Generic_Large` will spawn their l
                 }
 ```
 
-`TreasureLocationOverrides`: This is a list of treasure location overrides which take precedence over the `.cpp` file config for each photo. It is a `map<string, position>` which means you need to set the classname and then the map coordinates for the treasure location. Here is an example config, where we specify treasure photo 26's stash location via JSON (height coordinate is ignored):
+`TreasureLocationOverrides`: This is a list of treasure location overrides which take priority over the `.cpp` file config for each photo. It is a list of photo classnames and a list of random spawn locations. 
+
+If only one spawn location is included then that will be where treasure always spawns - if you include multiple positions then a random position will be selected each time the stash spawns (useful for adding slight random variety to spawn locations in an area). Here is an example config, where we override and specify treasure photo 7's stash locations via JSON (height coordinate is ignored and auto-calculated to the ground surface):
 
 ```json
     "TreasureLocationOverrides": {
-        "ZenTreasure_Photo26": {
-            "StashX": 4902.39453125,
-            "StashZ": 2619.710205078125
+        "ZenTreasure_Photo07": {
+            "RandomLocations": [
+                {
+                    "StashX": 3671.0,
+                    "StashZ": 12560.0
+                },
+				{
+                    "StashX": 3666.0,
+                    "StashZ": 2619.0
+                },
+				{
+                    "StashX": 3670.0,
+                    "StashZ": 12565.0
+                }
+            ]
         }
     }
 ```
