@@ -125,6 +125,7 @@ Mods which run purely server-side:
 * [ZenBloodDrips](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBloodDrips)
 * [ZenCampSites](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCampSites)
 * [ZenDynamicZoneLoot](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenDynamicZoneLoot)
+* [ZenLootCyclingDetection](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenLootCyclingDetection)
 * [ZenNightConfig](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenNightConfig)
 * [ZenPersistentTrees](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenPersistentTrees)
 * [ZenShelterCargo](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenShelterCargo)
