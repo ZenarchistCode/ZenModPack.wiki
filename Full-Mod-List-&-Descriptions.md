@@ -62,6 +62,7 @@ Check the corresponding wiki page for more specific information and setup/config
 | **ZenLazyActions** | Allows players to hold CTRL + left click to auto-hold for actions. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenLazyActions) |
 | **ZenLeftovers** | Enables players dropping empty junk items when food/meds are consumed. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenLeftovers) |
 | **ZenLogPiles** | Enables players to harvest logs from static log piles using saws. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenLogPiles) |
+| **ZenLootCyclingDetection** | Auto-detects and warns players for loot cycling. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenLootCyclingDetection) |
 | **ZenMagObfuscation** | Enables magazine obfuscation to hide bullet count. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenMagObfuscation) |
 | **ZenMap** | Enables my custom map enhancements for vanilla DayZ in-game map. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenMap) |
 | **ZenMusic** | Enables my music mod features. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenMusic) |
