@@ -2,6 +2,8 @@ _**NOTE:** This mod is included in my modpack and can be enabled/disabled via `Z
 
 # What Is This?
 
+<img width="412" height="178" alt="image" src="https://github.com/user-attachments/assets/1241e5fa-518a-4b81-810c-b74d5c2a4d00" />
+
 This mod helps admins to track loot cycling and auto-warn players who are doing it to deter their behaviour.
 
 Loot cycling is when a player picks up an item without any intention of actually keeping or using it, and immediately drops it nearby to force a new item to spawn in the old location.
