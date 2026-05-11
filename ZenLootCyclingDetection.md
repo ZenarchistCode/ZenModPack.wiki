@@ -21,7 +21,7 @@ Config file: `profiles/Zenarchist/ZenLootCyclingDetectionConfig.json`
     "LootCycleCountForWarning": 10, // If a player has loot cycled this many times, trigger a notification to them and save them to the DB
     "LootCycleWarningTitle": "LOOT CYCLING",
     "LootCycleWarningMessage": "Our automatic loot cycling detection system has flagged you for loot cycling.<br/><br/>If you are not loot cycling you can safely ignore this warning.<br/><br/><b><color rgba='255,255,60,255'>But if you <i>are</i> loot cycling, please stop now, as an admin will investigate your activity and repeat offenses could result in a ban.</color></b>",
-    "LootCyclingOffenders": {
+    "LootCyclingOffenders": { // Offender DB
         "PlayerBohemiaID": 32 // Number of times this player ID has potentially loot cycled in total across all their play time
     }
 }
