@@ -17,6 +17,7 @@
 My utility style mods for debugging etc.
 * [ZenClientCrashReporter](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenClientCrashReporter)
 * [ZenLogsDeleter](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenLogsDeleter)
+* [ZenMapGroupPosSpawner](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenMapGroupPosSpawner)
 * [ZenMicCheck](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenMicCheck)
 * [ZenPlayerBanConfig](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenPlayerBanConfig)
 
