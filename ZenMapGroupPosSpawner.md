@@ -20,13 +20,13 @@ You will typically need to use the DayZ Editor to place the loot spawns into you
 
 When you run your server with my exporter mod enabled it will generate a config file in `profiles/Zenarchist/ZenMapGroupPosSpawnerConfig.json`
 
-If you enable `SpawnMapGroupPosXML` then after about ~1-2 minutes after your server boots up a `.xml` file will be generated in `profiles/mapgrouppos_new_entries.xml` and if any objects were detected, will look something like this:
+If you enable SpawnMapGroupPosXML then after about ~1-2 minutes after your server boots up a .xml file will be generated in `profiles/mapgrouppos_new_entries.xml` and if any objects were detected, will look something like this:
 
 `<group name="MyGarbageBinXMLProtoEntryName" pos="6293.109863 192.855118 10199.775391" rpy="0.000000 0.000000 83.508751" a="6.49125"/>`
 
-You then need to copy & paste all these new `xml` entries into `mpmissions/mapName/mapgrouppos.xml` and remember that your group name must have a loot spawn config set up in `mpmissions/mapName/mapgroupproto.xml` which matches what you put in the `group name=xxx` parameter).
+You then need to copy & paste all these new xml entries into `mpmissions/mapName/mapgrouppos.xml` and remember that your group name must have a loot spawn config set up in `mpmissions/mapName/mapgroupproto.xml` which matches what you put in the `group name=xxx` parameter.
 
-This mod has 2 features: it can either create a `mapgroupos.xml` file if `SpawnMapGroupPosXML` is enabled, or it can actually spawn the target object ontop of the target object (eg. that's how my firewood & chicken coops mods work) if `SpawnObjects` is enabled.
+This mod has 2 features: it can either create a `mapgroupos.xml` file if SpawnMapGroupPosXML is enabled, or it can actually spawn the SpawnObjectType ontop of the target object (eg. that's how my firewood & chicken coops mods work) if SpawnObjects is enabled.
 
 `TargetObjectType` can either be a defined & existing scripted classname (eg. `Land_HouseW01`) or an undefined static p3d object (eg. `Garbage_Bin2.p3d`)
 
@@ -41,7 +41,7 @@ Here's a config file explanation:
     "ConfigVersion": "1.29.2", // Don't touch
     "DumpAllObjects": 0, // Turn this on to scan entire map for Target Objects (re-enable it if you change TargetTypes)
     "SpawnMapGroupPosXML": 1, // Turn this on to auto-spawn mapgrouppos.xml file in profiles folder
-    "SpawnObjects": 1, // Turn this on to actually spawn the SpawnObjectType in-game over the top of the target object
+    "SpawnObjects": 0, // Turn this on to actually spawn the SpawnObjectType in-game over the top of the target object
     "SpawnHooks": [
         {
             "TargetObjectType": "Garbage_Bin2.p3d", // The target classname or p3d model name to detect
