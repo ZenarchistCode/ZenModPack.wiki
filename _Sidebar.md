@@ -18,7 +18,6 @@ My utility style mods for debugging etc.
 * [ZenClientCrashReporter](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenClientCrashReporter)
 * [ZenLogsDeleter](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenLogsDeleter)
 * [ZenMapGroupPosSpawner](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenMapGroupPosSpawner)
-* [ZenMicCheck](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenMicCheck)
 * [ZenPlayerBanConfig](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenPlayerBanConfig)
 
 # Game Mechanics
@@ -71,6 +70,7 @@ Mods which affect game mechanics:
 * [ZenLogPiles](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenLogPiles)
 * [ZenMagObfuscation](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenMagObfuscation)
 * [ZenMap](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenMap)
+* [ZenMicCheck](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenMicCheck)
 * [ZenNotifications](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenNotifications)
 * [ZenOpenCansRock](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenOpenCansRock)
 * [ZenPainting](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenPainting)
