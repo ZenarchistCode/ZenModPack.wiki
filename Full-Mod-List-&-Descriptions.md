@@ -18,6 +18,7 @@ Check the corresponding wiki page for more specific information and setup/config
 | **ZenBatteryPASPersistence** | Enables PA systems to save attached car battery on restarts. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBatteryPASPersistence) |
 | **ZenBetterChatFont** | Uses a better font style for game chat. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBetterChatFont) |
 | **ZenBloodDrips** | Enables blood drops for wounded players and animals. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBloodDrips) |
+| **ZenBookshelf** | Enables crafting the Bookshelf kit. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBookshelf) |
 | **ZenBrokenGlasses** | Enables broken glass visual effect for damaged glasses/goggles. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBrokenGlasses) |
 | **ZenBuildingDescription** | Enables hold F to list building material requirements. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBuildingDescription) |
 | **ZenCampSites** | Enables dynamic camp site spawns with fireplaces and loot in them. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCampSites) |
