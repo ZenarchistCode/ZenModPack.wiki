@@ -1,4 +1,4 @@
-Source: https://github.com/ZenarchistCode/ZenCarWorkbench
+Source: https://github.com/ZenarchistCode/ZenBookshelf
 
 _**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenBookshelf` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
 
