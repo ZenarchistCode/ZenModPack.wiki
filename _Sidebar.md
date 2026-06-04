@@ -95,6 +95,7 @@ Mods which add gear to the game:
 
 * [ZenArtillery](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenArtillery)
 * [ZenBackwardsCaps](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBackwardsCaps)
+* [ZenBookshelf](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBookshelf)
 * [ZenBunnyMasks](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenBunnyMask)
 * [ZenCamoCamp](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCamoCamp)
 * [ZenCarWorkbench](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCarWorkbench)
