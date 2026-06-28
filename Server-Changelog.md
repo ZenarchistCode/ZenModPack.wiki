@@ -1,5 +1,9 @@
 # Changelog For HardcoreDayZ.com Server
 
+WIKI MOVED TO: https://github.com/ZenarchistCode/HardcoreDayZ-Server/wiki
+
+***
+
 11th February 2026:
 * Changed auto-stack item feature to use 3 settings toggle in Game Settings instead of on/off:
   * Disabled = never automatically stack picked up items (vanilla behaviour)
