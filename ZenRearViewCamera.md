@@ -1,6 +1,6 @@
 _**NOTE:** This mod is included in my modpack and can be enabled/disabled via `ZenRearViewCamera` in [ZenModPackConfig.json](https://github.com/ZenarchistCode/ZenModPack/wiki/Full-Mod-List-&-Descriptions)_
 
-<img width="500" height="500" alt="reverse-camera" src="https://github.com/user-attachments/assets/7dd47649-0a26-4047-9a5c-ceed3825333b" />
+<img width="300" height="300" alt="reverse-camera" src="https://github.com/user-attachments/assets/7dd47649-0a26-4047-9a5c-ceed3825333b" />
 
 # What Is This?
 
