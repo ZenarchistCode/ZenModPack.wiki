@@ -6,7 +6,7 @@ _**NOTE:** This mod is included in my modpack and can be enabled/disabled via `Z
 
 This mod adds a rear-view reverse mode camera to vehicles specified in the config file.
 
-Intended for use on 1PP (1st person view) servers which run vehicles are difficult to reverse in 1PP view (eg. trucks, humvees, Expansion Bus etc).
+Intended for use on 1PP (1st person view) servers which run vehicles which are difficult to reverse in 1PP view (eg. trucks, humvees, Expansion Bus etc).
 
 When you run this mod for the first time it will create a config file in `profiles/Zenarchist/ZenRearViewCameraConfig.json`
 
