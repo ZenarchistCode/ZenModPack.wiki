@@ -76,6 +76,7 @@ Mods which affect game mechanics:
 * [ZenPainting](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenPainting)
 * [ZenPimpMyRide](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenPimpMyRide)
 * [ZenRadioPlugin](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenRadioPlugin)
+* [ZenRearViewCamera](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenRearViewCamera)
 * [ZenRebuildableWells](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenRebuildableWells)
 * [ZenRepairJSON](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenRepairJSON)
 * [ZenRepairPumps](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenRepairPumps)
