@@ -4,7 +4,10 @@ _**NOTE:** This mod is included in my modpack and can be enabled/disabled via `Z
 
 <img width="250" height="250" alt="dirtiness" src="https://github.com/user-attachments/assets/23b1b904-f423-4754-8e94-17d912f97f3a" />
 
+
 This mod adds a player dirtiness mechanic to the game.
+
+Video guide: https://www.youtube.com/watch?v=sQr9PL3vdO0
 
 Over time, the player gets dirty from performing various actions (configurable in the server mod config).
 
