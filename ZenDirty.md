@@ -29,7 +29,7 @@ The dirty hands texture will apply regardless of whether gloves are on or not, b
     "DebugMode": 0, // Used for debugging action/recipe names etc
     "FullDirtyThreshold": 100.0, // This is the level at which flies + debuff begins (max: 100%)
     "FullDirtyImmunityMultiplier": 0.5, // This is the NEGATIVE % effect on immunity at full dirty
-    "SecondsUntilFullDirty": 0.0, // Optional: how many seconds to become full dirty regardless of actions (eg. 3600 = 1 hour)
+    "SecondsUntilFullDirty": 0.0, // Optional: how many seconds it takes to become full dirty passively (eg. 3600 = 1 hour)
     "ShowDirtyBadge": 1, // Enable/disable the dirtiness hand icon on the HUD when full dirty
     "DirtyBadgeTexture": "ZenDirty\\gui\\icons\\zen_dirty_badge.paa", // Filepath to the dirty icon
     "FliesEnabled": 1, // Enable/disable the flies effect at full dirty
