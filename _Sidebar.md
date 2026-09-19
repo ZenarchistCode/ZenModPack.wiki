@@ -84,6 +84,7 @@ Mods which affect game mechanics:
 * [ZenRepairPumps](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenRepairPumps)
 * [ZenRepairWells](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenRepairWells)
 * [ZenServerGUI](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenServerGUI)
+* [ZenShootingStars](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenShootingStars)
 * [ZenShove](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenShove)
 * [ZenSplitUI](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenSplitUI)
 * [ZenSleep](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenSleep)
