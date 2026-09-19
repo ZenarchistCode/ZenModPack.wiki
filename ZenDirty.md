@@ -27,7 +27,7 @@ The dirty hands texture will apply regardless of whether gloves are on or not, b
 
 ```json
 {
-    "ConfigVersion": "1.29.2", // Don't touch
+    "ConfigVersion": "1.29.3", // Don't touch
     "Enabled": 1, // Enable/disables the mod
     "DebugMode": 0, // Used for debugging action/recipe names etc
     "FullDirtyThreshold": 100.0, // This is the level at which flies + debuff begins (max: 100%)
@@ -41,6 +41,7 @@ The dirty hands texture will apply regardless of whether gloves are on or not, b
     "FliesCheckIntervalMaxSeconds": 900.0, // Maximum time between flies effect check
     "FliesDurationMinSeconds": 60.0, // Minimum duration of flies effect 
     "FliesDurationMaxSeconds": 120.0, // Maximum duration of flies effect 
+    "FliesAlwaysTriggerOnFullDirty": 1, // Enable/disable the flies effect immediately when player reaches 100% dirt
     "WashDirtyWellsThreshold": 10.0, // The minimum dirtiness level required to wash at wells
     "WashDirtyWaterSourceThreshold": 10.0, // The minimum dirtiness level required to wash at rivers/ponds/ocean
     "WashDirtyContainerThreshold": 10.0, // The minimum dirtiness level required to wash with a water container
