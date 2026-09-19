@@ -47,6 +47,7 @@ Mods which affect game mechanics:
 * [ZenCraftRagHands](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCraftRagHands)
 * [ZenComboLocks](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenComboLocks)
 * [ZenCombineJSON](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCombineJSON)
+* [ZenCompatibleGuns](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCompatibleGuns)
 * [ZenDropRuinedClothing](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenDropRuinedClothing)
 * [ZenDynamicZoneLoot](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenDynamicZoneLoot)
 * [ZenEarPlugs](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenEarPlugs)
