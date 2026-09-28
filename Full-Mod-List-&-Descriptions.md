@@ -39,6 +39,7 @@ Check the corresponding wiki page for more specific information and setup/config
 | **ZenCombineJSON** | Lets you specify which items can be combined via JSON config. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCombineJSON) |
 | **ZenCraftRagHands** | Enables player ability to craft rags from clothes with bare hands. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCraftRagHands) |
 | **ZenCraftingSounds** | Enables my custom crafting sounds mod. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCraftingSounds) |
+| **ZenDirty** | Enables/disables my dirtiness mod. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenDirty) |
 | **ZenDoubleArmbands** | Enables crafting double-armbands. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenDoubleArmbands) |
 | **ZenDropRuinedClothing** | Player gear which is ruined drops to the ground automatically. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenDropRuinedClothing) |
 | **ZenDynamicZoneLoot** | Allows specifying custom loot to spawn in artillery gas zones. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenDynamicZoneLoot) |
