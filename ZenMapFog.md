@@ -16,7 +16,7 @@ For toggle settings, **1 = on** and **0 = off**. `ResetMapFogOnDeath` uses `true
 |---|---|---|
 | `Enabled` | `1` | Turns the mod on or off. |
 | `ResetMapFogOnDeath` | `false` | Clears a player's explored map when they die. Leave `false` to keep their progress. |
-| `ResetDiscoveryOnStorageWipe` | `1` | Stores exploration with mission storage so it resets when that storage is wiped. Set `0` to save it in the profiles folder instead. Switching this setting selects a different save location. |
+| `ResetDiscoveryOnStorageWipe` | `0` | Stores exploration with mission storage so it resets when that storage is wiped. Set `0` to save it in the profiles folder instead. Switching this setting selects a different save location. |
 | `TrackingIntervalSeconds` | `1.0` | How often the server checks player positions. Lower values update exploration more frequently. |
 | `DebugLogging` | `0` | Adds extra messages to the server logs for troubleshooting. |
 
@@ -40,8 +40,8 @@ For toggle settings, **1 = on** and **0 = off**. `ResetMapFogOnDeath` uses `true
 | `FogBlue` | `0` | Blue component of the fog colour. All three colour values at `0` produce black fog. |
 | `AdjacentCellFogEnabled` | `1` | Gives squares immediately beside explored areas their own opacity, including diagonal neighbours. |
 | `AdjacentCellFogAlpha` | `254` | Opacity of those neighbouring squares. Lower this for a more transparent border around explored areas. |
-| `RoundedFogEdgesEnabled` | `0` | Rounds the fog edges around explored areas. |
-| `RoundedFogEdgesBoundaryEnabled` | `0` | Rounds the outer edge of the neighbouring-square fog border. Requires `AdjacentCellFogEnabled`. |
+| `RoundedFogEdgesEnabled` | `1` | Rounds the fog edges around explored areas. |
+| `RoundedFogEdgesBoundaryEnabled` | `1` | Rounds the outer edge of the neighbouring-square fog border. Requires `AdjacentCellFogEnabled`. |
 | `RoundedFogEdgeRadiusPercent` | `18.0` | How rounded the corners appear. Higher values make larger curves; `0` gives square corners. |
 | `TileOverlapPixels` | `1.0` | Slightly overlaps fog tiles to hide thin gaps or seams. Usually best left at the default. |
 
