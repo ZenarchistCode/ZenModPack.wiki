@@ -2,7 +2,7 @@ _**NOTE:**_ This mod is currently NOT included in my ZenModPack (as of 28th Augu
 
 # Zen's Map Fog
 
-This mod adds fog to the map which requires the player to physically visit the area to reveal the map in-game, Age of Empires / C&C style.
+This mod adds fog to the map which requires the player to physically visit the area to reveal the map in-game, Age of Empires / C&C style. Climbing high structures reveals more of the map around them (eg. radio towers).
 
 # Configuration
 
