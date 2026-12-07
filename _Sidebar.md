@@ -38,6 +38,7 @@ Mods which affect game mechanics:
 * [ZenCarBatteryIcon](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCarBatteryIcon)
 * [ZenCarCompass](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCarCompass)
 * [ZenCarGlovebox](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCarGlovebox)
+* [ZenCarInventory](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCarInventory)
 * [ZenCarsCutDownTrees](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCarsCutDownTrees)
 * [ZenCanteenTablets](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCanteenTablets)
 * [ZenCatchRain](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCatchRain)
