@@ -28,6 +28,7 @@ Check the corresponding wiki page for more specific information and setup/config
 | **ZenCarBatteryIcon** | Enables the car battery's charge status as an LED light on HUD. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCarBatteryIcon) |
 | **ZenCarCompass** | Enables attaching compass to dashboard of certain cars. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCarCompass) |
 | **ZenCarGlovebox** | Enables a glovebox storage compartment only visible inside cars. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCarGlovebox) |
+| **ZenCarInventory** | Enables inventory access while inside vehicles. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCarInventory) |
 | **ZenCarWorkbench** | Enables crafting my custom car workbench storage item kit. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCarWorkbench) |
 | **ZenCarsCutDownTrees** | Enables car crashes to knock down large trees & bushes. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCarsCutDownTrees) |
 | **ZenCatchRain** | Enables player to catch heavy rain in water containers. | [#](https://github.com/ZenarchistCode/ZenModPack/wiki/ZenCatchRain) |
