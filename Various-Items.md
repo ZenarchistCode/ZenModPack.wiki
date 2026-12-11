@@ -164,3 +164,7 @@ This mod allows players to clear rocks, tree stumps and fallen trees for very lo
     "GenericObjectToolDamage": 100 // How much damage to deal the sledgehammer when you destroy a generic object.
 }
 ```
+
+# ZenBell
+
+This pbo adds the item `Hardcore_ZenBell` to the game. Players (or admins) can "ring" the bell in their hands to play a boxing bell fight start sound - intended for community fight club events etc.
